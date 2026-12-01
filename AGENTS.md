@@ -2,7 +2,7 @@
 
 > NeroDecor is published on CurseForge and GitHub only. Do not reference or link any other mod host.
 
-> This and `CLAUDE.md` are kept identical; update both together.
+> This and `AGENTS.md` are kept identical; update both together.
 
 ## The mod
 
@@ -34,8 +34,8 @@
 
 - **The build IS the repo root.** `common/` (shared source spliced into every node), `neoforge/`
   (ModDevGradle), `forge/` (ForgeGradle), `fabric/` (Fabric Loom). Root build files: `settings.gradle.kts`,
-  `stonecutter.gradle.kts` (the REAL root build script — Stonecutter repoints `buildFileName` here; there is
-  no root `build.gradle.kts`), `gradle.properties`, `gradlew`, `gradle/`. Every build script is **Kotlin DSL**
+  `stonecutter.gradle.kts` (the REAL root build script — Stonecutter repoints `buildFileName` here; the root
+  `build.gradle.kts` is inert and exists only so Dependabot finds the Gradle project), `gradle.properties`, `gradlew`, `gradle/`. Every build script is **Kotlin DSL**
   (`.gradle.kts`).
 - **Version/loader axis = Stonecutter.** Each loader×MC is a real node `:<loader>:<mc>` — 27 of them:
   `fabric`, `neoforge`, `forge` × `1.21.1 1.21.4 1.21.5 1.21.8 1.21.10 1.21.11 26.1.2 26.2 26.3`. `common` is
