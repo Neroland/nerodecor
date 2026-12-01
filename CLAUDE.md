@@ -17,7 +17,7 @@
 - Version: **0.8.0-beta.1**.
 - Targets **MC 1.21.1, 1.21.4, 1.21.5, 1.21.8, 1.21.10, 1.21.11, 26.1.2, 26.2 AND 26.3** on **NeoForge,
   MinecraftForge/Forge, and Fabric** → **27 cells**. Source is written for 26.x; older lines use `//?` blocks and
-  the `legacyRenames` list in `stonecutter.gradle`. **Java 25** for 26.x, **Java 21** for 1.21.x. Mappings =
+  the `legacyRenames` list in `stonecutter.gradle.kts`. **Java 25** for 26.x, **Java 21** for 1.21.x. Mappings =
   official Mojang names (26.x ships de-obfuscated; 1.21.x Fabric uses Loom's Mojang mappings; no Parchment).
 
 ## Working rules
@@ -33,9 +33,10 @@
 ## Repo layout — flattened cross-loader build
 
 - **The build IS the repo root.** `common/` (shared source spliced into every node), `neoforge/`
-  (ModDevGradle), `forge/` (ForgeGradle), `fabric/` (Fabric Loom). Root build files: `settings.gradle`,
-  `stonecutter.gradle` (the REAL root build script — Stonecutter repoints `buildFileName` here; the root
-  `build.gradle` is inert), `gradle.properties`, `gradlew`, `gradle/`.
+  (ModDevGradle), `forge/` (ForgeGradle), `fabric/` (Fabric Loom). Root build files: `settings.gradle.kts`,
+  `stonecutter.gradle.kts` (the REAL root build script — Stonecutter repoints `buildFileName` here; there is
+  no root `build.gradle.kts`), `gradle.properties`, `gradlew`, `gradle/`. Every build script is **Kotlin DSL**
+  (`.gradle.kts`).
 - **Version/loader axis = Stonecutter.** Each loader×MC is a real node `:<loader>:<mc>` — 27 of them:
   `fabric`, `neoforge`, `forge` × `1.21.1 1.21.4 1.21.5 1.21.8 1.21.10 1.21.11 26.1.2 26.2 26.3`. `common` is
   NOT a node — its source is spliced via `rootProject.ext.commonJava` / `commonResources`. Dependency pins
