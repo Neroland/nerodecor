@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.11.0]
+
+### Added
+
+- Minecraft 1.21.3, 26.1 and 26.1.1 on Fabric, Forge and NeoForge.
+
 ### Fixed
 
 - Build: a comment-only root `build.gradle.kts` is back so Dependabot's Gradle updates work again; Gradle never
