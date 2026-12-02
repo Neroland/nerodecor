@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.11.1] - 2026-12-02
+
+### Changed
+
+- Build: the Gradle scripts now use the shared Neroland convention plugins (`za.co.neroland.*` from
+  [neroland-gradle](https://github.com/Neroland/neroland-gradle)), so they hold only what NeroDecor does
+  differently.
+
+### Fixed
+
+- The 26.x jars now declare an upper Minecraft bound (for example `[26.3,26.4)` on NeoForge, `>=26.3 <26.4` on
+  Fabric), so they no longer claim to load on newer Minecraft versions they were never built for.
+- Forge: `mods.toml` now declares the minimum Forge build NeroDecor was compiled against, and the bundled
+  Sentry is the same version (8.64.0) the mod compiles against instead of 8.45.0.
+- Forge 1.20-1.20.4: the jar manifest now names the mixin config (with its refmap), as Forge before 1.20.5
+  expects.
+
 ## [0.11.0]
 
 ### Added
