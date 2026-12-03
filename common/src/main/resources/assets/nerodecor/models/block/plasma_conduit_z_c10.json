@@ -1,4 +1,5 @@
 {
+  "parent": "minecraft:block/block",
   "textures": {
     "particle": "nerodecor:block/plasma_conduit_end",
     "end": "nerodecor:block/plasma_conduit_end",

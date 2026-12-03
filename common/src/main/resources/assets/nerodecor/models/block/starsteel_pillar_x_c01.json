@@ -1,4 +1,5 @@
 {
+  "parent": "minecraft:block/block",
   "textures": {
     "particle": "nerodecor:block/starsteel_pillar_end",
     "end": "nerodecor:block/starsteel_pillar_end",

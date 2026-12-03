@@ -1,4 +1,5 @@
 {
+  "parent": "minecraft:block/block",
   "textures": {
     "particle": "nerodecor:block/crystal_lattice",
     "all": "nerodecor:block/crystal_lattice",

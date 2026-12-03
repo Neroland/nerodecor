@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.11.2] - 2026-12-03
+
+### Fixed
+
+- Held blocks no longer render at full block size in the hand (#3). Hull, panel and glass cubes, the legacy
+  neon blocks and the Luminous collection (Aurora Glass, Capacitor Bank, Circuit Plating and its slab, Crystal
+  Lattice, Data Stream Panel, Fusion Lamp, Holo Grid Floor and its slab, Ion Vent, Lumen Panel and its slab,
+  Plasma Conduit, Starfield Panel, Starsteel Pillar, Void Rift, Xeno Bloom) had block models without a parent,
+  so they carried no display transforms. Their models now inherit `minecraft:block/block`, which gives them
+  vanilla's hand, inventory, ground and item-frame sizes.
+
 ## [0.11.1] - 2026-12-02
 
 ### Changed

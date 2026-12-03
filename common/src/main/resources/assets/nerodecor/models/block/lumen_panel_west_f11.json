@@ -1,4 +1,5 @@
 {
+  "parent": "minecraft:block/block",
   "textures": {
     "particle": "nerodecor:block/lumen_panel",
     "all": "nerodecor:block/lumen_panel_f11"

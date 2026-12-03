@@ -1,4 +1,5 @@
 {
+  "parent": "minecraft:block/block",
   "textures": {
     "particle": "nerodecor:block/holo_grid_floor",
     "all": "nerodecor:block/holo_grid_floor_f0",
