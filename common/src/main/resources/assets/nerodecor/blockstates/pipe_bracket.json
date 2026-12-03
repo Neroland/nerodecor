@@ -53,6 +53,32 @@
       "model": "nerodecor:block/greebles/pipe_bracket",
       "x": 180,
       "y": 90
+    },
+    "axis=z,face=north": {
+      "model": "nerodecor:block/greebles/pipe_bracket",
+      "x": 90,
+      "y": 180
+    },
+    "axis=x,face=east": {
+      "model": "nerodecor:block/greebles/pipe_bracket",
+      "x": 90,
+      "y": 270
+    },
+    "axis=z,face=south": {
+      "model": "nerodecor:block/greebles/pipe_bracket",
+      "x": 90
+    },
+    "axis=x,face=west": {
+      "model": "nerodecor:block/greebles/pipe_bracket",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,face=down": {
+      "model": "nerodecor:block/greebles/pipe_bracket"
+    },
+    "axis=y,face=up": {
+      "model": "nerodecor:block/greebles/pipe_bracket",
+      "x": 180
     }
   }
 }

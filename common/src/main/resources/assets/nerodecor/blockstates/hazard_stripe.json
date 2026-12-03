@@ -509,6 +509,252 @@
       "model": "nerodecor:block/greebles/hazard_stripe_edge_c00",
       "x": 180,
       "y": 90
+    },
+    "axis=z,edge=false,face=north,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c11",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,edge=false,face=north,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c01",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,edge=false,face=north,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c10",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,edge=false,face=north,neg_link=true,pos_link=true": [
+      {
+        "model": "nerodecor:block/greebles/hazard_stripe_c00",
+        "x": 90,
+        "y": 180
+      },
+      {
+        "model": "nerodecor:block/greebles/hazard_stripe_b_c00",
+        "x": 90,
+        "y": 180
+      }
+    ],
+    "axis=z,edge=true,face=north,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c11",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,edge=true,face=north,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c01",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,edge=true,face=north,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c10",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,edge=true,face=north,neg_link=true,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c00",
+      "x": 90,
+      "y": 180
+    },
+    "axis=x,edge=false,face=east,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c11",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,edge=false,face=east,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c01",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,edge=false,face=east,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c10",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,edge=false,face=east,neg_link=true,pos_link=true": [
+      {
+        "model": "nerodecor:block/greebles/hazard_stripe_c00",
+        "x": 90,
+        "y": 270
+      },
+      {
+        "model": "nerodecor:block/greebles/hazard_stripe_b_c00",
+        "x": 90,
+        "y": 270
+      }
+    ],
+    "axis=x,edge=true,face=east,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c11",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,edge=true,face=east,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c01",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,edge=true,face=east,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c10",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,edge=true,face=east,neg_link=true,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c00",
+      "x": 90,
+      "y": 270
+    },
+    "axis=z,edge=false,face=south,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c11",
+      "x": 90
+    },
+    "axis=z,edge=false,face=south,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c10",
+      "x": 90
+    },
+    "axis=z,edge=false,face=south,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c01",
+      "x": 90
+    },
+    "axis=z,edge=false,face=south,neg_link=true,pos_link=true": [
+      {
+        "model": "nerodecor:block/greebles/hazard_stripe_c00",
+        "x": 90
+      },
+      {
+        "model": "nerodecor:block/greebles/hazard_stripe_b_c00",
+        "x": 90
+      }
+    ],
+    "axis=z,edge=true,face=south,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c11",
+      "x": 90
+    },
+    "axis=z,edge=true,face=south,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c10",
+      "x": 90
+    },
+    "axis=z,edge=true,face=south,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c01",
+      "x": 90
+    },
+    "axis=z,edge=true,face=south,neg_link=true,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c00",
+      "x": 90
+    },
+    "axis=x,edge=false,face=west,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c11",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,edge=false,face=west,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c10",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,edge=false,face=west,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c01",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,edge=false,face=west,neg_link=true,pos_link=true": [
+      {
+        "model": "nerodecor:block/greebles/hazard_stripe_c00",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "nerodecor:block/greebles/hazard_stripe_b_c00",
+        "x": 90,
+        "y": 90
+      }
+    ],
+    "axis=x,edge=true,face=west,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c11",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,edge=true,face=west,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c10",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,edge=true,face=west,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c01",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,edge=true,face=west,neg_link=true,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c00",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,edge=false,face=down,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c11"
+    },
+    "axis=y,edge=false,face=down,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c10"
+    },
+    "axis=y,edge=false,face=down,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c01"
+    },
+    "axis=y,edge=false,face=down,neg_link=true,pos_link=true": [
+      {
+        "model": "nerodecor:block/greebles/hazard_stripe_c00"
+      },
+      {
+        "model": "nerodecor:block/greebles/hazard_stripe_b_c00"
+      }
+    ],
+    "axis=y,edge=true,face=down,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c11"
+    },
+    "axis=y,edge=true,face=down,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c10"
+    },
+    "axis=y,edge=true,face=down,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c01"
+    },
+    "axis=y,edge=true,face=down,neg_link=true,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c00"
+    },
+    "axis=y,edge=false,face=up,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c11",
+      "x": 180
+    },
+    "axis=y,edge=false,face=up,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c10",
+      "x": 180
+    },
+    "axis=y,edge=false,face=up,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_c01",
+      "x": 180
+    },
+    "axis=y,edge=false,face=up,neg_link=true,pos_link=true": [
+      {
+        "model": "nerodecor:block/greebles/hazard_stripe_c00",
+        "x": 180
+      },
+      {
+        "model": "nerodecor:block/greebles/hazard_stripe_b_c00",
+        "x": 180
+      }
+    ],
+    "axis=y,edge=true,face=up,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c11",
+      "x": 180
+    },
+    "axis=y,edge=true,face=up,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c10",
+      "x": 180
+    },
+    "axis=y,edge=true,face=up,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c01",
+      "x": 180
+    },
+    "axis=y,edge=true,face=up,neg_link=true,pos_link=true": {
+      "model": "nerodecor:block/greebles/hazard_stripe_edge_c00",
+      "x": 180
     }
   }
 }
