@@ -725,6 +725,12 @@ def emit_tinted_templates():
             "parent": "minecraft:block/%s" % template, "elements": tinted}
 
 
+# Every element-based model inherits minecraft:block/block, which carries vanilla's block display
+# transforms (gui 0.625, third person 0.375, first person 0.4, ground 0.25, fixed 0.5). A model with
+# no parent has no display transforms, so its item renders at full block size in the hand (issue #3).
+BLOCK_PARENT = "minecraft:block/block"
+
+
 def tex(t):
     return "%s:block/%s" % (NS, t)
 
@@ -753,7 +759,7 @@ def emit_neon_shim(name, t):
     faces = {face: {"uv": [0, 0, 16, 16], "texture": "#all", "tintindex": 0, "cullface": face}
              for face in ("north", "east", "south", "west", "up", "down")}
     files["assets/%s/models/block/%s.json" % (NS, name)] = {
-        "textures": {"particle": tex(t), "all": tex(t)},
+        "parent": BLOCK_PARENT, "textures": {"particle": tex(t), "all": tex(t)},
         "elements": [{"from": [0, 0, 0], "to": [16, 16, 16], "faces": faces}], "render_type": "minecraft:cutout"}
     files["assets/%s/models/item/%s.json" % (NS, name)] = {"parent": "%s:block/%s" % (NS, name)}
     files["assets/%s/items/%s.json" % (NS, name)] = {
@@ -796,7 +802,7 @@ def emit_cube(name, t, fam):
     # (vanilla cube_all has no tintindex). NATURAL colour = white = the base texture unchanged.
     faces = {face: {"uv": [0, 0, 16, 16], "texture": "#all", "tintindex": 0, "cullface": face}
              for face in ("north", "east", "south", "west", "up", "down")}
-    model = {"textures": {"particle": tex(t), "all": tex(t)},
+    model = {"parent": BLOCK_PARENT, "textures": {"particle": tex(t), "all": tex(t)},
              "elements": [{"from": [0, 0, 0], "to": [16, 16, 16], "faces": faces}]}
     rt = render_type(fam)
     if rt:
@@ -1095,7 +1101,7 @@ def _core_elements(glow, emit):
 
 
 def _model(textures, elements):
-    return {"textures": textures, "elements": elements}
+    return {"parent": BLOCK_PARENT, "textures": textures, "elements": elements}
 
 
 def _lum_tex(name, glow, base=None):

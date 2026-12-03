@@ -1,4 +1,5 @@
 {
+  "parent": "minecraft:block/block",
   "textures": {
     "particle": "nerodecor:block/aurora_glass",
     "all": "nerodecor:block/aurora_glass_f15"

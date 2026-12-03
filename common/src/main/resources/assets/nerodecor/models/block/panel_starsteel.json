@@ -1,4 +1,5 @@
 {
+  "parent": "minecraft:block/block",
   "textures": {
     "particle": "nerodecor:block/panel_starsteel",
     "all": "nerodecor:block/panel_starsteel"
