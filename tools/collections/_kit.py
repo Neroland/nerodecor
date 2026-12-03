@@ -926,6 +926,33 @@ def loot_26_3(table):
 
 
 
+# Run axis the Java blocks fall back to when a state's axis is the face's own axis (unreachable in
+# normal play, but every state still needs a model): ModelShapes.cross(face, face is Y ? Z : Y).
+_OFF_PLANE_AXIS = {"down": "x", "up": "x", "west": "z", "east": "z", "north": "x", "south": "x"}
+_FACE_AXIS = {"down": "y", "up": "y", "west": "x", "east": "x", "north": "z", "south": "z"}
+
+
+def cover_off_plane(bs):
+    """Adds a variant for every face/axis state whose axis is perpendicular to the mounting plane,
+    reusing the model of the in-plane fallback axis. Without these the model manager warns
+    "Missing model for variant" for each such state at resource load."""
+    variants = bs.get("variants") if isinstance(bs, dict) else None
+    if not variants:
+        return bs
+    added = {}
+    for key, v in variants.items():
+        props = dict(kv.split("=", 1) for kv in key.split(",") if "=" in kv)
+        face, axis = props.get("face"), props.get("axis")
+        if face not in _OFF_PLANE_AXIS or axis != _OFF_PLANE_AXIS[face]:
+            continue
+        props["axis"] = _FACE_AXIS[face]
+        alt = ",".join("%s=%s" % kv for kv in props.items())
+        if alt not in variants and alt not in added:
+            added[alt] = v
+    variants.update(added)
+    return bs
+
+
 def block_json(coll, b, data=True):
     """Every JSON file for one block: {rel_path: obj}, relative to common/src/main/resources.
     data=False leaves out the data files (loot tables, recipe): the block is not registered in Java yet."""
@@ -933,6 +960,7 @@ def block_json(coll, b, data=True):
     c = Ctx(coll, b)
     fn = custom_json if b.shape == "custom" else EMITTERS[(b.shape, b.connects)]
     models, bs, item_model = fn(c, b)
+    bs = cover_off_plane(bs)
     out = {}
     for name, m in models.items():
         validate_model("%s/%s" % (coll, name), m)

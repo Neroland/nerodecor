@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.11.4] - 2026-12-03
+
+### Fixed
+
+- No more "Missing model for variant" warnings at resource load for the Light Strip, Neon Tube, Glyph Strip,
+  Hazard Stripe, Pipe Bracket, Ticker Strip and Cable Tray. Their blockstates only listed states whose run axis
+  lies in the mounting face, but the blocks also have states with the axis pointing out of the face (never
+  produced by placement or rotation). Those states now reuse the model of the axis the block's shape already
+  falls back to, so every state has a model.
+
 ## [0.11.3] - 2026-12-03
 
 ### Changed

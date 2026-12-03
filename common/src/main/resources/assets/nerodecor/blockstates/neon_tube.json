@@ -423,6 +423,214 @@
       "model": "nerodecor:block/chroma_lights/neon_tube_bend_np",
       "x": 90,
       "y": 270
+    },
+    "axis=y,face=down,neg_link=false,pos_link=false,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c11"
+    },
+    "axis=y,face=down,neg_link=false,pos_link=false,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_nn"
+    },
+    "axis=y,face=down,neg_link=true,pos_link=false,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c10"
+    },
+    "axis=y,face=down,neg_link=true,pos_link=false,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_np"
+    },
+    "axis=y,face=down,neg_link=false,pos_link=true,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c01"
+    },
+    "axis=y,face=down,neg_link=false,pos_link=true,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_pn"
+    },
+    "axis=y,face=down,neg_link=true,pos_link=true,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c00"
+    },
+    "axis=y,face=down,neg_link=true,pos_link=true,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_pp"
+    },
+    "axis=y,face=up,neg_link=false,pos_link=false,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c11",
+      "x": 180
+    },
+    "axis=y,face=up,neg_link=false,pos_link=false,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_np",
+      "x": 180
+    },
+    "axis=y,face=up,neg_link=true,pos_link=false,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c10",
+      "x": 180
+    },
+    "axis=y,face=up,neg_link=true,pos_link=false,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_nn",
+      "x": 180
+    },
+    "axis=y,face=up,neg_link=false,pos_link=true,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c01",
+      "x": 180
+    },
+    "axis=y,face=up,neg_link=false,pos_link=true,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_pp",
+      "x": 180
+    },
+    "axis=y,face=up,neg_link=true,pos_link=true,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c00",
+      "x": 180
+    },
+    "axis=y,face=up,neg_link=true,pos_link=true,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_pn",
+      "x": 180
+    },
+    "axis=z,face=north,neg_link=false,pos_link=false,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c11",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,face=north,neg_link=false,pos_link=false,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_pn",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,face=north,neg_link=true,pos_link=false,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c01",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,face=north,neg_link=true,pos_link=false,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_pp",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,face=north,neg_link=false,pos_link=true,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c10",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,face=north,neg_link=false,pos_link=true,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_nn",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,face=north,neg_link=true,pos_link=true,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c00",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,face=north,neg_link=true,pos_link=true,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_np",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,face=south,neg_link=false,pos_link=false,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c11",
+      "x": 90
+    },
+    "axis=z,face=south,neg_link=false,pos_link=false,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_nn",
+      "x": 90
+    },
+    "axis=z,face=south,neg_link=true,pos_link=false,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c10",
+      "x": 90
+    },
+    "axis=z,face=south,neg_link=true,pos_link=false,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_np",
+      "x": 90
+    },
+    "axis=z,face=south,neg_link=false,pos_link=true,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c01",
+      "x": 90
+    },
+    "axis=z,face=south,neg_link=false,pos_link=true,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_pn",
+      "x": 90
+    },
+    "axis=z,face=south,neg_link=true,pos_link=true,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c00",
+      "x": 90
+    },
+    "axis=z,face=south,neg_link=true,pos_link=true,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_pp",
+      "x": 90
+    },
+    "axis=x,face=west,neg_link=false,pos_link=false,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c11",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,face=west,neg_link=false,pos_link=false,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_nn",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,face=west,neg_link=true,pos_link=false,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c10",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,face=west,neg_link=true,pos_link=false,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_np",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,face=west,neg_link=false,pos_link=true,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c01",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,face=west,neg_link=false,pos_link=true,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_pn",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,face=west,neg_link=true,pos_link=true,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c00",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,face=west,neg_link=true,pos_link=true,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_pp",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,face=east,neg_link=false,pos_link=false,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c11",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,face=east,neg_link=false,pos_link=false,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_pn",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,face=east,neg_link=true,pos_link=false,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c01",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,face=east,neg_link=true,pos_link=false,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_pp",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,face=east,neg_link=false,pos_link=true,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c10",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,face=east,neg_link=false,pos_link=true,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_nn",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,face=east,neg_link=true,pos_link=true,shape=straight": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_c00",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,face=east,neg_link=true,pos_link=true,shape=bend": {
+      "model": "nerodecor:block/chroma_lights/neon_tube_bend_np",
+      "x": 90,
+      "y": 270
     }
   }
 }

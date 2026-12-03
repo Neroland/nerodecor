@@ -215,6 +215,110 @@
       "model": "nerodecor:block/holo/ticker_strip_c00",
       "x": 90,
       "y": 270
+    },
+    "axis=y,face=down,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/holo/ticker_strip_c11"
+    },
+    "axis=y,face=down,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/holo/ticker_strip_c10"
+    },
+    "axis=y,face=down,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/holo/ticker_strip_c01"
+    },
+    "axis=y,face=down,neg_link=true,pos_link=true": {
+      "model": "nerodecor:block/holo/ticker_strip_c00"
+    },
+    "axis=y,face=up,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/holo/ticker_strip_c11",
+      "x": 180
+    },
+    "axis=y,face=up,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/holo/ticker_strip_c10",
+      "x": 180
+    },
+    "axis=y,face=up,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/holo/ticker_strip_c01",
+      "x": 180
+    },
+    "axis=y,face=up,neg_link=true,pos_link=true": {
+      "model": "nerodecor:block/holo/ticker_strip_c00",
+      "x": 180
+    },
+    "axis=z,face=north,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/holo/ticker_strip_c11",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,face=north,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/holo/ticker_strip_c01",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,face=north,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/holo/ticker_strip_c10",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,face=north,neg_link=true,pos_link=true": {
+      "model": "nerodecor:block/holo/ticker_strip_c00",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,face=south,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/holo/ticker_strip_c11",
+      "x": 90
+    },
+    "axis=z,face=south,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/holo/ticker_strip_c10",
+      "x": 90
+    },
+    "axis=z,face=south,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/holo/ticker_strip_c01",
+      "x": 90
+    },
+    "axis=z,face=south,neg_link=true,pos_link=true": {
+      "model": "nerodecor:block/holo/ticker_strip_c00",
+      "x": 90
+    },
+    "axis=x,face=west,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/holo/ticker_strip_c11",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,face=west,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/holo/ticker_strip_c10",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,face=west,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/holo/ticker_strip_c01",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,face=west,neg_link=true,pos_link=true": {
+      "model": "nerodecor:block/holo/ticker_strip_c00",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,face=east,neg_link=false,pos_link=false": {
+      "model": "nerodecor:block/holo/ticker_strip_c11",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,face=east,neg_link=true,pos_link=false": {
+      "model": "nerodecor:block/holo/ticker_strip_c01",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,face=east,neg_link=false,pos_link=true": {
+      "model": "nerodecor:block/holo/ticker_strip_c10",
+      "x": 90,
+      "y": 270
+    },
+    "axis=x,face=east,neg_link=true,pos_link=true": {
+      "model": "nerodecor:block/holo/ticker_strip_c00",
+      "x": 90,
+      "y": 270
     }
   }
 }
