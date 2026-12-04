@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.13.0] - 2026-12-04
+
+### Added
+
+- **Create compatibility (optional, data only).** The Chroma Hub is tagged `create:non_movable`, so a contraption
+  cannot carry a hub away from the network recorded at its place in the world (break and re-place a hub to move
+  it, as before). The tag loads only when Create is installed (Forge 1.20.1, Fabric 1.20.1, NeoForge 1.21.1);
+  NeroDecor does not depend on Create. New wiki page `Create-Compatibility.md`.
+
+### Changed
+
+- Neroland Core 1.26.4 is the compiled version; dev runs use NeroLink 1.7.2.
+- Loader patch updates: NeoForge 21.1.268 (1.21.1), 26.1.2.130, 26.2.0.95 and 26.3.0.119; Forge 47.1.47 (1.20.1)
+  and 66.1.9 (26.3); Fabric API 0.92.13 (1.20.1), 0.116.19 (1.21.1), 0.141.7 (1.21.11), 0.155.4 (26.1.2) and
+  0.161.1 (26.2).
+
 ## [0.12.0] - 2026-12-04
 
 ### Added

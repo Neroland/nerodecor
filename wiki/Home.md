@@ -3,7 +3,7 @@
 Player- and contributor-facing documentation for **NeroDecor**, part of the Neroland ecosystem.
 Built on **Neroland Core**.
 
-NeroDecor requires **Neroland Core 1.24.0 or newer** (below 2.0). Fabric supports Minecraft 1.20 through 1.20.6. Forge supports 1.20 through 1.20.4 and 1.20.6. NeoForge supports 1.20.2 through 1.20.6, with the Forge jar for legacy NeoForge 1.20.1.
+NeroDecor requires **Neroland Core 1.26.4 or newer** (below 2.0). Fabric supports Minecraft 1.20 through 1.20.6. Forge supports 1.20 through 1.20.4 and 1.20.6. NeoForge supports 1.20.2 through 1.20.6, with the Forge jar for legacy NeoForge 1.20.1.
 
 > **Status:** beta — version `0.8.0-beta.1` "Chroma". Paintable hull, panel and glass families, the Luminous
 > collection, 106 new blocks in ten collections, and the Chroma system: hubs that colour and animate linked
@@ -53,6 +53,8 @@ Minecraft 1.20.5 on NeoForge requires loader 20.5.21-beta.
 
 - [Recipes](Recipes.md) — how every block and Chroma tool is crafted (vanilla materials, no gate),
   stonecutter routes and recipe-book unlocks.
+- [Create Compatibility](Create-Compatibility.md) — the Chroma Hub stays put when a Create contraption moves;
+  loads only when Create is installed.
 - [Colony Promenade](Colony-Promenade.md) — the Chroma-lit street and plaza NeroColonies colonies can build.
 - [Architect Quests](Architect-Quests.md) — the optional NeroQuests chapter: crafting and collection
   quests across the NeroDecor families.
