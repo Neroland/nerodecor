@@ -53,6 +53,7 @@ Minecraft 1.20.5 on NeoForge requires loader 20.5.21-beta.
 
 - [Recipes](Recipes.md) — how every block and Chroma tool is crafted (vanilla materials, no gate),
   stonecutter routes and recipe-book unlocks.
+- [Colony Promenade](Colony-Promenade.md) — the Chroma-lit street and plaza NeroColonies colonies can build.
 - [Architect Quests](Architect-Quests.md) — the optional NeroQuests chapter: crafting and collection
   quests across the NeroDecor families.
 - [Companion Link Module](Link-Module.md) — link schema 2: the palette and block catalogue a NeroLink

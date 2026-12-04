@@ -1,0 +1,7 @@
+{
+  "buildings": [
+    {"building": "nerodecor:promenade_1", "bonus": 2},
+    {"building": "nerodecor:promenade_2", "bonus": 3},
+    {"building": "nerodecor:promenade_3", "bonus": 4}
+  ]
+}
