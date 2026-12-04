@@ -36,6 +36,11 @@ only when the whole bill (NeroDecor blocks only) is in colony storage. A colony 
   play there during the day, the same as at NeroColonies' own Well Plaza or Market Square.
 - Every level opens a place in the colony's **Lamplighter** trade, the same as the Planning Hall. How many
   Lamplighters a colony may have is set by NeroColonies' Lamplighter trade, not by the Promenade.
+- It **raises the colony's morale**. While the Promenade stands finished, the colony's morale target gains a
+  bonus: **+2** for level I, **+3** for level II and **+4** for level III, in morale points on NeroColonies' 0 to
+  100 scale. Morale moves toward the new target gradually, as it always does. Only the best morale building
+  counts, never a sum, and a server can lower or turn off the bonus with NeroColonies' `moraleBuildingBonusCap`
+  and `moraleBuildingBonus` settings. `/nerocolonies colony info` shows the bonus.
 
 ## The Chroma lights
 
@@ -64,6 +69,18 @@ The Promenade stores nothing about anyone. Linking its lights to a hub follows t
 
 ## For pack makers
 
-The blueprints are under `data/nerodecor/nerocolonies/blueprints/promenade_{1,2,3}.json`. A data pack can
-replace them; NeroColonies checks them when it loads them and drops a file that breaks its rules, with the reason
+The blueprints are under `data/nerodecor/nerocolonies/blueprints/promenade_{1,2,3}.json`, and the morale bonus
+is in `data/nerodecor/nerocolonies/morale/promenade.json`:
+
+```json
+{
+  "buildings": [
+    {"building": "nerodecor:promenade_1", "bonus": 2},
+    {"building": "nerodecor:promenade_2", "bonus": 3},
+    {"building": "nerodecor:promenade_3", "bonus": 4}
+  ]
+}
+```
+
+A data pack can replace them; NeroColonies checks them when it loads them and drops a file that breaks its rules, with the reason
 in its log.

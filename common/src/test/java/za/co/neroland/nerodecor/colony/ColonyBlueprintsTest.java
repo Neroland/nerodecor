@@ -39,7 +39,9 @@ import za.co.neroland.nerodecor.content.DecorColor;
  * and the Lamplighter trade on every level, only blocks from the safe list (no block entity, nothing that records
  * anything, never a Chroma Hub), every property a value the block knows, more fittings per level, and a lower level's
  * fittings on the same plot cells in the levels above. {@code tools/gen_colony_blueprints.py --check} is the fuller
- * structural check (reachability, light, floating blocks).
+ * structural check (reachability, light, floating blocks). The building morale file beside the blueprints
+ * ({@code data/nerodecor/nerocolonies/morale/promenade.json}) names every level once with a rising {@code bonus} of 1
+ * to 10 morale points, the rules NeroColonies' {@code MoraleBonusRules} applies.
  */
 class ColonyBlueprintsTest {
 
@@ -54,6 +56,8 @@ class ColonyBlueprintsTest {
     /** Fittings: placed once and kept by every higher level. */
     private static final Set<String> FITTINGS = Set.of("nerodecor:light_pillar", "nerodecor:halo_ring",
             "nerodecor:chroma_cube", "nerodecor:planter", "nerodecor:lab_stool", "nerodecor:lab_bench");
+    /** NeroColonies' MoraleBonusRules.MAX_BONUS. */
+    private static final int MAX_MORALE_BONUS = 10;
     /** Fittings per level (counted from the shipped files). */
     private static final int[] COUNTS = {26, 54, 115};
 
@@ -280,6 +284,34 @@ class ColonyBlueprintsTest {
         Path data = resources().resolve("data/nerodecor/nerocolonies");
         for (String folder : List.of("tending", "crops", "export_sales", "wonders")) {
             assertFalse(Files.exists(data.resolve(folder)), "the Promenade ships no " + folder + " file");
+        }
+    }
+
+    @Test
+    @DisplayName("the building morale file names every Promenade level once, with a rising bonus of 1 to 10")
+    void moraleFile() throws IOException {
+        Path file = resources().resolve("data/nerodecor/nerocolonies/morale/promenade.json");
+        assertTrue(Files.exists(file), "the Promenade ships no building morale file");
+        Path folder = file.getParent();
+        try (Stream<Path> list = Files.list(folder)) {
+            assertEquals(List.of(file), list.toList(), "the morale folder holds only promenade.json");
+        }
+        JsonObject json = read(file);
+        assertEquals(Set.of("buildings"), json.keySet(), "unknown fields in the building morale file");
+        JsonArray buildings = json.getAsJsonArray("buildings");
+        assertEquals(LEVELS.size(), buildings.size(), "one entry per level");
+        int last = 0;
+        for (int i = 0; i < buildings.size(); i++) {
+            JsonObject entry = buildings.get(i).getAsJsonObject();
+            assertEquals(Set.of("building", "bonus"), entry.keySet(), "entry " + i);
+            assertEquals("nerodecor:" + LEVELS.get(i), entry.get("building").getAsString(), "entry " + i);
+            assertTrue(entry.get("bonus").getAsJsonPrimitive().isNumber(), "entry " + i + " bonus");
+            int bonus = entry.get("bonus").getAsInt();
+            assertEquals(entry.get("bonus").getAsDouble(), bonus, "entry " + i + " bonus is a whole number");
+            assertTrue(bonus >= 1 && bonus <= MAX_MORALE_BONUS, "entry " + i + " bonus must be 1 to "
+                    + MAX_MORALE_BONUS);
+            assertTrue(bonus > last, LEVELS.get(i) + "'s bonus does not rise");
+            last = bonus;
         }
     }
 

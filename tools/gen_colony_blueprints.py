@@ -7,8 +7,10 @@ Run from the repository root:
     python3 tools/gen_colony_blueprints.py --check   # check the shipped JSON only (fails on drift)
 
 NeroColonies (1.0.0+) builds blueprints another mod ships under ``data/<modid>/nerocolonies/blueprints/``.
-NeroDecor ships one chain there, the Promenade, levels I to III. It is data only: NeroDecor never depends on
-NeroColonies, and nothing here gates a NeroDecor block, recipe or item.
+NeroDecor ships one chain there, the Promenade, levels I to III, and a building morale file
+(``data/nerodecor/nerocolonies/morale/promenade.json``, NeroColonies 1.0.0+) that raises the morale target of a
+colony with a finished Promenade, more for each level. Both are data only: NeroDecor never depends on NeroColonies,
+and nothing here gates a NeroDecor block, recipe or item.
 
 What it is: an open, Chroma-lit street that grows into a plaza. Level I is a street piece: starsteel paving, a
 tread-plate carriageway with a glowing Floor Tile centre line, planter runs, stools and four lamp posts (two Light
@@ -36,7 +38,8 @@ and every property it is given one the blockstate (or the block's own code) know
 limits; a full floor; a south entrance; every standing cell of the street reachable on foot from it; block light of
 at least 1 on every standing cell, open or roofed; no floating block; upgrades never shrink; lower fittings standing
 in every higher level; more fittings and a rising bill per level; the role and the trade on every level; display
-names in ``en_us``. ``--check`` also fails on drift.
+names in ``en_us``; and the building morale file, one entry per level with a rising ``bonus`` of 1 to 10. ``--check``
+also fails on drift.
 
 Coordinates: x runs west -> east, z runs north -> south, y up. The FRONT is the +Z (south) side, where the
 entrance is. Layer 0 is the floor. The plot of the chain is its top level's footprint; a lower level stands
@@ -57,6 +60,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = os.path.join(ROOT, "common", "src", "main", "resources")
 DATA = os.path.join(RES, "data", "nerodecor", "nerocolonies")
 OUT_DIR = os.path.join(DATA, "blueprints")
+MORALE_FILE = os.path.join(DATA, "morale", "promenade.json")
 LANG = os.path.join(RES, "assets", "nerodecor", "lang", "en_us.json")
 BLOCKSTATES = os.path.join(RES, "assets", "nerodecor", "blockstates")
 ITEMS = os.path.join(RES, "assets", "nerodecor", "items")
@@ -146,6 +150,9 @@ HEIGHT = {1: 4, 2: 4, 3: 7}
 NAMES = {1: "Promenade I", 2: "Promenade II", 3: "Promenade III"}
 STAGE = {1: "settled", 2: "growing", 3: "thriving"}
 MAX_PER_COLONY = 1
+# Morale points a finished level adds to its colony's morale target while it is the colony's best morale building.
+MORALE_BONUS = {1: 2, 2: 3, 3: 4}
+MAX_MORALE_BONUS = 10         # NeroColonies' MoraleBonusRules.MAX_BONUS
 
 # A lamp post: two Light Pillars under a Halo Ring.
 POSTS = {
@@ -617,6 +624,41 @@ def check_chain(docs):
     return problems
 
 
+def morale_doc():
+    """The building morale file: one entry per level, its bonus rising with the level."""
+    return {"buildings": [{"building": "%s:%s" % (OWN, bid_of(level)), "bonus": MORALE_BONUS[level]}
+                          for level in LEVELS]}
+
+
+def morale_dumps(doc):
+    lines = ["{", '  "buildings": [']
+    entries = doc["buildings"]
+    for i, entry in enumerate(entries):
+        lines.append("    %s%s" % (json.dumps(entry), "," if i < len(entries) - 1 else ""))
+    lines.append("  ]")
+    lines.append("}")
+    return "\n".join(lines) + "\n"
+
+
+def check_morale(doc, docs):
+    """The building morale file: every level named once, in its own namespace, with a rising bonus of 1 to 10."""
+    problems = []
+    entries = doc.get("buildings", [])
+    named = [e.get("building") for e in entries]
+    if sorted(named) != sorted("%s:%s" % (OWN, bid) for bid in docs):
+        problems.append("building morale names %s, not every Promenade level" % named)
+    last = 0
+    for entry in entries:
+        bonus = entry.get("bonus")
+        if not isinstance(bonus, int) or isinstance(bonus, bool) or bonus < 1 or bonus > MAX_MORALE_BONUS:
+            problems.append("building morale %s: bonus must be 1 to %d" % (entry.get("building"), MAX_MORALE_BONUS))
+        elif bonus <= last:
+            problems.append("building morale %s: bonus does not rise" % entry.get("building"))
+        else:
+            last = bonus
+    return problems
+
+
 def load_lang():
     with open(LANG, encoding="utf-8") as f:
         return json.load(f)
@@ -649,9 +691,10 @@ def main(argv):
     check_only = "--check" in argv
     docs = build()
     texts = {os.path.join(OUT_DIR, bid + ".json"): dumps(doc) for bid, doc in docs.items()}
+    morale_text = morale_dumps(morale_doc())
     drift = 0
     if check_only:
-        for path, text in sorted(texts.items()):
+        for path, text in sorted(list(texts.items()) + [(MORALE_FILE, morale_text)]):
             if not os.path.exists(path) or open(path, encoding="utf-8").read() != text:
                 print("DRIFT %s" % os.path.relpath(path, ROOT))
                 drift += 1
@@ -668,8 +711,11 @@ def main(argv):
         for path, text in texts.items():
             with open(path, "w", encoding="utf-8", newline="\n") as f:
                 f.write(text)
-        print("wrote %d blueprints" % len(docs))
-    for path in texts:
+        os.makedirs(os.path.dirname(MORALE_FILE), exist_ok=True)
+        with open(MORALE_FILE, "w", encoding="utf-8", newline="\n") as f:
+            f.write(morale_text)
+        print("wrote %d blueprints and the building morale file" % len(docs))
+    for path in list(texts) + [MORALE_FILE]:
         if os.path.exists(path):
             with open(path, encoding="utf-8") as f:
                 json.load(f)
@@ -688,7 +734,7 @@ def main(argv):
         for p in check(bid, docs[bid], lang, docs, states):
             print("ERROR %s: %s" % (bid, p))
             failed += 1
-    for p in check_chain(docs):
+    for p in check_chain(docs) + check_morale(morale_doc(), docs):
         print("ERROR %s" % p)
         failed += 1
     print("%d blueprints, %d problems" % (len(docs), failed))
