@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.13.0] - 2026-12-07
+
 ### Added
 
 - **Create compatibility (optional, data only).** The Chroma Hub is tagged `create:non_movable`, so a contraption
@@ -16,9 +18,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Neroland Core 1.26.4 is the compiled version; dev runs use NeroLink 1.7.2.
+- Neroland Core 1.29.0 is the compiled version; dev runs use NeroLink 1.7.2.
 - Loader patch updates: NeoForge 21.1.268 (1.21.1), 26.1.2.130, 26.2.0.95 and 26.3.0.119; Forge 66.1.9 (26.3); Fabric API 0.92.13 (1.20.1), 0.116.19 (1.21.1), 0.141.7 (1.21.11), 0.155.4 (26.1.2),
   0.161.1 (26.2) and 0.169.0 (26.3).
+- Dependencies: JEI 29.54.0.123 (26.1.2) and 31.25.0.136 (26.3); Neroland Gradle conventions 0.2.1.
+
+### Fixed
+
+- Crash reporting could crash the game. When another mod logged an error whose exception chain loops back on
+  itself (an exception suppressed by its own cause), NeroDecor's log listener followed the loop until the stack
+  overflowed, and the logging call that should only have reported the error threw instead. The listener now walks
+  each chain once, stops after 64 exceptions, and never lets a failure of its own reach the code that was logging.
+- The check that skips other mods' mixin failures stops after 32 causes, so a looping cause chain cannot hang it.
 
 ## [0.12.0] - 2026-12-04
 
