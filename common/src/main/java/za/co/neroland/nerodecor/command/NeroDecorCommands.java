@@ -23,6 +23,7 @@ import za.co.neroland.nerodecor.command.showroom.BlockGrid;
 import za.co.neroland.nerodecor.command.showroom.CameraPresets;
 import za.co.neroland.nerodecor.command.showroom.Showroom;
 import za.co.neroland.nerodecor.command.showroom.ShowroomScenes;
+import za.co.neroland.nerolandcore.command.CommandArguments;
 
 /**
  * Showcase commands. Every {@code /nerodecor gallery} subcommand needs operator permission (level 2): the showroom and
@@ -57,7 +58,7 @@ public final class NeroDecorCommands {
                 .then(Commands.literal("capture")
                         .requires(operator())
                         .then(Commands.literal("goto")
-                                .then(Commands.argument("preset", StringArgumentType.word())
+                                .then(Commands.argument("preset", CommandArguments.word())
                                         .executes(ctx -> captureGoto(ctx.getSource(),
                                                 StringArgumentType.getString(ctx, "preset"))))))
                 .then(ChromaPrivacyCommands.privacyNode())

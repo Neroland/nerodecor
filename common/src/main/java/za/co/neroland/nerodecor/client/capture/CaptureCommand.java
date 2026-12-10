@@ -7,6 +7,7 @@ import com.mojang.brigadier.builder.RequiredArgumentBuilder;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.protocol.game.ServerboundChatCommandPacket;
+import za.co.neroland.nerolandcore.command.CommandArguments;
 
 /**
  * The client-side {@code /nerodecor capture [showroom|grid|all|here] [count]} command, built once for every loader's
@@ -29,13 +30,13 @@ public final class CaptureCommand {
                 CaptureSession.HERE}) {
             capture.then(LiteralArgumentBuilder.<S>literal(target)
                     .executes(ctx -> CaptureSession.start(target, 0))
-                    .then(RequiredArgumentBuilder.<S, Integer>argument("count", IntegerArgumentType.integer(1, 64))
+                    .then(RequiredArgumentBuilder.<S, Integer>argument("count", CommandArguments.integer(1, 64))
                             .executes(ctx -> CaptureSession.start(target,
                                     IntegerArgumentType.getInteger(ctx, "count")))));
         }
         return LiteralArgumentBuilder.<S>literal("nerodecor")
                 .then(capture)
-                .then(RequiredArgumentBuilder.<S, String>argument("server", StringArgumentType.greedyString())
+                .then(RequiredArgumentBuilder.<S, String>argument("server", CommandArguments.greedyString())
                         .executes(ctx -> forward("nerodecor " + StringArgumentType.getString(ctx, "server"))));
     }
 
