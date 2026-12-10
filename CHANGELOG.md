@@ -18,10 +18,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Neroland Core 1.29.0 is the compiled version; dev runs use NeroLink 1.7.2.
+- Neroland Core 1.30.1 is the compiled version; dev runs use NeroLink 1.7.2.
 - Loader patch updates: NeoForge 21.1.268 (1.21.1), 26.1.2.130, 26.2.0.95 and 26.3.0.119; Forge 66.1.9 (26.3); Fabric API 0.92.13 (1.20.1), 0.116.19 (1.21.1), 0.141.7 (1.21.11), 0.155.4 (26.1.2),
   0.161.1 (26.2) and 0.169.0 (26.3).
-- Dependencies: JEI 29.54.0.123 (26.1.2) and 31.25.0.136 (26.3); Neroland Gradle conventions 0.2.1.
+- Dependencies: JEI 29.54.0.123 (26.1.2) and 31.25.0.136 (26.3); Neroland Gradle conventions 0.3.0.
 
 ### Fixed
 
