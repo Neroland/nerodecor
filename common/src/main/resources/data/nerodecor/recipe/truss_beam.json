@@ -2,10 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "pattern": [
     "I I",
-    " I ",
+    "BIB",
     "I I"
   ],
   "key": {
+    "B": "minecraft:iron_bars",
     "I": "minecraft:iron_ingot"
   },
   "result": {
