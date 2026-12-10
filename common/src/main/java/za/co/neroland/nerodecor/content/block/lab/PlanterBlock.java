@@ -39,7 +39,12 @@ public class PlanterBlock extends HorizontalRunBlock {
         }
         if (!level.isClientSide()) {
             level.setBlock(pos, state.setValue(PLANT, (state.getValue(PLANT) + 1) % 4), Block.UPDATE_ALL);
+            //? if >=26.4 {
+            /*SoundEvents.AZALEA_LEAVES.placeSound().ifPresent(
+                    sound -> level.playSound(null, pos, sound.value(), SoundSource.BLOCKS, 0.8F, 1.0F));
+            *///?} else {
             level.playSound(null, pos, SoundEvents.AZALEA_LEAVES_PLACE, SoundSource.BLOCKS, 0.8F, 1.0F);
+            //?}
         }
         return InteractionResult.SUCCESS;
     }

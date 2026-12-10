@@ -89,7 +89,12 @@ public final class ChromaPrivacyCommands {
 
     static Predicate<CommandSourceStack> operator() {
         //? if >=1.21.11 {
+        //? if >=26.4 {
+        /*return Commands.hasPermission(new net.minecraft.server.permissions.PermissionCheck.Require(
+                net.minecraft.server.permissions.Permissions.COMMANDS_GAMEMASTER));
+        *///?} else {
         return Commands.hasPermission(Commands.LEVEL_GAMEMASTERS);
+        //?}
         //?} else {
         /*return source -> source.hasPermission(Commands.LEVEL_GAMEMASTERS);
         *///?}

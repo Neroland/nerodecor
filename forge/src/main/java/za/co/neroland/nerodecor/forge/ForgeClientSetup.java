@@ -2,7 +2,7 @@ package za.co.neroland.nerodecor.forge;
 
 import java.util.List;
 
-//? if >=1.21.4 {
+//? if >=1.21.4 <26.4 {
 import net.minecraft.client.color.item.ItemTintSources;
 //?}
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
@@ -65,7 +65,13 @@ public final class ForgeClientSetup {
             event.register(ChromaTintBridge.PLAIN, ChromaTintBridge.plainBlocks());
         });
         *///?}
-        //? if >=1.21.4 {
+        //? if >=26.4 {
+        /*// Item paint tint. 26.4 keeps item tint source types in a client registry, which Forge freezes before mods
+        // load and fires no register event for; it is opened just long enough to add nerodecor:decor_color. This
+        // runs in the mod constructor, before the first resource reload parses the item definitions that name it.
+        registerClient(net.minecraft.client.core.registries.BuiltInClientRegistries.ITEM_TINT_SOURCE_TYPE,
+                DecorColorItemTint.ID, DecorColorItemTint.MAP_CODEC);
+        *///?} else if >=1.21.4 {
         // Item paint tint. Forge has no event for item tint source types (NeoForge's ItemTintSources has no
         // Forge equivalent through 26.3), but vanilla's ItemTintSources.ID_MAPPER is a public static field
         // on every 1.21.4+ version, so register the nerodecor:decor_color type there directly. This runs in
@@ -99,7 +105,11 @@ public final class ForgeClientSetup {
         /*MinecraftForge.EVENT_BUS.addListener((RegisterClientCommandsEvent event) ->
                 event.getDispatcher().register(CaptureCommand.<CommandSourceStack>node()));
         *///?}
-        //? if >=1.21.9 {
+        //? if >=26.4 {
+        /*// 26.4: renderers are client registries with no Forge register event; added in client setup.
+        net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent.getBus(modBusGroup)
+                .addListener(event -> event.enqueueWork(ForgeClientSetup::registerRenderers));
+        *///?} else if >=1.21.9 {
         EntityRenderersEvent.RegisterRenderers.BUS.addListener(ForgeClientSetup::onRegisterRenderers);
         //?} else if >=1.21.6 {
         /*EntityRenderersEvent.RegisterRenderers.getBus(modBusGroup).addListener(ForgeClientSetup::onRegisterRenderers);
@@ -108,6 +118,37 @@ public final class ForgeClientSetup {
         *///?}
     }
 
+    //? if >=26.4 {
+    /*@SuppressWarnings({"unchecked", "rawtypes"})
+    private static void registerRenderers() {
+        for (ClientRenderRegistry.BlockEntityRendererEntry e : ClientRenderRegistry.blockEntityRenderers()) {
+            registerClient(net.minecraft.client.core.registries.BuiltInClientRegistries.BLOCK_ENTITY_RENDERER,
+                    net.minecraft.core.registries.BuiltInRegistries.BLOCK_ENTITY_TYPE.getKey(
+                            (BlockEntityType) e.type().get()), e.provider());
+        }
+        for (ClientRenderRegistry.EntityRendererEntry e : ClientRenderRegistry.entityRenderers()) {
+            registerClient(net.minecraft.client.core.registries.BuiltInClientRegistries.ENTITY_RENDERER,
+                    net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getKey(
+                            (EntityType) e.type().get()), (EntityRendererProvider) e.provider());
+        }
+    }
+
+    // 26.4 keeps screens/renderers in client registries. Forge 26.4 freezes them before mods load and fires no
+    // register event for them, so each registry is opened just long enough to add this mod's entries.
+    @SuppressWarnings("unchecked")
+    private static <T> void registerClient(net.minecraft.core.Registry<T> registry,
+            net.minecraft.resources.Identifier id, T value) {
+        net.minecraft.core.MappedRegistry<T> mapped = (net.minecraft.core.MappedRegistry<T>) registry;
+        synchronized (mapped) {
+            mapped.unfreeze();
+            try {
+                net.minecraft.core.Registry.register(mapped, id, value);
+            } finally {
+                mapped.freeze();
+            }
+        }
+    }
+    *///?} else {
     @SuppressWarnings({"unchecked", "rawtypes"})
     private static void onRegisterRenderers(EntityRenderersEvent.RegisterRenderers event) {
         for (ClientRenderRegistry.BlockEntityRendererEntry e : ClientRenderRegistry.blockEntityRenderers()) {
@@ -117,4 +158,5 @@ public final class ForgeClientSetup {
             event.registerEntityRenderer((EntityType) e.type().get(), (EntityRendererProvider) e.provider());
         }
     }
+    //?}
 }
