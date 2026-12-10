@@ -7,21 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.13.0] - 2026-12-07
-
-### Added
-
-- **Create compatibility (optional, data only).** The Chroma Hub is tagged `create:non_movable`, so a contraption
-  cannot carry a hub away from the network recorded at its place in the world (break and re-place a hub to move
-  it, as before). The tag loads only when Create is installed (Forge 1.20.1, Fabric 1.20.1, NeoForge 1.21.1);
-  NeroDecor does not depend on Create. New wiki page `Create-Compatibility.md`.
-
-### Changed
-
-- Neroland Core 1.30.1 is the compiled version; dev runs use NeroLink 1.7.2.
-- Loader patch updates: NeoForge 21.1.268 (1.21.1), 26.1.2.130, 26.2.0.95 and 26.3.0.119; Forge 66.1.9 (26.3); Fabric API 0.92.13 (1.20.1), 0.116.19 (1.21.1), 0.141.7 (1.21.11), 0.155.4 (26.1.2),
-  0.161.1 (26.2) and 0.169.0 (26.3).
-- Dependencies: JEI 29.54.0.123 (26.1.2) and 31.25.0.136 (26.3); Neroland Gradle conventions 0.3.0.
+## [0.14.1] - 2026-12-10
 
 ### Fixed
 
@@ -30,6 +16,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   overflowed, and the logging call that should only have reported the error threw instead. The listener now walks
   each chain once, stops after 64 exceptions, and never lets a failure of its own reach the code that was logging.
 - The check that skips other mods' mixin failures stops after 32 causes, so a looping cause chain cannot hang it.
+
+### Changed
+
+- Dependencies: Neroland Core 1.31.1.
+
+## [0.14.0] - 2026-12-08
+
+### Added
+
+- Minecraft 26.4 on NeoForge, Fabric and Forge.
+- The code is updated for the Minecraft 26.4 API (block sound sets, menu slot sections, the new screen, command permission and client registry calls).
+- **Create compatibility (optional, data only).** The Chroma Hub is tagged `create:non_movable`, so a contraption
+  cannot carry a hub away from the network recorded at its place in the world (break and re-place a hub to move
+  it, as before). The tag loads only when Create is installed (Forge 1.20.1, Fabric 1.20.1, NeoForge 1.21.1);
+  NeroDecor does not depend on Create. New wiki page `Create-Compatibility.md`.
+
+### Changed
+
+- Dependencies: Forge 26.4-67.0.0, NeoForge 26.4.0.4-beta, Fabric API 0.169.3+26.4, Neroland Core 1.31.0, Forge 26.2-65.1.7, Forge 26.3-66.1.11, JEI 29.54.0.123 (26.1.2), JEI 31.25.0.136
+  (26.3), the Neroland convention plugins 0.3.0.
+- Neroland Core 1.26.4 is the compiled version; dev runs use NeroLink 1.7.2.
+- Loader patch updates: NeoForge 21.1.268 (1.21.1), 26.1.2.130, 26.2.0.95 and 26.3.0.119; Forge 66.1.9 (26.3); Fabric API 0.92.13 (1.20.1), 0.116.19 (1.21.1), 0.141.7 (1.21.11), 0.155.4 (26.1.2),
+  0.161.1 (26.2) and 0.169.0 (26.3).
 
 ## [0.12.0] - 2026-12-04
 

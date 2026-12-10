@@ -5,7 +5,11 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.level.block.Block;
+//? if >=26.4 {
+/*import net.minecraft.world.level.block.sounds.BlockSoundSets;
+*///?} else {
 import net.minecraft.world.level.block.SoundType;
+//?}
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
@@ -69,7 +73,11 @@ public final class LabGantryConduitsBlocks {
             key -> new CabinetBlock(furniture(key), ModelShapes.box(0, 0, 0, 16, 16, 16),
                     ModelShapes.box(0, 0, 0, 16, 16, 16), SoundEvents.IRON_TRAPDOOR_OPEN, SoundEvents.IRON_TRAPDOOR_CLOSE));
     public static final RegistryEntry<Block> SPECIMEN_TANK = CollectionRegistries.block("specimen_tank",
+            //? if >=26.4 {
+            /*key -> new SpecimenTankBlock(furniture(key).sound(BlockSoundSets.GLASS).lightLevel(state -> 6)));
+            *///?} else {
             key -> new SpecimenTankBlock(furniture(key).sound(SoundType.GLASS).lightLevel(state -> 6)));
+            //?}
     public static final RegistryEntry<Block> SAMPLE_FRIDGE = CollectionRegistries.block("sample_fridge",
             key -> new CabinetBlock(furniture(key), ModelShapes.box(0, 0, 0, 16, 16, 16),
                     ModelShapes.box(0, 0, 2, 16, 16, 16), SoundEvents.BARREL_OPEN, SoundEvents.BARREL_CLOSE));
@@ -90,7 +98,11 @@ public final class LabGantryConduitsBlocks {
     public static final RegistryEntry<Block> RAILING = CollectionRegistries.block("railing",
             key -> new RailingBlock(furniture(key)));
     public static final RegistryEntry<Block> GANTRY_LADDER = CollectionRegistries.block("gantry_ladder",
+            //? if >=26.4 {
+            /*key -> new GantryLadderBlock(furniture(key).sound(BlockSoundSets.LADDER)));
+            *///?} else {
             key -> new GantryLadderBlock(furniture(key).sound(SoundType.LADDER)));
+            //?}
     public static final RegistryEntry<Block> FLOOR_GRATE = CollectionRegistries.block("floor_grate",
             key -> new FloorGrateBlock(furniture(key)));
     public static final RegistryEntry<Block> FLOOR_GRATE_SLAB = CollectionRegistries.block("floor_grate_slab",
@@ -110,7 +122,11 @@ public final class LabGantryConduitsBlocks {
     public static final RegistryEntry<Block> CABLE_TRAY = CollectionRegistries.block("cable_tray",
             key -> new CableTrayBlock(furniture(key)));
     public static final RegistryEntry<Block> HANGING_CABLES = CollectionRegistries.block("hanging_cables",
+            //? if >=26.4 {
+            /*key -> new HangingCablesBlock(furniture(key).strength(0.5F).sound(BlockSoundSets.WOOL)));
+            *///?} else {
             key -> new HangingCablesBlock(furniture(key).strength(0.5F).sound(SoundType.WOOL)));
+            //?}
     public static final RegistryEntry<Block> DUCT = CollectionRegistries.block("duct",
             key -> new AxisLinkBlock(metal(key), AxisLinkBlock::fullShape));
     public static final RegistryEntry<Block> DUCT_FAN = CollectionRegistries.block("duct_fan",
@@ -131,7 +147,11 @@ public final class LabGantryConduitsBlocks {
     /** Solid, full metal blocks (duct, duct fan). */
     private static BlockBehaviour.Properties metal(ResourceKey<Block> key) {
         return BlockBehaviour.Properties.of().setId(key).mapColor(MapColor.METAL).strength(3.0F, 6.0F)
+                //? if >=26.4 {
+                /*.requiresCorrectToolForDrops().sound(BlockSoundSets.METAL);
+                *///?} else {
                 .requiresCorrectToolForDrops().sound(SoundType.METAL);
+                //?}
     }
 
     /** Shaped metal furniture: no occlusion, never suffocates, conducts no redstone, no mob spawns. */

@@ -103,7 +103,14 @@ public final class CaptureSession {
      * nodes the player may use). {@code time} must be there too, for the night switch.
      */
     private static boolean isOperator(Minecraft mc) {
+        //? if >=26.4 {
+        /*// 26.4 keeps the client command tree inside the suggestion box; an empty parse exposes its root.
+        var connection = mc.getConnection();
+        var root = connection.commandSuggestions().parse("", connection.getSuggestionsProvider())
+                .parseResults().getContext().getRootNode();
+        *///?} else {
         var root = mc.getConnection().getCommands().getRoot();
+        //?}
         CommandNode<?> nerodecor = root.getChild("nerodecor");
         CommandNode<?> capture = nerodecor == null ? null : nerodecor.getChild("capture");
         return capture != null && capture.getChild("goto") != null && root.getChild("time") != null;

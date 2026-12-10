@@ -9,7 +9,7 @@ stand-ins for each world's rock, so they need no Nerospace install.
 - Each Seven Worlds world has one crafted base block; its other shapes come off the stonecutter one for one.
   The stonecutter also cuts slabs (two per block) and the Ancients shapes.
 - Recipe viewers (JEI, EMI) show an information page for the Chroma Hub, Chroma Linker, Paint Gun and Scene
-  Chip. The legacy neon items are hidden there.
+  Chip. The legacy neon items are hidden there. Neither viewer is on Minecraft 26.4 yet.
 
 The Chroma Cube (4 glass around 1 glowstone dust makes 4) and the Paint Gun keep their recipes from
 [Chroma Cube, Paint Gun and the neon fold](Chroma-Cube-And-Paint-Gun.md). Many Chroma Lights start from Chroma Cubes.

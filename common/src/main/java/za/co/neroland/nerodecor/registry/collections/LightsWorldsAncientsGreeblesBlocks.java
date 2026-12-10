@@ -8,7 +8,11 @@ import java.util.function.Function;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+//? if >=26.4 {
+/*import net.minecraft.world.level.block.sounds.BlockSoundSets;
+*///?} else {
 import net.minecraft.world.level.block.SoundType;
+//?}
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 
@@ -84,26 +88,46 @@ public final class LightsWorldsAncientsGreeblesBlocks {
         cut(CollectionRegistries.block("edge_trim", key -> new EdgeTrimBlock(fitting(key, 10))));
         cut(CollectionRegistries.block("floor_tile", key -> new ConnectedGlowBlock(
                 props(key, p -> p.mapColor(MapColor.COLOR_BLUE).strength(3.0F, 6.0F).requiresCorrectToolForDrops()
+                        //? if >=26.4 {
+                        /*.sound(BlockSoundSets.METAL).lightLevel(s -> 8)), AmbientFx.NONE, false)));
+                        *///?} else {
                         .sound(SoundType.METAL).lightLevel(s -> 8)), AmbientFx.NONE, false)));
+                        //?}
         cut(CollectionRegistries.block("floor_tile_slab", key -> new TileSlabBlock(
                 props(key, p -> p.mapColor(MapColor.COLOR_BLUE).strength(3.0F, 6.0F).requiresCorrectToolForDrops()
+                        //? if >=26.4 {
+                        /*.sound(BlockSoundSets.METAL).lightLevel(s -> 8)))));
+                        *///?} else {
                         .sound(SoundType.METAL).lightLevel(s -> 8)))));
+                        //?}
         cut(CollectionRegistries.block("step_light", key -> new FacingShapeBlock(fitting(key, 9),
                 b(0, 0, 0, 16, 2, 3))));
         cut(CollectionRegistries.block("ceiling_coffer", key -> new CeilingCofferBlock(fitting(key, 15))));
         cut(CollectionRegistries.block("light_pillar", key -> new ShapedPillarBlock(fitting(key, 15),
                 AmbientFx.NONE, 4)));
         cut(CollectionRegistries.block("neon_tube", key -> new NeonTubeBlock(
+                //? if >=26.4 {
+                /*props(key, p -> p.mapColor(MapColor.NONE).strength(0.5F).sound(BlockSoundSets.GLASS).noOcclusion()
+                *///?} else {
                 props(key, p -> p.mapColor(MapColor.NONE).strength(0.5F).sound(SoundType.GLASS).noOcclusion()
+                //?}
                         .lightLevel(s -> 13)))));
         cut(CollectionRegistries.block("light_pane", key -> new LightPaneBlock(
+                //? if >=26.4 {
+                /*props(key, p -> p.mapColor(MapColor.SNOW).strength(0.8F).sound(BlockSoundSets.GLASS).noOcclusion()
+                *///?} else {
                 props(key, p -> p.mapColor(MapColor.SNOW).strength(0.8F).sound(SoundType.GLASS).noOcclusion()
+                //?}
                         .lightLevel(s -> 14)))));
         cut(CollectionRegistries.block("sconce_bar", key -> new SconceBarBlock(fitting(key, 13))));
         cut(CollectionRegistries.block("halo_ring", key -> new ShapedBlock(fitting(key, 15),
                 b(1, 7, 1, 15, 9, 15))));
         cut(CollectionRegistries.block("cage_lamp", key -> new FaceMountedBlock(
+                //? if >=26.4 {
+                /*props(key, p -> p.mapColor(MapColor.METAL).strength(1.0F).sound(BlockSoundSets.LANTERN).noOcclusion()
+                *///?} else {
                 props(key, p -> p.mapColor(MapColor.METAL).strength(1.0F).sound(SoundType.LANTERN).noOcclusion()
+                //?}
                         .lightLevel(s -> 14)), false, b(4, 0, 4, 12, 10, 12))));
     }
 
@@ -113,61 +137,157 @@ public final class LightsWorldsAncientsGreeblesBlocks {
     private static void sevenWorlds() {
         // Station
         CollectionRegistries.block("station_plating", key -> new ConnectedGlowBlock(
+                //? if >=26.4 {
+                /*stone(key, MapColor.METAL, 3.0F, BlockSoundSets.METAL), AmbientFx.NONE, false));
+                *///?} else {
                 stone(key, MapColor.METAL, 3.0F, SoundType.METAL), AmbientFx.NONE, false));
+                //?}
         CollectionRegistries.block("station_tread_plate", key -> new Block(stone(key, MapColor.METAL, 3.0F,
+                //? if >=26.4 {
+                /*BlockSoundSets.METAL)));
+                *///?} else {
                 SoundType.METAL)));
+                //?}
         CollectionRegistries.block("station_thermal_blanket", key -> new Block(stone(key, MapColor.GOLD, 1.0F,
+                //? if >=26.4 {
+                /*BlockSoundSets.WOOL)));
+                *///?} else {
                 SoundType.WOOL)));
+                //?}
         // Luna
         CollectionRegistries.block("luna_regolith_brick", key -> new Block(stone(key, MapColor.COLOR_LIGHT_GRAY, 2.0F,
+                //? if >=26.4 {
+                /*BlockSoundSets.TUFF_BRICKS)));
+                *///?} else {
                 SoundType.TUFF_BRICKS)));
+                //?}
         CollectionRegistries.block("luna_bootprint_tile", key -> new Block(stone(key, MapColor.COLOR_LIGHT_GRAY, 1.5F,
+                //? if >=26.4 {
+                /*BlockSoundSets.TUFF)));
+                *///?} else {
                 SoundType.TUFF)));
+                //?}
         CollectionRegistries.block("luna_mare_column", key -> new DecorPillarBlock(stone(key, MapColor.COLOR_GRAY,
+                //? if >=26.4 {
+                /*2.0F, BlockSoundSets.BASALT), AmbientFx.NONE));
+                *///?} else {
                 2.0F, SoundType.BASALT), AmbientFx.NONE));
+                //?}
         CollectionRegistries.block("luna_bead_glass", key -> new Block(
+                //? if >=26.4 {
+                /*props(key, p -> p.mapColor(MapColor.COLOR_ORANGE).strength(1.0F).sound(BlockSoundSets.GLASS))));
+                *///?} else {
                 props(key, p -> p.mapColor(MapColor.COLOR_ORANGE).strength(1.0F).sound(SoundType.GLASS))));
+                //?}
         // Mars
         CollectionRegistries.block("mars_rust_plate", key -> new Block(stone(key, MapColor.TERRACOTTA_ORANGE, 3.0F,
+                //? if >=26.4 {
+                /*BlockSoundSets.COPPER)));
+                *///?} else {
                 SoundType.COPPER)));
+                //?}
         CollectionRegistries.block("mars_wind_strata_brick", key -> new Block(stone(key, MapColor.COLOR_ORANGE, 2.0F,
+                //? if >=26.4 {
+                /*BlockSoundSets.MUD_BRICKS)));
+                *///?} else {
                 SoundType.MUD_BRICKS)));
+                //?}
         CollectionRegistries.block("mars_spherule_stone", key -> new Block(stone(key, MapColor.TERRACOTTA_RED, 1.5F,
+                //? if >=26.4 {
+                /*BlockSoundSets.STONE)));
+                *///?} else {
                 SoundType.STONE)));
+                //?}
         CollectionRegistries.block("mars_dust_drift_tile", key -> new FacingShapeBlock(stone(key,
+                //? if >=26.4 {
+                /*MapColor.COLOR_ORANGE, 1.5F, BlockSoundSets.STONE)));
+                *///?} else {
                 MapColor.COLOR_ORANGE, 1.5F, SoundType.STONE)));
+                //?}
         // Cindara
         cut(CollectionRegistries.block("cindara_ember_basalt", key -> new Block(stone(key, MapColor.COLOR_BLACK, 2.0F,
+                //? if >=26.4 {
+                /*BlockSoundSets.BASALT))));
+                *///?} else {
                 SoundType.BASALT))));
+                //?}
         CollectionRegistries.block("cindara_slag_brick", key -> new Block(stone(key, MapColor.NETHER, 2.0F,
+                //? if >=26.4 {
+                /*BlockSoundSets.NETHER_BRICKS)));
+                *///?} else {
                 SoundType.NETHER_BRICKS)));
+                //?}
         CollectionRegistries.block("cindara_ash_tile", key -> new Block(stone(key, MapColor.COLOR_GRAY, 1.5F,
+                //? if >=26.4 {
+                /*BlockSoundSets.TUFF)));
+                *///?} else {
                 SoundType.TUFF)));
+                //?}
         // Glacira
         TRANSLUCENT.add(CollectionRegistries.block("glacira_bubble_ice", key -> new ConnectedGlowBlock(
                 BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).setId(key).mapColor(MapColor.ICE).strength(0.5F)
+                        //? if >=26.4 {
+                        /*.sound(BlockSoundSets.GLASS), AmbientFx.NONE, true)));
+                        *///?} else {
                         .sound(SoundType.GLASS), AmbientFx.NONE, true)));
+                        //?}
         CollectionRegistries.block("glacira_cryo_fin", key -> new ShapedPillarBlock(
                 props(key, p -> p.mapColor(MapColor.ICE).strength(2.0F, 6.0F).requiresCorrectToolForDrops()
+                        //? if >=26.4 {
+                        /*.sound(BlockSoundSets.METAL).noOcclusion()), AmbientFx.NONE, 1));
+                        *///?} else {
                         .sound(SoundType.METAL).noOcclusion()), AmbientFx.NONE, 1));
+                        //?}
         CollectionRegistries.block("glacira_frost_plate", key -> new Block(stone(key, MapColor.ICE, 1.5F,
+                //? if >=26.4 {
+                /*BlockSoundSets.CALCITE)));
+                *///?} else {
                 SoundType.CALCITE)));
+                //?}
         CollectionRegistries.block("glacira_snow_brick", key -> new Block(stone(key, MapColor.SNOW, 1.5F,
+                //? if >=26.4 {
+                /*BlockSoundSets.CALCITE)));
+                *///?} else {
                 SoundType.CALCITE)));
+                //?}
         // Greenxertz
         CollectionRegistries.block("greenxertz_woven_chitin", key -> new Block(stone(key, MapColor.COLOR_GREEN, 1.5F,
+                //? if >=26.4 {
+                /*BlockSoundSets.BONE_BLOCK)));
+                *///?} else {
                 SoundType.BONE_BLOCK)));
+                //?}
         cut(CollectionRegistries.block("greenxertz_spore_tile", key -> new Block(stone(key, MapColor.WARPED_NYLIUM,
+                //? if >=26.4 {
+                /*1.5F, BlockSoundSets.NYLIUM))));
+                *///?} else {
                 1.5F, SoundType.NYLIUM))));
+                //?}
         CollectionRegistries.block("greenxertz_hive_comb", key -> new Block(stone(key, MapColor.COLOR_YELLOW, 1.5F,
+                //? if >=26.4 {
+                /*BlockSoundSets.CORAL_BLOCK)));
+                *///?} else {
                 SoundType.CORAL_BLOCK)));
+                //?}
         // Nyxara
         CollectionRegistries.block("nyxara_faceted_crystal", key -> new Block(stone(key, MapColor.COLOR_PURPLE, 1.5F,
+                //? if >=26.4 {
+                /*BlockSoundSets.AMETHYST_BLOCK)));
+                *///?} else {
                 SoundType.AMETHYST)));
+                //?}
         CollectionRegistries.block("nyxara_shard_mosaic", key -> new Block(stone(key, MapColor.COLOR_PURPLE, 1.5F,
+                //? if >=26.4 {
+                /*BlockSoundSets.AMETHYST_BLOCK)));
+                *///?} else {
                 SoundType.AMETHYST)));
+                //?}
         CollectionRegistries.block("nyxara_geode_block", key -> new Block(stone(key, MapColor.COLOR_PURPLE, 2.0F,
+                //? if >=26.4 {
+                /*BlockSoundSets.CALCITE)));
+                *///?} else {
                 SoundType.CALCITE)));
+                //?}
     }
 
     // =============================================================================================
@@ -180,15 +300,27 @@ public final class LightsWorldsAncientsGreeblesBlocks {
         CollectionRegistries.block("ancient_pillar", key -> new DecorPillarBlock(ancient(key), AmbientFx.NONE));
         cut(CollectionRegistries.block("dormant_core", key -> new DormantCoreBlock(
                 props(key, p -> p.mapColor(MapColor.COLOR_GRAY).strength(3.0F, 6.0F).requiresCorrectToolForDrops()
+                        //? if >=26.4 {
+                        /*.sound(BlockSoundSets.DEEPSLATE_BRICKS)
+                        *///?} else {
                         .sound(SoundType.DEEPSLATE_BRICKS)
+                        //?}
                         .lightLevel(s -> s.getValue(DormantCoreBlock.POWERED) ? 12 : 0)))));
         cut(CollectionRegistries.block("glyph_strip", key -> new MountedStripBlock(
                 props(key, p -> p.mapColor(MapColor.COLOR_GRAY).strength(1.5F, 6.0F).requiresCorrectToolForDrops()
+                        //? if >=26.4 {
+                        /*.sound(BlockSoundSets.DEEPSLATE_BRICKS).noOcclusion()),
+                        *///?} else {
                         .sound(SoundType.DEEPSLATE_BRICKS).noOcclusion()),
+                        //?}
                 new double[][] {b(0, 0, 6, 16, 1, 10)}, new double[][] {b(6, 0, 0, 10, 1, 16)})));
         CollectionRegistries.block("arch_lintel", key -> new ArchLintelBlock(
                 props(key, p -> p.mapColor(MapColor.COLOR_GRAY).strength(3.0F, 6.0F).requiresCorrectToolForDrops()
+                        //? if >=26.4 {
+                        /*.sound(BlockSoundSets.DEEPSLATE_BRICKS).noOcclusion())));
+                        *///?} else {
                         .sound(SoundType.DEEPSLATE_BRICKS).noOcclusion())));
+                        //?}
     }
 
     // =============================================================================================
@@ -204,7 +336,11 @@ public final class LightsWorldsAncientsGreeblesBlocks {
         cut(CollectionRegistries.block("rivet_plate", key -> new RivetPlateBlock(plate(key, 1.5F))));
         cut(CollectionRegistries.block("pipe_bracket", key -> new PipeBracketBlock(plate(key, 1.5F))));
         cut(CollectionRegistries.block("floor_arrow", key -> new FloorArrowBlock(
+                //? if >=26.4 {
+                /*props(key, p -> p.mapColor(MapColor.COLOR_YELLOW).strength(0.3F).sound(BlockSoundSets.METAL)
+                *///?} else {
                 props(key, p -> p.mapColor(MapColor.COLOR_YELLOW).strength(0.3F).sound(SoundType.METAL)
+                //?}
                         .noOcclusion()))));
     }
 
@@ -217,25 +353,42 @@ public final class LightsWorldsAncientsGreeblesBlocks {
     /** A light fitting: metal housing, pickaxe, not a full block, fixed light level. */
     private static BlockBehaviour.Properties fitting(ResourceKey<Block> key, int light) {
         return props(key, p -> p.mapColor(MapColor.METAL).strength(1.5F, 6.0F).requiresCorrectToolForDrops()
+                //? if >=26.4 {
+                /*.sound(BlockSoundSets.METAL).noOcclusion().lightLevel(s -> light));
+                *///?} else {
                 .sound(SoundType.METAL).noOcclusion().lightLevel(s -> light));
+                //?}
     }
 
     /** A full building block of a world material. */
     private static BlockBehaviour.Properties stone(ResourceKey<Block> key, MapColor colour, float hardness,
+                                                  //? if >=26.4 {
+                                                  /*ResourceKey<net.minecraft.world.level.block.sounds.BlockSoundSet>
+                                                          sound) {
+                                                  *///?} else {
                                                   SoundType sound) {
+                                                  //?}
         return props(key, p -> p.mapColor(colour).strength(hardness, 6.0F).requiresCorrectToolForDrops().sound(sound));
     }
 
     /** Precursor stone. */
     private static BlockBehaviour.Properties ancient(ResourceKey<Block> key) {
         return props(key, p -> p.mapColor(MapColor.COLOR_GRAY).strength(3.0F, 6.0F).requiresCorrectToolForDrops()
+                //? if >=26.4 {
+                /*.sound(BlockSoundSets.DEEPSLATE_BRICKS));
+                *///?} else {
                 .sound(SoundType.DEEPSLATE_BRICKS));
+                //?}
     }
 
     /** A thin metal greeble. */
     private static BlockBehaviour.Properties plate(ResourceKey<Block> key, float hardness) {
         return props(key, p -> p.mapColor(MapColor.METAL).strength(hardness, 6.0F).requiresCorrectToolForDrops()
+                //? if >=26.4 {
+                /*.sound(BlockSoundSets.METAL).noOcclusion());
+                *///?} else {
                 .sound(SoundType.METAL).noOcclusion());
+                //?}
     }
 
     private static RegistryEntry<Block> cut(RegistryEntry<Block> entry) {

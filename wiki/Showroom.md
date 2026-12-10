@@ -95,7 +95,7 @@ end your HUD, field of view, game mode, position and facing, and the time of day
 - As an operator the capture switches you to spectator mode (no falling, no hand in shot) and sets the time to
   night so glows read, then restores both. Without operator rights `here` captures the world as it is.
 - The screenshot names hold only the time and the view, never a player name. Nothing is uploaded.
-- It works on every supported version and loader (Fabric, NeoForge and Forge, 1.21.1 to 26.3). There is no
+- It works on every supported version and loader (Fabric, NeoForge and Forge, 1.21.1 to 26.4). There is no
   high-resolution option: use a larger game window for bigger shots.
 
 ## For contributors

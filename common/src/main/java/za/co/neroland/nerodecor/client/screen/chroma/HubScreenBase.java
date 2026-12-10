@@ -266,7 +266,11 @@ abstract class HubScreenBase extends Screen {
             return true;
         }
         for (var child : children()) {
+            //? if >=26.4 {
+            /*if (child instanceof EditBox box && box.isVisible() && box.isMouseOver(mx, my)) {
+            *///?} else {
             if (child instanceof EditBox box && box.visible && box.isMouseOver(mx, my)) {
+            //?}
                 return false;
             }
         }
@@ -277,7 +281,21 @@ abstract class HubScreenBase extends Screen {
         return false;
     }
 
-    //? if >=26.1 {
+    //? if >=26.4 {
+    /*@Override
+    public void extractBackground(GuiGraphicsExtractor g) {
+        super.extractBackground(g);
+        beginFrame();
+        drawPanel(g, g.mouseX(), g.mouseY(), g.partialTicks());
+        endFrame();
+    }
+
+    @Override
+    public void extractRenderState(GuiGraphicsExtractor g) {
+        super.extractRenderState(g);
+        drawOverlay(g, g.mouseX(), g.mouseY());
+    }
+    *///?} else if >=26.1 {
     @Override
     public void extractBackground(GuiGraphicsExtractor g, int mouseX, int mouseY, float partialTick) {
         super.extractBackground(g, mouseX, mouseY, partialTick);
