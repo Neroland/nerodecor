@@ -37,9 +37,9 @@ The Chroma Cube (4 glass around 1 glowstone dust makes 4) and the Paint Gun keep
 | Block | Makes | Recipe |
 | --- | --- | --- |
 | Sliding Door | 2 | Crafting: 5 Iron Ingot, 1 Redstone |
-| Iris Hatch | 2 | Crafting: 1 Redstone, 2 Iron Trapdoor |
+| Iris Hatch | 2 | Crafting: Iron Trapdoor, Redstone, Iron Trapdoor in a row |
 | Blast Door | 2 | Crafting: 5 Nero Alloy Ingot, 1 Redstone |
-| Pressure Trapdoor | 2 | Crafting (shapeless): 2 Iron Trapdoor, 1 Redstone |
+| Pressure Trapdoor | 2 | Crafting: Iron Trapdoor, Heavy Weighted Pressure Plate, Iron Trapdoor in a row |
 | Airlock Frame | 8 | Crafting: 4 Iron Ingot, 4 Smooth Stone, 1 Yellow Dye |
 | Door Status Light | 2 | Crafting (shapeless): 1 Chroma Cube, 1 Redstone, 1 Iron Nugget |
 | Access Pad | 2 | Crafting: 1 Glass Pane, 2 Iron Ingot, 1 Redstone |
@@ -85,7 +85,7 @@ The Chroma Cube (4 glass around 1 glowstone dust makes 4) and the Paint Gun keep
 | Sample Fridge | 1 | Crafting: 7 Iron Ingot, 1 Packed Ice, 1 Redstone |
 | Lab Stool | 2 | Crafting: 1 Iron Ingot, 3 Smooth Stone Slab |
 | Crew Bunk | 1 | Crafting: 1 any bed, 2 Iron Ingot |
-| Locker | 2 | Crafting: 1 Chest, 8 Iron Ingot |
+| Locker | 2 | Crafting: 1 Chest, 1 Iron Bars, 7 Iron Ingot (bars at top centre, chest in the middle) |
 | Planter | 2 | Crafting: 1 Dirt, 7 Iron Ingot |
 
 ## Gantry
@@ -101,7 +101,7 @@ The Chroma Cube (4 glass around 1 glowstone dust makes 4) and the Paint Gun keep
 | Floor Grate Slab | 6 | Crafting: 3 Floor Grate |
 | Floor Grate Slab | 2 | Stonecutter: 1 Floor Grate |
 | Strut | 8 | Crafting: 3 Iron Ingot |
-| Truss Beam | 8 | Crafting: 5 Iron Ingot |
+| Truss Beam | 8 | Crafting: 5 Iron Ingot, 2 Iron Bars (bars either side of the centre ingot) |
 
 ## Conduits
 

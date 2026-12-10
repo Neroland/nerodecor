@@ -1,11 +1,12 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "III",
+    "IBI",
     "ICI",
     "III"
   ],
   "key": {
+    "B": "minecraft:iron_bars",
     "C": "minecraft:chest",
     "I": "minecraft:iron_ingot"
   },

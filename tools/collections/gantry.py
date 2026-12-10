@@ -767,5 +767,5 @@ attach_recipes(BLOCKS, {
     "floor_grate": shaped("floor_grate", 4, ["BB", "BB"], B=_B),
     "floor_grate_slab": shaped("floor_grate_slab", 6, ["FFF"], F="nerodecor:floor_grate"),
     "strut": shaped("strut", 8, ["I", "I", "I"], I=_I),
-    "truss_beam": shaped("truss_beam", 8, ["I I", " I ", "I I"], I=_I),
+    "truss_beam": shaped("truss_beam", 8, ["I I", "BIB", "I I"], B=_B, I=_I),
 }, stonecutting=[("floor_grate", "floor_grate_slab", 2), ("catwalk", "catwalk_stairs", 1)])
