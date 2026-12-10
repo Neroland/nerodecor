@@ -1469,6 +1469,7 @@ attach_recipes(BLOCKS, {
                             R="minecraft:redstone"),
     "lab_stool": shaped("lab_stool", 2, ["sss", " I "], I=_I, s="minecraft:smooth_stone_slab"),
     "crew_bunk": shaped("crew_bunk", 1, ["I", "B", "I"], B="#minecraft:beds", I=_I),
-    "locker": shaped("locker", 2, ["III", "ICI", "III"], C="minecraft:chest", I=_I),
+    "locker": shaped("locker", 2, ["IBI", "ICI", "III"], B="minecraft:iron_bars", C="minecraft:chest",
+                     I=_I),
     "planter": shaped("planter", 2, ["I I", "IDI", "III"], D="minecraft:dirt", I=_I),
 })

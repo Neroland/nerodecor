@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.14.1] - 2026-12-10
+## [0.14.2] - 2026-12-10
 
 ### Fixed
 
@@ -20,6 +20,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Dependencies: Neroland Core 1.31.1.
+
+## [0.14.1] - 2026-12-10
+
+### Fixed
+
+- Three recipes no longer clash with other recipes: the Pressure Trapdoor is now Iron Trapdoor, Heavy Weighted Pressure Plate, Iron Trapdoor in a row (it shared a grid with the Iris Hatch); the Locker now has Iron Bars at the top centre (it shared a grid with the NeroSecurity Secure Chest); the Truss Beam now has Iron Bars either side of its centre ingot (it shared a grid with the Nerospace Truss).
+
+### Changed
+
+- Optional NeroLink pin raised to 1.8.0.
 
 ## [0.14.0] - 2026-12-08
 
