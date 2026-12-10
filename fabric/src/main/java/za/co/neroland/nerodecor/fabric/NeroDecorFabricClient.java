@@ -6,8 +6,10 @@ import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
 import net.fabricmc.fabric.api.client.command.v2.FabricClientCommandSource;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
+//? if <26.4 {
 import net.fabricmc.fabric.api.client.rendering.v1.BlockEntityRendererRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
+//?}
 //? if >=26.1 {
 import net.fabricmc.fabric.api.client.rendering.v1.BlockColorRegistry;
 //?} else {
@@ -44,7 +46,12 @@ public final class NeroDecorFabricClient implements ClientModInitializer {
         /*ColorProviderRegistry.BLOCK.register(ChromaTintBridge.PAINTED, ChromaTintBridge.paintedBlocks());
         ColorProviderRegistry.BLOCK.register(ChromaTintBridge.PLAIN, ChromaTintBridge.plainBlocks());
         *///?}
-        //? if >=1.21.4 {
+        //? if >=26.4 {
+        /*// 26.4 keeps tint source types in a client registry; Fabric leaves it open until mod initialisation ends.
+        net.minecraft.core.Registry.register(
+                net.minecraft.client.core.registries.BuiltInClientRegistries.ITEM_TINT_SOURCE_TYPE,
+                DecorColorItemTint.ID, DecorColorItemTint.MAP_CODEC);
+        *///?} else if >=1.21.4 {
         // Item paint tint. Fabric API has no item tint source registry, but vanilla's
         // ItemTintSources.ID_MAPPER is public on every 1.21.4+ version (no mixin or access widener
         // needed); client init runs before the first resource reload parses the item definitions.
@@ -82,11 +89,27 @@ public final class NeroDecorFabricClient implements ClientModInitializer {
                             : net.minecraft.client.renderer.RenderType.translucent());
         }
         *///?}
+        //? if >=26.4 {
+        /*// 26.4 keeps renderers in client registries, keyed by the block entity / entity type id.
+        for (ClientRenderRegistry.BlockEntityRendererEntry e : ClientRenderRegistry.blockEntityRenderers()) {
+            net.minecraft.core.Registry.register(
+                    net.minecraft.client.core.registries.BuiltInClientRegistries.BLOCK_ENTITY_RENDERER,
+                    net.minecraft.core.registries.BuiltInRegistries.BLOCK_ENTITY_TYPE.getKey(
+                            (BlockEntityType) e.type().get()), e.provider());
+        }
+        for (ClientRenderRegistry.EntityRendererEntry e : ClientRenderRegistry.entityRenderers()) {
+            net.minecraft.core.Registry.register(
+                    net.minecraft.client.core.registries.BuiltInClientRegistries.ENTITY_RENDERER,
+                    net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getKey(
+                            (EntityType) e.type().get()), (EntityRendererProvider) e.provider());
+        }
+        *///?} else {
         for (ClientRenderRegistry.BlockEntityRendererEntry e : ClientRenderRegistry.blockEntityRenderers()) {
             BlockEntityRendererRegistry.register((BlockEntityType) e.type().get(), e.provider());
         }
         for (ClientRenderRegistry.EntityRendererEntry e : ClientRenderRegistry.entityRenderers()) {
             EntityRendererRegistry.register((EntityType) e.type().get(), (EntityRendererProvider) e.provider());
         }
+        //?}
     }
 }

@@ -11,7 +11,11 @@ import net.minecraft.network.codec.ByteBufCodecs;
 //?}
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
+//? if >=26.4 {
+/*import net.minecraft.world.level.block.sounds.BlockSoundSets;
+*///?} else {
 import net.minecraft.world.level.block.SoundType;
+//?}
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
@@ -90,11 +94,19 @@ public final class ChromaContent {
     /** Registers the hub block. Call after the decor blocks. */
     public static void initBlocks() {
         HUB = DecorBlocks.BLOCKS.register("chroma_hub", key -> new ChromaHubBlock(BlockBehaviour.Properties.of()
+                //? if >=26.4 {
+                /*.setId(key).mapColor(MapColor.METAL).strength(2.0F, 6.0F).sound(BlockSoundSets.METAL)
+                *///?} else {
                 .setId(key).mapColor(MapColor.METAL).strength(2.0F, 6.0F).sound(SoundType.METAL)
+                //?}
                 .lightLevel(s -> 7)));
         CUBE = DecorBlocks.track(DecorBlocks.BLOCKS.register("chroma_cube", key -> new ChromaCubeBlock(
                 BlockBehaviour.Properties.of().setId(key).mapColor(MapColor.SNOW).strength(0.4F)
+                        //? if >=26.4 {
+                        /*.sound(BlockSoundSets.GLASS))));
+                        *///?} else {
                         .sound(SoundType.GLASS))));
+                        //?}
     }
 
     /** The chroma cube's block item (registered by {@code ModItems} with the other {@code ALL} entries). */

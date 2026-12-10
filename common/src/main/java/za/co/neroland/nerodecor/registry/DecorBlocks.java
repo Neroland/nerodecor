@@ -8,7 +8,11 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
+//? if >=26.4 {
+/*import net.minecraft.world.level.block.sounds.BlockSoundSets;
+*///?} else {
 import net.minecraft.world.level.block.SoundType;
+//?}
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 
@@ -113,15 +117,27 @@ public final class DecorBlocks {
 
     // --- property presets ---------------------------------------------------
     private static BlockBehaviour.Properties metal(BlockBehaviour.Properties p) {
+        //? if >=26.4 {
+        /*return p.mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops().sound(BlockSoundSets.METAL);
+        *///?} else {
         return p.mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops().sound(SoundType.METAL);
+        //?}
     }
 
     private static BlockBehaviour.Properties glass(BlockBehaviour.Properties p) {
+        //? if >=26.4 {
+        /*return p.mapColor(MapColor.NONE).strength(0.5F).sound(BlockSoundSets.GLASS).noOcclusion();
+        *///?} else {
         return p.mapColor(MapColor.NONE).strength(0.5F).sound(SoundType.GLASS).noOcclusion();
+        //?}
     }
 
     private static BlockBehaviour.Properties neon(BlockBehaviour.Properties p) {
+        //? if >=26.4 {
+        /*return p.mapColor(MapColor.COLOR_LIGHT_BLUE).strength(0.4F).sound(BlockSoundSets.GLASS).lightLevel(s -> 15);
+        *///?} else {
         return p.mapColor(MapColor.COLOR_LIGHT_BLUE).strength(0.4F).sound(SoundType.GLASS).lightLevel(s -> 15);
+        //?}
     }
 
     // --- register helpers ---------------------------------------------------

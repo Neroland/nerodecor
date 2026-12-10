@@ -6,7 +6,11 @@ import java.util.function.UnaryOperator;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+//? if >=26.4 {
+/*import net.minecraft.world.level.block.sounds.BlockSoundSets;
+*///?} else {
 import net.minecraft.world.level.block.SoundType;
+//?}
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
@@ -125,7 +129,11 @@ public final class BulkheadHoloCommandBlocks {
                 fitting(key).lightLevel(s -> 7), BhcShapes.box(4, 0, 6, 12, 2, 10)));
         ACCESS_PAD = block("access_pad", key -> new MountedBlock(fitting(key), BhcShapes.box(4, 0, 3, 12, 1, 13)));
         VIEWPORT_FRAME = block("viewport_frame", key -> new ConnectedGlowBlock(glass(key), AmbientFx.NONE, true));
+        //? if >=26.4 {
+        /*PORTHOLE = block("porthole", key -> new PortholeBlock(glass(key).strength(2.0F, 6.0F).sound(BlockSoundSets.METAL)));
+        *///?} else {
         PORTHOLE = block("porthole", key -> new PortholeBlock(glass(key).strength(2.0F, 6.0F).sound(SoundType.METAL)));
+        //?}
         CANOPY_GLASS = block("canopy_glass", key -> new CanopyGlassBlock(glass(key)));
         SHUTTER = block("shutter", key -> new ShutterBlock(door(key), () -> SHUTTER_BE.get()));
         SMART_GLASS = block("smart_glass", key -> new SmartGlassBlock(glass(key)));
@@ -139,7 +147,11 @@ public final class BulkheadHoloCommandBlocks {
         WORLD_GLOBE = block("world_globe", key -> new WorldGlobeBlock(fitting(key), () -> WORLD_GLOBE_BE.get()));
         HOLO_TABLE = block("holo_table", key -> new HoloTableBlock(metal(key).noOcclusion(), () -> HOLO_TABLE_BE.get()));
         HOLO_CURTAIN = block("holo_curtain", key -> new HoloCurtainBlock(props(key, p -> p
+                //? if >=26.4 {
+                /*.mapColor(MapColor.COLOR_LIGHT_BLUE).strength(0.3F).sound(BlockSoundSets.GLASS).noOcclusion()
+                *///?} else {
                 .mapColor(MapColor.COLOR_LIGHT_BLUE).strength(0.3F).sound(SoundType.GLASS).noOcclusion()
+                //?}
                 .lightLevel(s -> 8))));
         HOLO_PLINTH = block("holo_plinth", key -> new ShapedBlock(metal(key).noOcclusion(),
                 BhcShapes.box(2, 0, 2, 14, 16, 14)));
@@ -191,7 +203,11 @@ public final class BulkheadHoloCommandBlocks {
 
     private static BlockBehaviour.Properties metal(ResourceKey<Block> key) {
         return props(key, p -> p.mapColor(MapColor.METAL).strength(3.0F, 6.0F).requiresCorrectToolForDrops()
+                //? if >=26.4 {
+                /*.sound(BlockSoundSets.METAL));
+                *///?} else {
                 .sound(SoundType.METAL));
+                //?}
     }
 
     private static BlockBehaviour.Properties door(ResourceKey<Block> key) {
@@ -199,13 +215,21 @@ public final class BulkheadHoloCommandBlocks {
     }
 
     private static BlockBehaviour.Properties fitting(ResourceKey<Block> key) {
+        //? if >=26.4 {
+        /*return props(key, p -> p.mapColor(MapColor.METAL).strength(1.0F, 3.0F).sound(BlockSoundSets.METAL).noOcclusion());
+        *///?} else {
         return props(key, p -> p.mapColor(MapColor.METAL).strength(1.0F, 3.0F).sound(SoundType.METAL).noOcclusion());
+        //?}
     }
 
     /** Vanilla glass behaviour (copied from {@link Blocks#GLASS}, so its predicates stay right on every version). */
     private static BlockBehaviour.Properties glass(ResourceKey<Block> key) {
         return BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).setId(key)
+                //? if >=26.4 {
+                /*.mapColor(MapColor.NONE).strength(0.8F).sound(BlockSoundSets.GLASS);
+                *///?} else {
                 .mapColor(MapColor.NONE).strength(0.8F).sound(SoundType.GLASS);
+                //?}
     }
 
     private static RegistryEntry<Block> block(String name, Function<ResourceKey<Block>, Block> factory) {

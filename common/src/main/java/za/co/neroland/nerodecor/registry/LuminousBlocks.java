@@ -6,7 +6,11 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SlabBlock;
+//? if >=26.4 {
+/*import net.minecraft.world.level.block.sounds.BlockSoundSets;
+*///?} else {
 import net.minecraft.world.level.block.SoundType;
+//?}
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 
@@ -50,19 +54,35 @@ public final class LuminousBlocks {
         DecorBlocks.track(DecorBlocks.BLOCKS.register("aurora_glass", key -> new ConnectedGlowBlock(
                 glass(key, 7), AmbientFx.NONE, true)));
 
+        //? if >=26.4 {
+        /*connected("lumen_panel", p -> p.mapColor(MapColor.SNOW).strength(0.8F).sound(BlockSoundSets.GLASS)
+        *///?} else {
         connected("lumen_panel", p -> p.mapColor(MapColor.SNOW).strength(0.8F).sound(SoundType.GLASS)
+        //?}
                 .lightLevel(s -> 15), AmbientFx.NONE, false);
+        //? if >=26.4 {
+        /*slab("lumen_panel_slab", p -> p.mapColor(MapColor.SNOW).strength(0.8F).sound(BlockSoundSets.GLASS)
+        *///?} else {
         slab("lumen_panel_slab", p -> p.mapColor(MapColor.SNOW).strength(0.8F).sound(SoundType.GLASS)
+        //?}
                 .lightLevel(s -> 15));
 
         // --- feature blocks -----------------------------------------------------------------
         plain("void_rift", p -> p.mapColor(MapColor.COLOR_PURPLE).strength(2.0F, 6.0F)
+                //? if >=26.4 {
+                /*.requiresCorrectToolForDrops().sound(BlockSoundSets.AMETHYST_CLUSTER).lightLevel(s -> 8),
+                *///?} else {
                 .requiresCorrectToolForDrops().sound(SoundType.AMETHYST_CLUSTER).lightLevel(s -> 8),
+                //?}
                 AmbientFx.builder().motes(Motes.RIFT_PULL, 1)
                         .sound(ModSounds.VOID_RIFT_HUM, 3, 0.4F, 80).build());
 
         plain("crystal_lattice", p -> p.mapColor(MapColor.COLOR_PURPLE).strength(1.5F)
+                //? if >=26.4 {
+                /*.requiresCorrectToolForDrops().sound(BlockSoundSets.AMETHYST_BLOCK).lightLevel(s -> 6),
+                *///?} else {
                 .requiresCorrectToolForDrops().sound(SoundType.AMETHYST).lightLevel(s -> 6),
+                //?}
                 AmbientFx.builder().motes(Motes.CRYSTAL_GLINT, 4)
                         .sound(ModSounds.CRYSTAL_CHIME, 14, 0.3F, 140).build());
 
@@ -70,7 +90,11 @@ public final class LuminousBlocks {
                 .sound(ModSounds.CAPACITOR_CHARGE, 12, 0.22F, 160).build());
 
         plain("xeno_bloom", p -> p.mapColor(MapColor.WARPED_NYLIUM).strength(3.0F, 6.0F)
+                //? if >=26.4 {
+                /*.requiresCorrectToolForDrops().sound(BlockSoundSets.DEEPSLATE).lightLevel(s -> 6),
+                *///?} else {
                 .requiresCorrectToolForDrops().sound(SoundType.DEEPSLATE).lightLevel(s -> 6),
+                //?}
                 AmbientFx.builder().motes(Motes.SPORE_GLOW, 8).build());
 
         plain("ion_vent", panel(MapColor.METAL, 5), AmbientFx.builder().motes(Motes.VENT_PLUME, 2)
@@ -83,7 +107,11 @@ public final class LuminousBlocks {
 
         // --- light source -------------------------------------------------------------------
         DecorBlocks.track(DecorBlocks.BLOCKS.register("fusion_lamp", key -> new FusionLampBlock(
+                //? if >=26.4 {
+                /*props(key, p -> p.mapColor(MapColor.METAL).strength(0.6F).sound(BlockSoundSets.COPPER_BULB)
+                *///?} else {
                 props(key, p -> p.mapColor(MapColor.METAL).strength(0.6F).sound(SoundType.COPPER_BULB)
+                //?}
                         .lightLevel(s -> s.getValue(FusionLampBlock.LIT) ? 15 : 0)),
                 AmbientFx.builder().motes(Motes.LAMP_MOTE, 6).sound(ModSounds.LAMP_HUM, 5, 0.16F, 60).build(),
                 ModSounds.LAMP_POWER_ON, ModSounds.LAMP_POWER_OFF)));
@@ -93,7 +121,11 @@ public final class LuminousBlocks {
     /** Metal-panel feel: mined with a pickaxe, soft glow of {@code light}. */
     private static Function<BlockBehaviour.Properties, BlockBehaviour.Properties> panel(MapColor colour, int light) {
         return p -> p.mapColor(colour).strength(3.0F, 6.0F).requiresCorrectToolForDrops()
+                //? if >=26.4 {
+                /*.sound(BlockSoundSets.METAL).lightLevel(s -> light);
+                *///?} else {
                 .sound(SoundType.METAL).lightLevel(s -> light);
+                //?}
     }
 
     /**
@@ -103,7 +135,11 @@ public final class LuminousBlocks {
      */
     private static BlockBehaviour.Properties glass(ResourceKey<Block> key, int light) {
         return BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).setId(key)
+                //? if >=26.4 {
+                /*.mapColor(MapColor.NONE).strength(0.5F).sound(BlockSoundSets.GLASS).lightLevel(s -> light);
+                *///?} else {
                 .mapColor(MapColor.NONE).strength(0.5F).sound(SoundType.GLASS).lightLevel(s -> light);
+                //?}
     }
 
     // --- register helpers -----------------------------------------------------------------
