@@ -8,8 +8,8 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.neoforged.bus.api.IEventBus;
 //? if <26.4 {
-import net.neoforged.neoforge.client.event.EntityRenderersEvent;
-//?}
+/*import net.neoforged.neoforge.client.event.EntityRenderersEvent;
+*///?}
 import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
 //? if >=1.20.5 {
 import net.neoforged.neoforge.client.event.ClientTickEvent;
@@ -48,18 +48,18 @@ public final class NeoForgeClientSetup {
         // Item paint tint: 1.21.4+ registers the nerodecor:decor_color tint source type that the paintable
         // blocks' item definitions name; 1.21.1 (no item definitions) registers a per-item ItemColor.
         //? if >=26.4 {
-        /*// 26.4: tint source types and the renderers are client registries, filled through RegisterEvent.
+        // 26.4: tint source types and the renderers are client registries, filled through RegisterEvent.
         modEventBus.addListener(NeoForgeClientSetup::onRegisterClient);
-        *///?} else if >=1.21.4 {
-        modEventBus.addListener((RegisterColorHandlersEvent.ItemTintSources event) ->
+        //?} else if >=1.21.4 {
+        /*modEventBus.addListener((RegisterColorHandlersEvent.ItemTintSources event) ->
                 event.register(DecorColorItemTint.ID, DecorColorItemTint.MAP_CODEC));
-        //?} else {
+        *///?} else {
         /*modEventBus.addListener((RegisterColorHandlersEvent.Item event) ->
                 event.register(DecorColorItemTint.INSTANCE, DecorColorItemTint.legacyItems()));
         *///?}
         //? if <26.4 {
-        modEventBus.addListener(NeoForgeClientSetup::onRegisterRenderers);
-        //?}
+        /*modEventBus.addListener(NeoForgeClientSetup::onRegisterRenderers);
+        *///?}
         // Chroma: release budgeted section re-meshes after hub colour changes.
         //? if >=1.20.5 {
         NeoForge.EVENT_BUS.addListener((ClientTickEvent.Post event) -> ChromaClientSync.tick());
@@ -76,7 +76,7 @@ public final class NeoForgeClientSetup {
     }
 
     //? if >=26.4 {
-    /*@SuppressWarnings({"unchecked", "rawtypes"})
+    @SuppressWarnings({"unchecked", "rawtypes"})
     private static void onRegisterClient(net.neoforged.neoforge.registries.RegisterEvent event) {
         event.register(net.minecraft.client.core.registries.ClientRegistries.ITEM_TINT_SOURCE_TYPE,
                 helper -> helper.register(DecorColorItemTint.ID, DecorColorItemTint.MAP_CODEC));
@@ -93,8 +93,8 @@ public final class NeoForgeClientSetup {
             }
         });
     }
-    *///?} else {
-    @SuppressWarnings({"unchecked", "rawtypes"})
+    //?} else {
+    /*@SuppressWarnings({"unchecked", "rawtypes"})
     private static void onRegisterRenderers(EntityRenderersEvent.RegisterRenderers event) {
         for (ClientRenderRegistry.BlockEntityRendererEntry e : ClientRenderRegistry.blockEntityRenderers()) {
             event.registerBlockEntityRenderer((BlockEntityType) e.type().get(), e.provider());
@@ -103,5 +103,5 @@ public final class NeoForgeClientSetup {
             event.registerEntityRenderer((EntityType) e.type().get(), (EntityRendererProvider) e.provider());
         }
     }
-    //?}
+    *///?}
 }

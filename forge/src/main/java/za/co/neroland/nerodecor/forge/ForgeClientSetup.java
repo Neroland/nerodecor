@@ -3,8 +3,8 @@ package za.co.neroland.nerodecor.forge;
 import java.util.List;
 
 //? if >=1.21.4 <26.4 {
-import net.minecraft.client.color.item.ItemTintSources;
-//?}
+/*import net.minecraft.client.color.item.ItemTintSources;
+*///?}
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.world.entity.EntityType;
@@ -66,13 +66,13 @@ public final class ForgeClientSetup {
         });
         *///?}
         //? if >=26.4 {
-        /*// Item paint tint. 26.4 keeps item tint source types in a client registry, which Forge freezes before mods
+        // Item paint tint. 26.4 keeps item tint source types in a client registry, which Forge freezes before mods
         // load and fires no register event for; it is opened just long enough to add nerodecor:decor_color. This
         // runs in the mod constructor, before the first resource reload parses the item definitions that name it.
         registerClient(net.minecraft.client.core.registries.BuiltInClientRegistries.ITEM_TINT_SOURCE_TYPE,
                 DecorColorItemTint.ID, DecorColorItemTint.MAP_CODEC);
-        *///?} else if >=1.21.4 {
-        // Item paint tint. Forge has no event for item tint source types (NeoForge's ItemTintSources has no
+        //?} else if >=1.21.4 {
+        /*// Item paint tint. Forge has no event for item tint source types (NeoForge's ItemTintSources has no
         // Forge equivalent through 26.3), but vanilla's ItemTintSources.ID_MAPPER is a public static field
         // on every 1.21.4+ version, so register the nerodecor:decor_color type there directly. This runs in
         // the mod constructor, before the first resource reload parses the item definitions that name it;
@@ -80,7 +80,7 @@ public final class ForgeClientSetup {
         synchronized (ItemTintSources.ID_MAPPER) {
             ItemTintSources.ID_MAPPER.put(DecorColorItemTint.ID, DecorColorItemTint.MAP_CODEC);
         }
-        //?} else {
+        *///?} else {
         /*// 1.21.1 has no item definitions: register a per-item ItemColor on the mod event bus.
         modBusGroup.addListener((RegisterColorHandlersEvent.Item event) ->
                 event.register(DecorColorItemTint.INSTANCE, DecorColorItemTint.legacyItems()));
@@ -106,12 +106,12 @@ public final class ForgeClientSetup {
                 event.getDispatcher().register(CaptureCommand.<CommandSourceStack>node()));
         *///?}
         //? if >=26.4 {
-        /*// 26.4: renderers are client registries with no Forge register event; added in client setup.
+        // 26.4: renderers are client registries with no Forge register event; added in client setup.
         net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent.getBus(modBusGroup)
                 .addListener(event -> event.enqueueWork(ForgeClientSetup::registerRenderers));
-        *///?} else if >=1.21.9 {
-        EntityRenderersEvent.RegisterRenderers.BUS.addListener(ForgeClientSetup::onRegisterRenderers);
-        //?} else if >=1.21.6 {
+        //?} else if >=1.21.9 {
+        /*EntityRenderersEvent.RegisterRenderers.BUS.addListener(ForgeClientSetup::onRegisterRenderers);
+        *///?} else if >=1.21.6 {
         /*EntityRenderersEvent.RegisterRenderers.getBus(modBusGroup).addListener(ForgeClientSetup::onRegisterRenderers);
         *///?} else {
         /*modBusGroup.addListener(ForgeClientSetup::onRegisterRenderers);
@@ -119,7 +119,7 @@ public final class ForgeClientSetup {
     }
 
     //? if >=26.4 {
-    /*@SuppressWarnings({"unchecked", "rawtypes"})
+    @SuppressWarnings({"unchecked", "rawtypes"})
     private static void registerRenderers() {
         for (ClientRenderRegistry.BlockEntityRendererEntry e : ClientRenderRegistry.blockEntityRenderers()) {
             registerClient(net.minecraft.client.core.registries.BuiltInClientRegistries.BLOCK_ENTITY_RENDERER,
@@ -148,8 +148,8 @@ public final class ForgeClientSetup {
             }
         }
     }
-    *///?} else {
-    @SuppressWarnings({"unchecked", "rawtypes"})
+    //?} else {
+    /*@SuppressWarnings({"unchecked", "rawtypes"})
     private static void onRegisterRenderers(EntityRenderersEvent.RegisterRenderers event) {
         for (ClientRenderRegistry.BlockEntityRendererEntry e : ClientRenderRegistry.blockEntityRenderers()) {
             event.registerBlockEntityRenderer((BlockEntityType) e.type().get(), e.provider());
@@ -158,5 +158,5 @@ public final class ForgeClientSetup {
             event.registerEntityRenderer((EntityType) e.type().get(), (EntityRendererProvider) e.provider());
         }
     }
-    //?}
+    *///?}
 }

@@ -34,8 +34,8 @@ public final class LegacyPaintRecipe extends ShapelessRecipe {
         //? if >=1.20.2 {
         super(base.getGroup(), base.category(), result(base, colour), base.getIngredients());
         //?} else {
-        super(base.getId(), base.getGroup(), base.category(), result(base, colour), base.getIngredients());
-        //?}
+        /^super(base.getId(), base.getGroup(), base.category(), result(base, colour), base.getIngredients());
+        ^///?}
         this.base = base;
         this.colour = colour;
     }
@@ -72,7 +72,7 @@ public final class LegacyPaintRecipe extends ShapelessRecipe {
             return new LegacyPaintRecipe(VANILLA.fromNetwork(buf), buf.readEnum(DecorColor.class));
         }
         //?} else {
-        @Override
+        /^@Override
         public LegacyPaintRecipe fromJson(Identifier id, JsonObject json) {
             ShapelessRecipe base = VANILLA.fromJson(id, GsonHelper.getAsJsonObject(json, "recipe"));
             DecorColor colour = DecorColor.CODEC.parse(JsonOps.INSTANCE, json.get("colour")).result()
@@ -84,7 +84,7 @@ public final class LegacyPaintRecipe extends ShapelessRecipe {
         public LegacyPaintRecipe fromNetwork(Identifier id, FriendlyByteBuf buf) {
             return new LegacyPaintRecipe(VANILLA.fromNetwork(id, buf), buf.readEnum(DecorColor.class));
         }
-        //?}
+        ^///?}
 
         @Override
         public void toNetwork(FriendlyByteBuf buf, LegacyPaintRecipe recipe) {

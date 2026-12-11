@@ -78,10 +78,10 @@ public final class DecorColorItemTint implements ItemTintSource {
                     stack.get(net.minecraft.core.component.DataComponents.DYED_COLOR);
             return tintIndex == 1 ? 0xFF000000 | (dyed == null ? 0x3FD0E0 : dyed.rgb()) : 0xFFFFFFFF;
             //?} else {
-            var display = stack.getTagElement("display");
+            /^var display = stack.getTagElement("display");
             int rgb = display == null || !display.contains("color") ? 0x3FD0E0 : display.getInt("color");
             return tintIndex == 1 ? 0xFF000000 | rgb : 0xFFFFFFFF;
-            //?}
+            ^///?}
         }
         // The paint gun tints its canister (layer 1); paintable block items tint layer 0.
         int layer = stack.getItem() instanceof za.co.neroland.nerodecor.content.item.PaintGunItem ? 1 : 0;

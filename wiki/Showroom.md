@@ -37,8 +37,8 @@ Walk the corridor east. Each bay has a holo sign with its number and name on a p
 | 1 Reactor Hall | Starsteel hull walls ribbed with plasma conduits and a pipe band; a plasma conduit core in a ring of capacitor banks and coolant tubes, hazard stripes, valves and gauges, ion vents, radiation placards, cage lamps |
 | 2 Observation Deck | A canopy-glass roof, viewport ribs down both sides and a wall of viewport frames onto a starfield; railing, operator chairs and lab stools, planters, lockers, a holo table, light strips |
 | 3 Command Bridge | Nero-alloy panelling with a wall screen on each flank and a ticker band, a 7x3 main screen, a console row, operator chairs, a holo projector, blinkenlight panels, step and door status lights, ceiling coffers |
-| 4 Server Vault | Server racks lining both walls under a band of blinkenlights, rows of server and drive racks, patch panels, cable trays and hanging cables, a duct with a fan, maintenance panels, a deck sign |
-| 5 Airlock Sequence | Starsteel bulkheads with riveted walls and hazard-striped kick plates; an inner pair of sliding doors (open, framed by hazard stripes), a chamber with status lights, an iris hatch and a pressure trapdoor, and a closed blast door to a Mars exterior |
+| 4 Server Vault | Server racks lining both walls under a band of blinkenlights, rows of server and drive racks, patch panels, cable trays and hanging cables, a vent duct with a fan, maintenance panels, a deck sign |
+| 5 Airlock Sequence | Starsteel bulkheads with riveted walls and hazard-striped kick plates; an inner pair of sliding doors (open, framed by hazard stripes), a chamber with status lights, an iris hatch and a pressure trapdoor, and a closed hangar door to a Mars exterior |
 | 6 Chroma Corridor | Dark void-crystal hull lit only by linked lights: wall light strips, light pillars, neon tubes, coffers, halo rings, edge trim and a framed Chroma Cube panel, all playing a slow cyan-to-violet wave down the corridor |
 | 7 Seven Worlds Museum | Void-crystal gallery walls with sconces; one plinth per world: its globe on its base block, its other blocks behind, and one holo sign label each (back row on top of its column, front row on the floor in front) |
 | 8 Ancient Vault | Brick walls set with glyph stones between pillars, arch lintels, a glyph cartouche and strip, and three dormant cores (the middle one lit, on a glyph pedestal that hides its power) |
@@ -62,7 +62,7 @@ strip, neon tubes and a cube panel beside it, playing a slow cyan-to-violet wave
   west and an east half with an aisle between them; the paint row ends the west half and the Chroma demo the
   east half.
 - Exhibits stand two blocks apart, each in a sensible default state: wall-mounted pieces hang on the backing wall,
-  doors are closed, the blast door is placed whole, connecting blocks (panes, walls, pillars, strips, pipes,
+  doors are closed, the hangar door is placed whole, connecting blocks (panes, walls, pillars, strips, pipes,
   consoles, racks) are shown as a run of three so the connection reads, and connected surfaces as a 3 x 2 panel.
 - The floor is deepslate tiles with a polished blackstone line under the exhibits and a ring at the edge; hidden
   light blocks over the walkways light the non-glowing blocks without washing out the glows.

@@ -251,24 +251,24 @@ public class ChromaHubScreen extends HubScreenBase {
             return;
         }
         //? if >=26.4 {
-        /*nameBox.setVisible(tab == Tab.ZONES);
-        *///?} else {
-        nameBox.visible = tab == Tab.ZONES;
-        //?}
+        nameBox.setVisible(tab == Tab.ZONES);
+        //?} else {
+        /*nameBox.visible = tab == Tab.ZONES;
+        *///?}
         boolean scenes = tab == Tab.SCENES && !detail.scenes().isEmpty();
         //? if >=26.4 {
-        /*slotBox.setVisible(scenes && !composing);
+        slotBox.setVisible(scenes && !composing);
         shareBox.setVisible(scenes && !composing);
         draftBox.setVisible(scenes && composing);
         draftBox.setEditable(detail.canPaint());
         hexBox.setVisible(pickerShown());
-        *///?} else {
-        slotBox.visible = scenes && !composing;
+        //?} else {
+        /*slotBox.visible = scenes && !composing;
         shareBox.visible = scenes && !composing;
         draftBox.visible = scenes && composing;
         draftBox.setEditable(detail.canPaint());
         hexBox.visible = pickerShown();
-        //?}
+        *///?}
         nameBox.setEditable(detail.canManage());
         slotBox.setEditable(detail.canPaint());
     }
