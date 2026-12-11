@@ -1368,7 +1368,7 @@ BLOCKS = [
           item_model="iris_hatch", name="Iris Hatch"),
     Block("blast_door", shape="custom", emissive=True, block_entity=True,
           textures=_prefixed("blast_door_"), model=blast_door_models, blockstate=blast_door_state,
-          item_model="blast_door_inventory", name="Blast Door"),
+          item_model="blast_door_inventory", name="Hangar Door"),
     Block("pressure_trapdoor", shape="custom", block_entity=True,
           textures=_prefixed("pressure_trapdoor_"), model=pressure_trapdoor_models,
           blockstate=pressure_trapdoor_state, item_model="pressure_trapdoor_bottom",

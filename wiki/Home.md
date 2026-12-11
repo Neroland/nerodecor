@@ -23,7 +23,7 @@ Minecraft 1.20.5 on NeoForge requires loader 20.5.21-beta.
 
 - [Chroma Lights](Chroma-Lights.md) — twelve hub-coloured fittings: strips, trims, tiles, pillars, tubes,
   panes, sconces, rings and lamps.
-- [Bulkhead](Bulkhead.md) — sliding, iris and blast doors, trapdoors, airlock frames, viewports and smart
+- [Bulkhead](Bulkhead.md) — sliding, iris and hangar doors, trapdoors, airlock frames, viewports and smart
   glass.
 - [Holo](Holo.md) — projectors, holo signs, arrow signs, world globes, holo tables, curtains, plinths and
   ticker strips.
@@ -31,7 +31,7 @@ Minecraft 1.20.5 on NeoForge requires loader 20.5.21-beta.
 - [Lab & Habitat](Lab-And-Habitat.md) — benches, fume hoods, tanks, fridges, stools, bunks, lockers and
   planters.
 - [Gantry](Gantry.md) — catwalks, railings, ladders, grates, struts and trusses.
-- [Conduits](Conduits.md) — pipes, valves, gauges, cable trays, ducts and coolant tubes.
+- [Conduits](Conduits.md) — pipes, valves, gauges, cable trays, vent ducts and coolant tubes.
 - [Seven Worlds](Seven-Worlds.md) — three or four blocks for each Nerospace world.
 - [Ancients](Ancients.md) — glyph blocks, ancient brick, pillars, dormant cores and arch lintels.
 - [Greebles](Greebles.md) — vents, panels, hazard stripes, deck signs, placards, rivets, brackets and floor

@@ -1,7 +1,7 @@
 # Recipes (0.8.0)
 
 Every 0.8.0 block and Chroma tool is craftable from vanilla materials, plus Neroland Core's Nero Alloy for the
-Blast Door. Nothing is gated: no other mod and no progression step is needed. The Seven Worlds blocks use vanilla
+Hangar Door. Nothing is gated: no other mod and no progression step is needed. The Seven Worlds blocks use vanilla
 stand-ins for each world's rock, so they need no Nerospace install.
 
 - Each recipe unlocks in the recipe book the first time you hold one of its ingredients.
@@ -38,7 +38,7 @@ The Chroma Cube (4 glass around 1 glowstone dust makes 4) and the Paint Gun keep
 | --- | --- | --- |
 | Sliding Door | 2 | Crafting: 5 Iron Ingot, 1 Redstone |
 | Iris Hatch | 2 | Crafting: Iron Trapdoor, Redstone, Iron Trapdoor in a row |
-| Blast Door | 2 | Crafting: 5 Nero Alloy Ingot, 1 Redstone |
+| Hangar Door | 2 | Crafting: 5 Nero Alloy Ingot, 1 Redstone |
 | Pressure Trapdoor | 2 | Crafting: Iron Trapdoor, Heavy Weighted Pressure Plate, Iron Trapdoor in a row |
 | Airlock Frame | 8 | Crafting: 4 Iron Ingot, 4 Smooth Stone, 1 Yellow Dye |
 | Door Status Light | 2 | Crafting (shapeless): 1 Chroma Cube, 1 Redstone, 1 Iron Nugget |
@@ -112,8 +112,8 @@ The Chroma Cube (4 glass around 1 glowstone dust makes 4) and the Paint Gun keep
 | Pipe Gauge | 1 | Crafting: 1 Glass Pane, 1 Decor Pipe, 1 Redstone |
 | Cable Tray | 8 | Crafting: 3 Iron Ingot, 2 Iron Nugget |
 | Hanging Cables | 4 | Crafting: 3 Redstone, 3 String |
-| Duct | 8 | Crafting: 8 Copper Ingot |
-| Duct Fan | 1 | Crafting (shapeless): 1 Duct, 1 Iron Ingot, 1 Redstone |
+| Vent Duct | 8 | Crafting: 8 Copper Ingot |
+| Duct Fan | 1 | Crafting (shapeless): 1 Vent Duct, 1 Iron Ingot, 1 Redstone |
 | Coolant Tube | 4 | Crafting: 2 Glass Pane, 1 Prismarine Shard |
 | Beam Emitter Prop | 1 | Crafting: 1 Amethyst Shard, 1 Iron Ingot, 1 Quartz |
 

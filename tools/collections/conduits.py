@@ -976,7 +976,7 @@ BLOCKS = [
           model=cables_models, blockstate=cables_blockstate, item_model="hanging_cables_c11",
           render_type="minecraft:cutout"),
     Block("duct", shape="custom", connects="strip", textures=_t(_DUCT + ["duct_end"]),
-          model=duct_models, blockstate=duct_blockstate, item_model="duct_x_c11"),
+          model=duct_models, blockstate=duct_blockstate, item_model="duct_x_c11", name="Vent Duct"),
     Block("duct_fan", shape="custom", textures=_t(["duct_side_c11", "duct_side_c11_t", "duct_end", "duct_fan"]),
           model=fan_models, blockstate=lambda c: facing_variants(c, "duct_fan", horizontal=False)),
     Block("coolant_tube", shape="custom", chroma=True, emissive=True,

@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.14.4] - 2026-12-11
+
+### Changed
+
+- Renamed two blocks so their names no longer clash with blocks from other Neroland mods: the Blast Door is now the
+  **Hangar Door** (NeroSecurity has its own Blast Door), and the Duct is now the **Vent Duct** (NeroLogistics has
+  its own ducts). Only the English names changed: block ids, recipes, loot and tags are the same, so placed blocks
+  and existing worlds are unaffected. The wiki uses the new names.
+- Dependencies: Neroland Core 1.32.1, NeroLink 1.8.2 (dev runs only), NeoForge 26.4.0.16-beta, Forge 26.4-67.0.2.
+
 ## [0.14.3] - 2026-12-10
 
 ### Fixed
