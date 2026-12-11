@@ -33,12 +33,12 @@ abstract class HubScreenBase extends Screen {
     protected static final int MIDDLE = InputConstants.MOUSE_BUTTON_MIDDLE;
     // The layout key codes onKey receives for Z and Y (26.3+: the key event's shortcut key, a lower-case character).
     //? if >=26.3 {
-    /*protected static final int KEY_Z = 'z';
+    protected static final int KEY_Z = 'z';
     protected static final int KEY_Y = 'y';
-    *///?} else {
-    protected static final int KEY_Z = InputConstants.KEY_Z;
+    //?} else {
+    /*protected static final int KEY_Z = InputConstants.KEY_Z;
     protected static final int KEY_Y = InputConstants.KEY_Y;
-    //?}
+    *///?}
 
     /** A clickable control registered during the last draw. */
     private record Region(int x, int y, int w, int h, boolean enabled, Runnable action) {
@@ -267,10 +267,10 @@ abstract class HubScreenBase extends Screen {
         }
         for (var child : children()) {
             //? if >=26.4 {
-            /*if (child instanceof EditBox box && box.isVisible() && box.isMouseOver(mx, my)) {
-            *///?} else {
-            if (child instanceof EditBox box && box.visible && box.isMouseOver(mx, my)) {
-            //?}
+            if (child instanceof EditBox box && box.isVisible() && box.isMouseOver(mx, my)) {
+            //?} else {
+            /*if (child instanceof EditBox box && box.visible && box.isMouseOver(mx, my)) {
+            *///?}
                 return false;
             }
         }
@@ -282,7 +282,7 @@ abstract class HubScreenBase extends Screen {
     }
 
     //? if >=26.4 {
-    /*@Override
+    @Override
     public void extractBackground(GuiGraphicsExtractor g) {
         super.extractBackground(g);
         beginFrame();
@@ -295,8 +295,8 @@ abstract class HubScreenBase extends Screen {
         super.extractRenderState(g);
         drawOverlay(g, g.mouseX(), g.mouseY());
     }
-    *///?} else if >=26.1 {
-    @Override
+    //?} else if >=26.1 {
+    /*@Override
     public void extractBackground(GuiGraphicsExtractor g, int mouseX, int mouseY, float partialTick) {
         super.extractBackground(g, mouseX, mouseY, partialTick);
         beginFrame();
@@ -309,7 +309,7 @@ abstract class HubScreenBase extends Screen {
         super.extractRenderState(g, mouseX, mouseY, partialTick);
         drawOverlay(g, mouseX, mouseY);
     }
-    //?} else {
+    *///?} else {
     /*//? if >=1.20.2 {
     @Override
     public void renderBackground(GuiGraphicsExtractor g, int mouseX, int mouseY, float partialTick) {
@@ -327,9 +327,9 @@ abstract class HubScreenBase extends Screen {
     @Override
     public void render(GuiGraphicsExtractor g, int mouseX, int mouseY, float partialTick) {
         //? if <1.20.2 {
-        super.renderBackground(g);
+        /^super.renderBackground(g);
         drawBackgroundPanel(g, mouseX, mouseY, partialTick);
-        //?}
+        ^///?}
         super.render(g, mouseX, mouseY, partialTick);
         drawOverlay(g, mouseX, mouseY);
     }
@@ -361,11 +361,11 @@ abstract class HubScreenBase extends Screen {
     @Override
     public boolean keyPressed(KeyEvent event) {
         //? if >=26.3 {
-        /*boolean mine = !typing()
+        boolean mine = !typing()
                 && onKey(event.shortcutKey(), event.hasControlDownWithQuirk(), event.hasShiftDown());
-        *///?} else {
-        boolean mine = !typing() && onKey(event.key(), event.hasControlDown(), event.hasShiftDown());
-        //?}
+        //?} else {
+        /*boolean mine = !typing() && onKey(event.key(), event.hasControlDown(), event.hasShiftDown());
+        *///?}
         if (mine) {
             return true;
         }

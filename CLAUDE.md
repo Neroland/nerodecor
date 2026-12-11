@@ -87,7 +87,7 @@
 
 ## Build & verify
 
-- Build per cell with the Gradle wrapper, e.g. `./gradlew :fabric:26.3:build`; a release gate builds all
+- Build per cell with the Gradle wrapper, e.g. `./gradlew :fabric:26.4:build`; a release gate builds all
   57 (`:<loader>:<mc>:build` for every loader and MC version above). Never a plain `build`.
 - **Tests.** JUnit 5 tests live in `common/src/test/java` (pure Java, no game bootstrap; Stonecutter
   preprocesses them like main) and run on the nine NeoForge nodes as part of `build`. Server GameTests
@@ -108,7 +108,7 @@
   `command/showroom/ShowroomScenes.java`; the `showroom_builds` GameTest rejects any unknown id/property/value.
   `/nerodecor gallery grid` builds every visible block, one row per collection (`BlockGrid`); a new block needs a
   collection there or the `block_grid_builds` GameTest fails.
-- Static analysis: `./gradlew :fabric:26.2:ecjCheck` (the VS Code Problems panel, via `tools/ecj.prefs`).
+- Static analysis: `./gradlew :fabric:26.4:ecjCheck` (the VS Code Problems panel, via `tools/ecj.prefs`).
   The task only FAILS on errors.
 - A Cowork agent sandbox cannot decompile Minecraft — run builds natively (or via the local gradle MCP)
   on the developer's machine.

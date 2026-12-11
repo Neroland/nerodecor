@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   its own ducts). Only the English names changed: block ids, recipes, loot and tags are the same, so placed blocks
   and existing worlds are unaffected. The wiki uses the new names.
 - Dependencies: Neroland Core 1.32.1, NeroLink 1.8.2 (dev runs only), NeoForge 26.4.0.16-beta, Forge 26.4-67.0.2.
+- Build: the main development target is now Minecraft 26.4 (settings plugin 0.4.0); older lines are backports.
 
 ## [0.14.3] - 2026-12-10
 
