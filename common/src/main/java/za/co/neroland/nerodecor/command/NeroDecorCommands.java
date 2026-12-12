@@ -46,8 +46,9 @@ public final class NeroDecorCommands {
 
     /** Attach the command tree to a dispatcher. Called from each loader's command hook. */
     public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
+        // Minecraft 26.4 accepts only a Commands.hasPermission(...) check in requires(...); every executor below
+        // refuses a source that is not a player itself.
         dispatcher.register(Commands.literal("nerodecor")
-                .requires(src -> src.getPlayer() != null)
                 .then(Commands.literal("gallery")
                         .requires(operator())
                         .executes(ctx -> showroom(ctx.getSource()))
