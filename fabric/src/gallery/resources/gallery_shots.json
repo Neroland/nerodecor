@@ -1,0 +1,170 @@
+{
+  "prefix": "nerodecor",
+  "origin": {
+    "pos": [
+      -50.5,
+      200.0,
+      0.5
+    ],
+    "yaw": 0.0,
+    "pitch": 0.0
+  },
+  "setup": [
+    "gamerule advance_time false",
+    "fill -60 199 -14 60 199 2 minecraft:polished_deepslate",
+    "fill -60 199 2 60 199 2 minecraft:polished_blackstone",
+    "wait 10",
+    "/nerodecor gallery",
+    "wait 40",
+    "fill -48 206 3 48 206 5 nerodecor:hull_nero_alloy",
+    "fill -47 205 4 47 205 4 nerodecor:light_strip[face=up,axis=x]",
+    "wait 40"
+  ],
+  "shots": [
+    {
+      "slug": "chroma_corridor",
+      "commands": [
+        "time set midnight"
+      ],
+      "camera": [
+        18.5,
+        201.0,
+        6.5
+      ],
+      "yaw": 0.0,
+      "pitch": 6.0,
+      "settleTicks": 100
+    },
+    {
+      "slug": "showroom_hall",
+      "commands": [
+        "fill -48 200 2 48 205 2 nerodecor:hull_nero_alloy",
+        "fill 49 199 2 49 206 5 nerodecor:hull_nero_alloy",
+        "wait 10",
+        "time set midnight",
+        "effect give @a minecraft:night_vision infinite 0 true"
+      ],
+      "camera": [
+        -46.0,
+        200.0,
+        4.0
+      ],
+      "yaw": -66.0,
+      "pitch": 5.0,
+      "settleTicks": 100
+    },
+    {
+      "slug": "airlock_blast_door",
+      "commands": [
+        "effect clear @a minecraft:night_vision",
+        "time set noon"
+      ],
+      "camera": [
+        10.8,
+        200.6,
+        9.0
+      ],
+      "yaw": 58.0,
+      "pitch": 6.0
+    },
+    {
+      "slug": "reactor_hall",
+      "commands": [
+        "time set midnight"
+      ],
+      "camera": [
+        -45.2,
+        203.2,
+        6.6
+      ],
+      "yaw": -45.0,
+      "pitch": 28.0
+    },
+    {
+      "slug": "server_vault",
+      "commands": [
+        "time set midnight"
+      ],
+      "camera": [
+        -9.2,
+        203.2,
+        6.6
+      ],
+      "yaw": -45.0,
+      "pitch": 28.0
+    },
+    {
+      "slug": "seven_worlds_globes",
+      "commands": [
+        "time set noon"
+      ],
+      "camera": [
+        27.5,
+        203.0,
+        7.0
+      ],
+      "yaw": -35.0,
+      "pitch": 26.0
+    },
+    {
+      "slug": "command_bridge",
+      "commands": [
+        "fill -48 200 2 48 205 2 minecraft:air",
+        "wait 10",
+        "time set noon"
+      ],
+      "camera": [
+        -17.5,
+        202.0,
+        1.0
+      ],
+      "yaw": 0.0,
+      "pitch": 6.0
+    },
+    {
+      "slug": "observation_deck",
+      "commands": [
+        "time set midnight"
+      ],
+      "camera": [
+        -29.5,
+        202.0,
+        1.0
+      ],
+      "yaw": 0.0,
+      "pitch": 6.0
+    },
+    {
+      "slug": "ancient_vault",
+      "commands": [
+        "time set midnight"
+      ],
+      "camera": [
+        42.5,
+        202.0,
+        1.0
+      ],
+      "yaw": 0.0,
+      "pitch": 6.0
+    },
+    {
+      "slug": "chroma_hub_screen",
+      "commands": [
+        "time set midnight"
+      ],
+      "camera": [
+        18.5,
+        200.0,
+        5.0
+      ],
+      "yaw": 0.0,
+      "pitch": 24.0,
+      "open": [
+        18,
+        200,
+        7
+      ],
+      "screenTicks": 30
+    }
+  ]
+}
