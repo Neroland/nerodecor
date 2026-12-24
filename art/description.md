@@ -1,66 +1,62 @@
-[![NeroLink App](https://img.shields.io/badge/NeroLink_App-Available_Now-60d4e8?style=for-the-badge)](https://nerolandmc.net/nerolink/) [![Explore the Neroland ecosystem](https://img.shields.io/badge/Explore-The_Neroland_Ecosystem-1a5a6c?style=for-the-badge)](https://nerolandmc.net/ecosystem/)
-
-> 📱 **The NeroLink App — your Neroland world on your phone.** Check energy, alerts and machines live, claim quest rewards and search your storage without logging in. **[Get the app at nerolandmc.net →](https://nerolandmc.net/nerolink/)**
->
-> 🌌 **Explore the Neroland ecosystem.** See how NeroDecor fits together with the rest of the Nero mods — every mod, wiki and changelog in one place. **[View the ecosystem at nerolandmc.net →](https://nerolandmc.net/ecosystem/)** · [NeroDecor on the website](https://nerolandmc.net/mods/nerodecor/)
-
----
-
 # NeroDecor
 
-**Build in the same visual language as the tech — hull, panels, neon, glass, holograms and sci-fi doors for the Neroland universe.**
+**Build a glowing starship corridor, then change every light in it with one click.**
 
-NeroDecor is the **decoration & furniture** mod of the Neroland ecosystem — the cosmetic building set that lets you dress your world in the same sci-fi visual language as the machines that run it. Space station hull, industrial panels, reinforced glass, neon strips, hologram signs, lab furniture, server racks, control panels, sci-fi airlocks and planet-themed sets turn a functional installation into a cohesive station, lab or colony instead of vanilla rooms with a few machines bolted on.
+![A starship corridor lit by glowing cyan lights](https://raw.githubusercontent.com/Neroland/nerodecor/main/art/gallery/nerodecor_gallery_01_chroma_corridor.png)
 
-Built on **Neroland Core**, so its colour/material palette, `c:` tags, creative-tab structure and server-side progression rules are shared with the rest of the lineup — a "Nero Steel" hull here matches the exact tone on a Nerotech machine casing. *(Planned — in design; not yet released.)*
+NeroDecor is a sci-fi Minecraft decoration mod with more than 150 blocks for bases, ships, labs and command rooms. What makes it special is Chroma: link your lights to a hub, pick your colours, and set the whole room pulsing, rippling or fading like a sunrise.
 
----
+## Why you'll want it
 
-## What you can build
+- 🌈 **Lights that move together.** One Chroma Hub controls up to 4,096 linked blocks. Choose from effects such as pulse, wave, ripple, rainbow and sparkle, or make your own.
+- 🎵 **Rooms that react.** Let redstone, the time of day or the music from a nearby jukebox drive your lights.
+- 🚪 **Doors with drama.** Sliding doors, round iris hatches and a huge three by three hangar door, all animated.
+- 🖥️ **A bridge worthy of a captain.** Consoles, server racks and chairs you can sit in. Put wall screens side by side and they join into one big display.
+- 🔮 **Holograms.** Floating signs with your own words, projectors, map tables and slowly turning planet globes.
+- 🎨 **Paint what you like.** Use the Paint Gun to recolour hull, panels and lights, or copy a colour from one block to another.
+- 🪐 **Seven worlds of style.** Moon dust, Martian rust, glowing basalt and alien crystal, all made from everyday Minecraft materials.
 
-1. **Space station blocks.** A modular kit of hull plating, floors, ceilings, trims and structural blocks — static models with rotation/axis states and **connected textures** so adjacent hull pieces line up into seamless large surfaces, in Core colour/finish variants that match Nerospace ships and stations.
-2. **Industrial panels.** Riveted, vented, grated and plated wall/floor blocks — the foundational "looks like a factory" set, visually matched to Nerotech machine housings so a base reads as one continuous installation.
-3. **Reinforced glass.** Clear, tinted and framed sci-fi glazing with CTM-driven framing and waterlogging, so windows render as seamless panes; tinted variants pull from Core's palette to match ship canopies and observation decks.
-4. **Neon lights.** Emissive light strips, bars and panels in the full Core colour palette — no block entity, optionally connectable into continuous runs — the accent layer that ties surfaces to the glowing trim on Nerotech/Nerospace machines.
-5. **Hologram signs.** A projector base whose **block entity** floats translucent, emissive text/icons above it via a billboard renderer — small payloads synced only on change, distance-culled — designed as **flavour dashboards** other mods can drive.
-6. **Control panels.** Wall- and console-mounted panels of buttons, gauges and screens; a lightweight block entity holds display state (and an optional linked target) behind a textured, distance-culled emissive face.
-7. **Lab furniture & server racks.** Tables, consoles, cabinets and sample storage for research rooms, plus datacentre racks with blinking emissive LEDs and optional cheap animation — the connective decoration for science and operations builds.
-8. **Sci-fi doors.** Animated single- and multi-block doors and **airlocks** with a sliding/iris open-close, coordinated by a block entity that drives animation and collision, with connected-texture faces to match the surrounding hull.
-9. **Planet-themed blocks.** Decorative sets keyed to Nerospace's planets — lunar regolith greys, Martian rust-reds, ice-world blues — **gated by Nerospace progression** so a planet's set unlocks as you reach it (toggleable in config).
+![A command bridge with wall screens, consoles and blinking panels](https://raw.githubusercontent.com/Neroland/nerodecor/main/art/gallery/nerodecor_gallery_07_command_bridge.png)
 
-## Built for volume
+## Your first hour
 
-- 🧱 **Performance under hundreds of blocks** — static blocks are model-only with no block entity; only genuinely dynamic blocks (holograms, control panels, animated racks, doors) carry one, and they prefer event-driven, distance-culled, frustum-aware rendering over per-tick work.
-- 🎨 **Modular by design** — a small set of block families × Core colour/material variants × rotation/waterlog states yields a large, coherent build vocabulary without exploding the registry.
-- 🎛️ **Tune anything** — config toggles for emissive rendering, hologram render distance, animated-prop animations (for low-end clients), connected-texture behaviour, and disabling planet-themed gating on build-focused servers.
-- 📟 **Dashboard flavour** — hologram signs and control panels expose a small content API so **NeroSecurity** and **NeroLogistics** can push status, alerts and route labels onto placed props, keeping all real logic in the source mod.
+1. Surround one glowstone dust with four glass to make four **Chroma Cubes**. They already glow, and dye recolours them.
+2. Turn some cubes into **Light Strips**, **Floor Tiles** or **Neon Tubes** and light a hallway.
+3. Craft a **Chroma Hub** from two Chroma Cubes, iron, quartz and redstone, and place it in the middle.
+4. Make a **Chroma Linker**, sneak and use it on the hub, then use it on each light. Sneak and use a light to link all the ones touching it.
+5. Open the hub with an empty hand, choose a colour or effect, and press **Apply**.
 
-## Privacy (POPIA / GDPR)
+## Even better together
 
-NeroDecor stores **no personal data** — its blocks are cosmetic and carry no power, inventory, or player-keyed state.
+All of these are optional.
 
-> **Telemetry notice:** NeroDecor sends anonymous error reports (stack trace + mod/game versions only — never IPs, usernames, UUIDs, or world data) to the developers via Sentry (EU servers) so crashes can be fixed. On by default — opt out any time by setting `telemetryEnabled = false` in `config/nerodecor.properties`. Full details: [PRIVACY.md](https://github.com/Neroland/nerodecor/blob/main/PRIVACY.md).
+- **[NeroColonies](https://www.curseforge.com/minecraft/mc-mods/nerocolonies)**: colonies can build a Promenade, a glowing street that lifts everyone's mood.
+- **[NeroQuests](https://www.curseforge.com/minecraft/mc-mods/neroquests)**: the Architect chapter walks you through the building sets.
+- **[NeroTrophies](https://www.curseforge.com/minecraft/mc-mods/nerotrophies)**: earn trophies for painting, lighting and decorating.
+- **[NeroLink](https://www.curseforge.com/minecraft/mc-mods/nerolink)**: turn your phone into a remote control for your lights.
 
-## Why it fits the ecosystem
+## Good to know
 
-- 🧩 **Built on Neroland Core** — one colour/material palette, one config framework, shared `c:` tags, and Core's server-side progression rules for planet gating. NeroDecor ships in its own creative tab.
-- 🔌 **Interoperates, never hard-depends** — Nerotech, Nerospace, NeroColonies, NeroSecurity and NeroLogistics are all optional. With them absent, NeroDecor plays **fully standalone** as a decorative set, simply without the cross-mod dashboard content or planet-themed progression gating.
-- 🚀 **Visual match across the lineup** — panels and neon match Nerotech casings, hull and glass match Nerospace ships and stations, and lab furniture, planet sets and airlocks dress **NeroColonies** habitats to feel native to their world.
-- 🧱 **Cross-loader** — NeoForge, Forge and Fabric on Minecraft **26.1.2** and **26.2**.
-
-## Requirements & compatibility
-
-- **Requires [Neroland Core](https://nerolandmc.net/mods/neroland-core/)** — install it alongside NeroDecor (it loads first); NeroDecor draws its palette, config and progression rules from Core.
-- Conventional `c:` tags mediate all external compatibility, so Create, AE2, Mekanism, Ad Astra and Energized Power share NeroDecor's material palette as the 26.x ecosystem fills in — no hard dependency on any of them.
-- **Modpacks are allowed and encouraged** — any platform, no need to ask. Use the official files and credit *NeroDecor by Neroland* with links to the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/nerodecor) and the [GitHub repository](https://github.com/Neroland/nerodecor). Full terms: [LICENSE](https://github.com/Neroland/nerodecor/blob/main/LICENSE).
+- **Minecraft 1.20 to 26.4.1** on NeoForge (1.20.2 and later), Forge (every version except 1.20.5) and Fabric.
+- **Requires [Neroland Core](https://www.curseforge.com/minecraft/mc-mods/neroland-core)**, plus Fabric API on Fabric.
+- **Nothing is locked.** Recipes use vanilla materials and a few Neroland Core materials. You do not need any other Nero mod.
+- **Build with friends.** Hub owners can let others view, paint or manage. Land claims are respected.
+- **Kind to your eyes.** Scenes that flash too fast are refused, and every player can slow effects down or turn animation off.
+- **See everything:** operators can run `/nerodecor gallery` for a furnished showroom. It clears a large area first, so use a creative test world.
+- **Modpacks:** allowed and encouraged, no need to ask. Use the official files and credit *NeroDecor by Neroland* with links to this page and the [GitHub repository](https://github.com/Neroland/nerodecor). Full terms: [LICENSE](https://github.com/Neroland/nerodecor/blob/main/LICENSE).
 
 ## Links
 
-- 📖 **[Wiki](https://github.com/Neroland/nerodecor/wiki)** — every block family and system documented.
-- 💬 **[Discord](https://discord.gg/ArPXvYUzJG)** — chat, help, and sneak peeks.
-- 🐞 **[Issues](https://github.com/Neroland/nerodecor/issues)** — bug reports and feature requests.
-- 🗒️ **[Changelog](https://github.com/Neroland/nerodecor/blob/main/CHANGELOG.md)**
-- 🔥 **[Also on CurseForge](https://www.curseforge.com/minecraft/mc-mods/nerodecor)**
+- 🌐 [NeroDecor on the Neroland website](https://nerolandmc.net/mods/nerodecor/)
+- 📖 [Wiki](https://github.com/Neroland/nerodecor/wiki)
+- 💬 [Discord](https://discord.gg/ArPXvYUzJG)
+- 🐞 [Issues](https://github.com/Neroland/nerodecor/issues)
+- 🗒️ [Changelog](https://github.com/Neroland/nerodecor/blob/main/CHANGELOG.md)
+- 📱 [NeroLink app](https://nerolandmc.net/nerolink/): play light scenes, change zone colours and dim the lights from your phone while you are in the game.
+
+## Privacy
+
+Crash reports are on by default and contain the error, version numbers, this mod's settings, your list of other mods and anonymous crash counts, sent to Sentry in the EU. They never contain your name, IP address, player ID or world data. To turn them off, set `telemetryEnabled=false` in `config/nerodecor.properties`. Your server stores the player IDs of who owns and may edit each Chroma Hub, plus the names you give zones and scenes. Use `/nerodecor privacy export` for a copy or `/neroland data eraseme` to remove your ID. Full details: [PRIVACY.md](https://github.com/Neroland/nerodecor/blob/main/PRIVACY.md).
 
 ---
 
