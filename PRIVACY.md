@@ -23,6 +23,9 @@ reach players' games for the hub to work; exactly what goes to whom is listed un
 | Zone names and scene names typed by players | Same file | Shown in the hub editor |
 | The hub's position, volume, linked blocks, palette, zone channels, broken/orphaned timestamps | Same file | Runs the colours; the timestamps drive retention |
 
+The Chroma Hub of the exhibit in Neroland Core's demo world belongs to a fixed, made-up id instead of a player. Anyone
+may edit it, and no player is stored with it.
+
 Player **names** are never stored, only UUIDs. Scenes and Scene Chips carry **no author**: a scene is
 a name plus colour keyframes, so a share code or a chip says nothing about who made it.
 

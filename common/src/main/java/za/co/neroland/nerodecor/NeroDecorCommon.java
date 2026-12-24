@@ -35,6 +35,10 @@ public final class NeroDecorCommon {
         za.co.neroland.nerodecor.chroma.server.ChromaNetworks.init();
         za.co.neroland.nerodecor.chroma.net.ChromaSceneSlotsBridge.register(); // Stage 4 scene slots -> hub editor
 
+        // Nero Mods Demo: the exhibit in Core's demo world. Core's demo worlds exist on Minecraft 26.3 and newer.
+        //? if >=26.3
+        za.co.neroland.nerodecor.demo.NeroDecorDemoModule.register();
+
         // LAST: publish the palette + block catalogue to companion clients through Core's link
         // registry, after the blocks that catalogue describes have been declared. Read-only, and
         // wrapped internally so a link failure can never take the mod down.

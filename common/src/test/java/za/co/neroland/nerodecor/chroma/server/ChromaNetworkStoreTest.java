@@ -39,6 +39,23 @@ class ChromaNetworkStoreTest {
     }
 
     @Test
+    void anExhibitHubIsOpenToEveryoneAndStoresNobody() {
+        ChromaNetworkStore store = new ChromaNetworkStore();
+        store.create(1L, HubNetwork.EXHIBIT_OWNER, 0, 0, 0, 48, 32, 48);
+        HubNetwork exhibit = store.get(1L);
+        assertTrue(exhibit.exhibit());
+        assertEquals(ChromaRole.ADMIN, exhibit.roleOf(A));
+        assertEquals(ChromaVerdict.OK, store.link(1L, B, 5, 0, 0, true, LIMITS));
+        assertTrue(exhibit.trusted().isEmpty());
+        assertEquals(HubNetwork.EXHIBIT_OWNER, exhibit.owner());
+        // an ordinary hub still answers only its owner
+        store.create(2L, A, 100, 0, 0, 48, 32, 48);
+        assertFalse(store.get(2L).exhibit());
+        assertEquals(ChromaRole.OWNER, store.get(2L).roleOf(A));
+        assertFalse(store.link(2L, B, 105, 0, 0, true, LIMITS).isOk());
+    }
+
+    @Test
     void aBlockBelongsToOneHub() {
         ChromaNetworkStore store = new ChromaNetworkStore();
         store.create(1L, A, 0, 0, 0, 48, 32, 48);

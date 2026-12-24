@@ -13,6 +13,7 @@ import za.co.neroland.nerodecor.chroma.ZoneAssignment;
 import za.co.neroland.nerodecor.chroma.server.ChromaNetworks;
 import za.co.neroland.nerodecor.chroma.server.ChromaScenes;
 import za.co.neroland.nerodecor.chroma.server.ChromaVerdict;
+import za.co.neroland.nerodecor.content.DecorColor;
 
 /**
  * The showroom's eight bays, as data. Each layer is a plan view of the bay, front (the corridor, north) at the top,
@@ -168,7 +169,7 @@ public final class ShowroomScenes {
 
     // --- 3. Command bridge ----------------------------------------------------------------------------------------
     // Nero-alloy panelling, wall screens on both flanks, a ticker band, the console arc facing the main screen.
-    static final ShowroomScene COMMAND_BRIDGE = ShowroomScene.scene("command_bridge", "COMMAND BRIDGE",
+    public static final ShowroomScene COMMAND_BRIDGE = ShowroomScene.scene("command_bridge", "COMMAND BRIDGE",
                     "Command + Holo")
             .shell("floor_tile", "hull_nero_alloy", "panel_nero_alloy")
             .key('N', "panel_nero_alloy")
@@ -276,7 +277,7 @@ public final class ShowroomScenes {
 
     // --- 5. Airlock sequence --------------------------------------------------------------------------------------
     // Starsteel bulkheads with hazard-striped kick plates; the frames hug the doors so the doors read first.
-    static final ShowroomScene AIRLOCK = ShowroomScene.scene("airlock", "AIRLOCK SEQUENCE", "Bulkhead doors")
+    public static final ShowroomScene AIRLOCK = ShowroomScene.scene("airlock", "AIRLOCK SEQUENCE", "Bulkhead doors")
             .shell("hull_nero_alloy", "mars_rust_plate", "hull_nero_alloy")
             .key('N', "hull_starsteel")
             .key('A', "airlock_frame")
@@ -341,7 +342,7 @@ public final class ShowroomScenes {
     // --- 6. Chroma corridor ---------------------------------------------------------------------------------------
     // Dark void-crystal hull; the colour lives in the lighting (strips, pillars, coffers, neon, a framed cube panel)
     // and drifts down the corridor as a slow OKLab wave, so the room has depth instead of flat saturated fills.
-    static final ShowroomScene CHROMA_CORRIDOR = ShowroomScene.scene("chroma_corridor", "CHROMA CORRIDOR",
+    public static final ShowroomScene CHROMA_CORRIDOR = ShowroomScene.scene("chroma_corridor", "CHROMA CORRIDOR",
                     "Hub + linked lights, scene 1")
             .shell("floor_tile", "hull_void_crystal", "hull_starsteel")
             .key('V', "hull_void_crystal")
@@ -471,6 +472,17 @@ public final class ShowroomScenes {
                     "...........", ".IaaaaaaaI.")
             .build();
 
+    // --- Demo exhibit only: paint colours and world globes --------------------------------------------------------
+    /** One paintable material per level of the colour wall, bottom to top. */
+    private static final List<String> PALETTE_MATERIALS = List.of("hull_nero_alloy", "panel_starsteel", "chroma_cube",
+            "hull_void_crystal", "glass_plasma_glass");
+
+    /** Not a gallery bay (it is not in {@link #ALL}): the colour wall of the Nero Mods Demo exhibit. */
+    public static final ShowroomScene PALETTE = ShowroomScene.scene("palette", "COLOURS", "Paint + globes")
+            .shell("station_plating", "hull_nero_alloy", "hull_nero_alloy")
+            .hook(ShowroomScenes::palette)
+            .build();
+
     /** Bay order along the corridor, west to east. */
     public static final List<ShowroomScene> ALL = List.of(REACTOR_HALL, OBSERVATION_DECK, COMMAND_BRIDGE,
             SERVER_VAULT, AIRLOCK, CHROMA_CORRIDOR, SEVEN_WORLDS, ANCIENT_VAULT);
@@ -479,6 +491,14 @@ public final class ShowroomScenes {
 
     /** Links the whole Chroma corridor bay (every capable light and cube) to its hub and plays a slow wave. */
     private static void playChroma(Showroom.Bay bay) {
+        if (bay.exhibit()) {
+            int linked = ChromaNetworks.exhibit(bay.level(), bay.at(5, 0, 1), bay.at(0, -1, 0),
+                    bay.at(Showroom.BAY_W - 1, Showroom.BAY_H, Showroom.BAY_D), EXHIBIT_LIGHTS);
+            if (linked == 0) {
+                bay.note("Chroma is off; lights are static");
+            }
+            return;
+        }
         ServerPlayer owner = bay.owner();
         long id = bay.hubNetwork(5, 0, 1);
         if (owner == null || id == 0L) {
@@ -499,6 +519,44 @@ public final class ShowroomScenes {
                 true, bay.level().getGameTime());
         if (!verdict.isOk()) {
             bay.error("starting the scene failed: " + verdict);
+        }
+    }
+
+    /** Scenes of the exhibit's hub, one per slot; the first one plays. */
+    private static final List<Scene> EXHIBIT_LIGHTS = List.of(
+            lights("Aurora", EffectType.AXIS_WAVE, 0x22E8FF, 0xC040FF, 10, 160),
+            lights("Rainbow", EffectType.RAINBOW, 0xFF4040, 0x4040FF, 16, 240),
+            lights("Embers", EffectType.BREATHE, 0xFF8A1E, 0xC81E3C, 16, 200));
+
+    private static Scene lights(String name, EffectType type, int primary, int secondary, int wavelength, int period) {
+        return new Scene(name, List.of(new ZoneAssignment(0, 0, new EffectProgram(type, EffectParams.builder()
+                .primary(rgb(primary)).secondary(rgb(secondary)).axis(EffectParams.AXIS_Z).wavelength(wavelength)
+                .periodTicks(period).build()))));
+    }
+
+    private static ChromaColor rgb(int c) {
+        return ChromaColor.of(c >> 16 & 0xFF, c >> 8 & 0xFF, c & 0xFF);
+    }
+
+    /**
+     * The seventeen paint colours, wrapped round three sides of the bay in one order, one material per level; in front,
+     * a globe of each world on a plinth of that world's own block.
+     */
+    private static void palette(Showroom.Bay bay) {
+        DecorColor[] colours = DecorColor.values();
+        int arm = (colours.length - Showroom.BAY_W) / 2;
+        for (int i = 0; i < colours.length; i++) {
+            int x = Math.max(0, Math.min(Showroom.BAY_W - 1, i - arm));
+            int z = Showroom.BAY_D - 1 - Math.max(0, Math.max(arm - i, i - arm - Showroom.BAY_W + 1));
+            for (int y = 0; y < PALETTE_MATERIALS.size(); y++) {
+                bay.set(x, y, z, PALETTE_MATERIALS.get(y) + "[color=" + colours[i].getSerializedName() + "]");
+            }
+        }
+        for (int i = 0; i < WORLDS.size(); i++) {
+            int x = 2 + i;
+            int z = i % 2 == 0 ? 3 : 5;
+            bay.set(x, 0, z, WORLDS.get(i).get(2));
+            bay.set(x, 1, z, "world_globe[world=" + WORLDS.get(i).get(1) + "]");
         }
     }
 

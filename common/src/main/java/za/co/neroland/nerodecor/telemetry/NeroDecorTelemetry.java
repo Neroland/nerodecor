@@ -164,8 +164,8 @@ public final class NeroDecorTelemetry {
         scopes = own;
         own.configureScope(scope -> {
             scope.setTag("loader", Services.PLATFORM.getPlatformName().toLowerCase(Locale.ROOT));
-            scope.setTag("dist", Services.PLATFORM.isClient() ? "client" : "dedicated_server");
-            scope.setTag("runtime", dev ? "development" : "production");
+            scope.setTag("mc_side", Services.PLATFORM.isClient() ? "client" : "dedicated_server");
+            scope.setTag("build", dev ? "development" : "production");
             scope.setTag("mc_version", minecraftVersion());
             // Client-local render toggles — surfaces crashes tied to a non-default rendering config.
             scope.setTag("cfg_connected_textures", Boolean.toString(NeroDecorConfig.connectedTexturesEnabled()));
