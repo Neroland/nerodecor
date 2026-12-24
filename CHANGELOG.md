@@ -17,13 +17,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Requires Neroland Core 1.37.2.
-- Updated NeoForge, Forge and Fabric API to their latest builds.
-- Crash reports name two tags differently (mc_side and build), because Sentry reserves the old names.
+- Requires Neroland Core 1.37.3.
+- Builds against NeroLink 1.9.1.
+- Updated the Neroland build plugins to 0.6.1.
+- Rewritten store page description: shorter, current, with a first-hour guide.
 
 ### Fixed
 
 - The creative inventory no longer crashes when a Forge client joins a server without NeroDecor.
+
+## [0.15.1] - 2026-12-24
+
+### Fixed
+
+- **The game no longer crashes at start-up on Minecraft 1.21.1, 1.21.3 and 1.21.4.** Painted walls had no shape in
+  every colour but one, which stopped the game while it loaded.
+
+### Changed
+
+- Requires Neroland Core 1.37.1.
+- Updated Forge for 1.20.6, 1.21.1, 1.21.11 and 26.1.2 to 26.4.1, NeoForge for 26.4.1 to 26.4.1.5-beta and Fabric API
+  for 26.3 and 26.4.1.
+- Crash report tags `dist` and `runtime` are now named `mc_side` and `build`.
 
 ## [0.15.0] - 2026-12-20
 

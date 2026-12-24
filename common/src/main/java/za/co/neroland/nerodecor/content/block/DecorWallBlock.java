@@ -34,8 +34,9 @@ public class DecorWallBlock extends WallBlock implements CtmSurface {
         builder.add(DecorProperties.COLOR);
     }
 
-    //? if <1.21 {
-    /*// The old WallBlock precomputes shapes for the constructor's default colour only.
+    //? if <1.21.5 {
+    /*// Before 1.21.5 WallBlock precomputes shapes for the constructor's default colour only: every other colour would
+    // answer a null shape and crash the game while the blocks load.
     @Override
     protected net.minecraft.world.phys.shapes.VoxelShape getShape(BlockState state,
             net.minecraft.world.level.BlockGetter level, net.minecraft.core.BlockPos pos,

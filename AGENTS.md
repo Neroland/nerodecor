@@ -32,7 +32,7 @@
   screen or globe. Needs NeroColonies 1.0.0 or later; no new block or item, nothing stored, no Java or manifest
   dependency on NeroColonies.
 - Targets **MC 1.20 through 26.4.1** (`mc_versions`) on **NeoForge (1.20.2+), MinecraftForge/Forge (all but 1.20.5, which
-  Forge has no release for), and Fabric** → **60 cells**. Requires Neroland Core 1.37.2
+  Forge has no release for), and Fabric** → **60 cells**. Requires Neroland Core 1.37.3
   (`nerolandcore_version`). Source is written for 26.x; older lines use `//?` blocks and
   the `legacyRenames` list in `stonecutter.gradle.kts`. **Java 25** for 26.x, **Java 21** for 1.20.5-1.21.x, **Java 17** for 1.20-1.20.4. Mappings =
   official Mojang names (26.x ships de-obfuscated; 1.21.x Fabric uses Loom's Mojang mappings; no Parchment).
