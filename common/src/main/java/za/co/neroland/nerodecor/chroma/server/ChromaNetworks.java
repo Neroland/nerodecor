@@ -22,6 +22,7 @@ import za.co.neroland.nerolandcore.data.PlayerDataExport;
 
 import za.co.neroland.nerodecor.NeroDecorCommon;
 import za.co.neroland.nerodecor.chroma.RelativePos;
+import za.co.neroland.nerodecor.chroma.Scene;
 import za.co.neroland.nerodecor.chroma.server.privacy.ChromaExport;
 import za.co.neroland.nerodecor.chroma.server.privacy.ChromaPrivacy;
 import za.co.neroland.nerodecor.content.block.ChromaHubBlockEntity;
@@ -194,6 +195,40 @@ public final class ChromaNetworks {
                 ChromaHooks.hubBroken(network);
             }
         }
+    }
+
+    /**
+     * Gives the hub at {@code pos} an unowned exhibit network ({@link HubNetwork#EXHIBIT_OWNER}), links every capable
+     * block in the box {@code a..b} and plays the first of {@code scenes} (one per slot). No player is involved, so
+     * the rate limit and the hub cap do not apply; the volume, block cap and flash clamp do.
+     *
+     * @return how many blocks were linked (0 when Chroma is off or there is no hub)
+     */
+    public static int exhibit(ServerLevel level, BlockPos pos, BlockPos a, BlockPos b, List<Scene> scenes) {
+        ChromaLimits limits = ChromaLimits.fromConfig();
+        if (!limits.enabled() || !(level.getBlockEntity(pos) instanceof ChromaHubBlockEntity hub)) {
+            return 0;
+        }
+        long id = pos.asLong() ^ HubNetwork.EXHIBIT_OWNER.getMostSignificantBits(); // the same place, the same id
+        if (id == 0L || find(level.getServer(), id).isPresent()) {
+            id = newId(level.getServer());
+        }
+        ChromaNetworkStore store = store(level);
+        store.create(id, HubNetwork.EXHIBIT_OWNER, pos.getX(), pos.getY(), pos.getZ(), limits.volumeX(),
+                limits.volumeY(), limits.volumeZ());
+        hub.setNetworkId(id);
+        int linked = 0;
+        for (BlockPos p : BlockPos.betweenClosed(a, b)) {
+            if (store.link(id, HubNetwork.EXHIBIT_OWNER, p.getX(), p.getY(), p.getZ(),
+                    ChromaTags.isCapable(level.getBlockState(p)), limits).isOk()) {
+                linked++;
+            }
+        }
+        for (int slot = 0; slot < scenes.size(); slot++) {
+            ChromaScenes.save(store, id, HubNetwork.EXHIBIT_OWNER, slot, scenes.get(slot), slot == 0,
+                    level.getGameTime());
+        }
+        return linked;
     }
 
     private static boolean keepOnRelink(ServerLevel level, long packed) {
@@ -404,7 +439,7 @@ public final class ChromaNetworks {
     /** Opens the owner's linked-block milestones when network {@code id} grew past a rung. */
     private static void credit(ServerLevel level, ChromaNetworkStore store, long id, int before) {
         HubNetwork network = store.get(id);
-        if (network != null) {
+        if (network != null && !network.exhibit()) {
             DecorMilestones.networkGrew(level.getServer(), network.owner(), before, network.size());
         }
     }

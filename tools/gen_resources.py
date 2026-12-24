@@ -69,6 +69,20 @@ lang = {}
 # Display names of the NeroColonies Promenade levels (data/nerodecor/nerocolonies/blueprints/, written by
 # tools/gen_colony_blueprints.py, which checks these keys).
 COLONY_LANG = [("blueprint.%s.promenade_%d" % (NS, n), "Promenade %s" % r) for n, r in ((1, "I"), (2, "II"), (3, "III"))]
+# The exhibit in Neroland Core's Nero Mods Demo world (demo/NeroDecorDemoModule).
+DEMO_LANG = [("demo.%s.%s" % (NS, k), v) for k, v in (
+    ("name", "NeroDecor"),
+    ("guide.1", "Sci-fi building blocks that light up,"),
+    ("guide.2", "open and move. Four small rooms:"),
+    ("guide.3", "colour, a bridge, an airlock and paint."),
+    ("chroma.title", "Chroma room"),
+    ("chroma.try", "Open the Chroma Hub and play another scene"),
+    ("bridge.title", "Command bridge"),
+    ("bridge.try", "Sit down in an operator chair"),
+    ("airlock.title", "Airlock"),
+    ("airlock.try", "Go in and open the big blast door"),
+    ("colours.title", "Seventeen paint colours, seven worlds"),
+    ("colours.try", "Right-click a globe to change its world"))]
 LANG_HEAD = [
     ("itemGroup.%s" % NS, "NeroDecor"),
     ("message.nerodecor.chroma.ok",
@@ -601,7 +615,7 @@ LANG_HEAD = [
     ("natural", "Natural"), ("white", "White"), ("light_gray", "Light Gray"), ("gray", "Gray"),
     ("black", "Black"), ("red", "Red"), ("orange", "Orange"), ("yellow", "Yellow"), ("lime", "Lime"),
     ("green", "Green"), ("cyan", "Cyan"), ("light_blue", "Light Blue"), ("blue", "Blue"),
-    ("purple", "Purple"), ("magenta", "Magenta"), ("pink", "Pink"), ("brown", "Brown"))] + COLONY_LANG
+    ("purple", "Purple"), ("magenta", "Magenta"), ("pink", "Pink"), ("brown", "Brown"))] + COLONY_LANG + DEMO_LANG
 QUEST_LANG = [
     ("chapter.nerodecor.architect.title",
      "Architect"),

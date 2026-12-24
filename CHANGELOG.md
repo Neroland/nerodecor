@@ -7,9 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.16.0] - 2026-12-24
+
+### Added
+
+- A NeroDecor exhibit in Neroland Core's demo world (Singleplayer, Nero Mods Demo) on Minecraft 26.3 and newer: a
+  Chroma room whose hub anyone may open, a command bridge, a working airlock, and a wall of all seventeen paint colours
+  with a globe of each world, each with a short sign.
+
 ### Changed
 
+- Requires Neroland Core 1.37.3.
+- Builds against NeroLink 1.9.1.
+- Updated the Neroland build plugins to 0.6.1.
 - Rewritten store page description: shorter, current, with a first-hour guide.
+
+### Fixed
+
+- The creative inventory no longer crashes when a Forge client joins a server without NeroDecor.
 
 ## [0.15.1] - 2026-12-24
 

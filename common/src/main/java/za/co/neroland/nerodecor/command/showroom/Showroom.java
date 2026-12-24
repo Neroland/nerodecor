@@ -153,6 +153,37 @@ public final class Showroom {
         return new Result(b.placed, List.copyOf(errors), List.copyOf(notes), min(origin), max(origin));
     }
 
+    /**
+     * Builds one bay on its own for the demo exhibit: {@value #BAY_W} + 2 wide, {@value #BAY_D} + 1 deep, open at the
+     * top and without the gallery's plinth label. Clears nothing and involves no player.
+     *
+     * @param corner the north-west corner of the footprint, at standing level (the bay's floor goes one block below)
+     * @param turned {@code false} for an open front to the north, {@code true} for one to the south
+     * @return problems found (empty when the layout is sound)
+     */
+    public static List<String> buildExhibit(ServerLevel level, BlockPos corner, ShowroomScene scene, boolean turned) {
+        List<String> errors = new ArrayList<>();
+        Builder b = new Builder(level, index(), errors);
+        Bay bay = new Bay(level, corner.east(), null, 0, scene, b, errors, errors, true, turned);
+        bay.shell();
+        bay.sides();
+        bay.layers();
+        b.resolveAll();
+        b.placeDeferred(null);
+        bay.afterPlacement();
+        return List.copyOf(errors);
+    }
+
+    /** A block spec turned half way round: north and south swap, east and west swap (axes stay as they are). */
+    static String halfTurn(String spec) {
+        int bracket = spec.indexOf('[');
+        if (bracket < 0) {
+            return spec;
+        }
+        return spec.substring(0, bracket) + spec.substring(bracket).replace("=north", "=~n").replace("=south", "=north")
+                .replace("=~n", "=south").replace("=east", "=~e").replace("=west", "=east").replace("=~e", "=west");
+    }
+
     /** What {@link #clear} removed: blocks set to air, and Chroma hub networks deleted. */
     public record Cleared(int blocks, int hubs) {
     }
@@ -375,9 +406,18 @@ public final class Showroom {
         private final Builder builder;
         private final List<String> errors;
         private final List<String> notes;
+        /** An open-topped bay in the demo exhibit: one block lower, no ceiling, no plinth label. */
+        private final boolean exhibit;
+        /** Turned half way round, so the open front faces south. */
+        private final boolean turned;
 
         Bay(ServerLevel level, BlockPos origin, @Nullable ServerPlayer owner, int index, ShowroomScene scene,
             Builder builder, List<String> errors, List<String> notes) {
+            this(level, origin, owner, index, scene, builder, errors, notes, false, false);
+        }
+
+        Bay(ServerLevel level, BlockPos origin, @Nullable ServerPlayer owner, int index, ShowroomScene scene,
+            Builder builder, List<String> errors, List<String> notes, boolean exhibit, boolean turned) {
             this.level = level;
             this.origin = origin;
             this.owner = owner;
@@ -386,6 +426,8 @@ public final class Showroom {
             this.builder = builder;
             this.errors = errors;
             this.notes = notes;
+            this.exhibit = exhibit;
+            this.turned = turned;
         }
 
         public ServerLevel level() {
@@ -397,7 +439,21 @@ public final class Showroom {
         }
 
         public BlockPos at(int x, int y, int z) {
-            return origin.offset(x, y, z);
+            return turned ? origin.offset(BAY_W - 1 - x, y, BAY_D - z) : origin.offset(x, y, z);
+        }
+
+        /** Whether this bay belongs to the demo exhibit (no player behind it) rather than the gallery command. */
+        public boolean exhibit() {
+            return exhibit;
+        }
+
+        /** Levels this bay fills: an exhibit bay stops below the ceiling fittings. */
+        private int height() {
+            return exhibit ? BAY_H - 1 : BAY_H;
+        }
+
+        private void put(int x, int y, int z, String spec) {
+            builder.put(at(x, y, z), turned ? halfTurn(spec) : spec, where(x, y, z));
         }
 
         private String where(int x, int y, int z) {
@@ -416,13 +472,15 @@ public final class Showroom {
             for (int x = -1; x <= BAY_W; x++) {
                 boolean side = x == -1 || x == BAY_W;
                 for (int z = 0; z <= BAY_D; z++) {
-                    builder.put(at(x, -1, z), side ? SIDE_WALL : scene.floor(), where(x, -1, z));
-                    builder.put(at(x, BAY_H, z), side ? SIDE_WALL : scene.ceiling(), where(x, BAY_H, z));
-                    for (int y = 0; y < BAY_H; y++) {
+                    put(x, -1, z, side ? SIDE_WALL : scene.floor());
+                    if (!exhibit) {
+                        put(x, BAY_H, z, side ? SIDE_WALL : scene.ceiling());
+                    }
+                    for (int y = 0; y < height(); y++) {
                         if (side) {
-                            builder.put(at(x, y, z), SIDE_WALL, where(x, y, z));
+                            put(x, y, z, SIDE_WALL);
                         } else if (z == BAY_D) {
-                            builder.put(at(x, y, z), scene.back(), where(x, y, z));
+                            put(x, y, z, scene.back());
                         }
                     }
                 }
@@ -433,6 +491,9 @@ public final class Showroom {
         void sides() {
             for (Map.Entry<Integer, List<String>> side : scene.sides().entrySet()) {
                 int y = side.getKey();
+                if (exhibit && y >= height()) {
+                    continue; // ceiling level
+                }
                 if (y < 0 || y >= BAY_H) {
                     error("side lining " + y + " is outside the bay");
                     continue;
@@ -459,7 +520,7 @@ public final class Showroom {
                             error("side lining " + y + ": no legend entry for '" + c + "'");
                             continue;
                         }
-                        builder.put(at(x, y, z), spec, where(x, y, z));
+                        put(x, y, z, spec);
                     }
                 }
             }
@@ -469,6 +530,9 @@ public final class Showroom {
             for (Map.Entry<Integer, List<String>> layer : scene.layers().entrySet()) {
                 int y = layer.getKey();
                 List<String> rows = layer.getValue();
+                if (exhibit && y >= height()) {
+                    continue; // ceiling fittings
+                }
                 if (y < -1 || y >= BAY_H || rows.size() > BAY_D) {
                     error("layer " + y + " is outside the bay (" + rows.size() + " rows)");
                     continue;
@@ -493,19 +557,21 @@ public final class Showroom {
                             error("layer " + y + " row " + z + ": no legend entry for '" + c + "'");
                             continue;
                         }
-                        builder.put(at(x, y, z), spec, where(x, y, z));
+                        put(x, y, z, spec);
                     }
                 }
             }
         }
 
         void label() {
-            builder.put(at(0, 0, 0), "holo_plinth", where(0, 0, 0));
-            builder.put(at(0, 1, 0), "holo_sign[facing=north]", where(0, 1, 0));
+            put(0, 0, 0, "holo_plinth");
+            put(0, 1, 0, "holo_sign[facing=north]");
         }
 
         void afterPlacement() {
-            Showroom.sign(level, at(0, 1, 0), (index + 1) + " " + scene.title(), scene.subtitle(), errors);
+            if (!exhibit) {
+                Showroom.sign(level, at(0, 1, 0), (index + 1) + " " + scene.title(), scene.subtitle(), errors);
+            }
             if (scene.hook() != null) {
                 scene.hook().apply(this);
             }
@@ -514,7 +580,7 @@ public final class Showroom {
         /** Places one block after the main pass (hooks), resolving it and its neighbours at once. */
         public void set(int x, int y, int z, String spec) {
             BlockPos pos = at(x, y, z);
-            builder.put(pos, spec, where(x, y, z));
+            put(x, y, z, spec);
             builder.placeDeferred(owner);
             builder.resolve(pos, where(x, y, z));
             for (net.minecraft.core.Direction d : net.minecraft.core.Direction.values()) {

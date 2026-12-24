@@ -60,7 +60,7 @@ final class ChromaLinkEvents implements ChromaHooks.Listener {
     /** Who hears about a hub: its owner and every trusted member. Never anyone else. */
     static List<UUID> recipients(HubNetwork network) {
         List<UUID> out = new ArrayList<>();
-        if (network == null || network.orphaned()) {
+        if (network == null || network.orphaned() || network.exhibit()) {
             return out;
         }
         if (!HubNetwork.NO_OWNER.equals(network.owner())) {

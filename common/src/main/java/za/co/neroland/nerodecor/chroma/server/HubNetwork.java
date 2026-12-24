@@ -38,6 +38,12 @@ public final class HubNetwork {
      */
     public static final UUID NO_OWNER = new UUID(0L, 0L);
 
+    /**
+     * Owner of an exhibit hub in Core's demo world: a fixed made-up id, never a player. {@link #roleOf(UUID)} answers
+     * {@link ChromaRole#ADMIN} for everyone, so any visitor can open and edit it and nothing about them is stored.
+     */
+    public static final UUID EXHIBIT_OWNER = new UUID(0x6E65726F6465636FL, 0x8000000000000001L);
+
     private final long id;
     private UUID owner;
     private final Map<UUID, ChromaRole> trusted = new LinkedHashMap<>();
@@ -84,10 +90,18 @@ public final class HubNetwork {
         if (player == null || orphaned()) {
             return ChromaRole.NONE;
         }
+        if (exhibit()) {
+            return ChromaRole.ADMIN;
+        }
         if (player.equals(owner)) {
             return ChromaRole.OWNER;
         }
         return trusted.getOrDefault(player, ChromaRole.NONE);
+    }
+
+    /** Whether this is an unowned exhibit hub ({@link #EXHIBIT_OWNER}). */
+    public boolean exhibit() {
+        return EXHIBIT_OWNER.equals(owner);
     }
 
     public Map<UUID, ChromaRole> trusted() {

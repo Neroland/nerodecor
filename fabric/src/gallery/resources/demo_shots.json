@@ -1,0 +1,155 @@
+{
+  "modId": "nerodecor",
+  "shots": [
+    {
+      "slug": "plot",
+      "camera": [
+        -3,
+        14,
+        20
+      ],
+      "target": [
+        15,
+        0,
+        13
+      ],
+      "settleTicks": 100
+    },
+    {
+      "slug": "entrance",
+      "camera": [
+        -9,
+        2.5,
+        13.5
+      ],
+      "target": [
+        14,
+        2.5,
+        13.5
+      ]
+    },
+    {
+      "slug": "chroma",
+      "camera": [
+        7.5,
+        2.5,
+        13.5
+      ],
+      "target": [
+        7.5,
+        2.6,
+        3
+      ],
+      "settleTicks": 100
+    },
+    {
+      "slug": "bridge",
+      "camera": [
+        22.5,
+        2.5,
+        13.5
+      ],
+      "target": [
+        22.5,
+        2.5,
+        3
+      ]
+    },
+    {
+      "slug": "bridge_consoles",
+      "camera": [
+        18,
+        3,
+        9.5
+      ],
+      "target": [
+        24,
+        1.5,
+        3
+      ]
+    },
+    {
+      "slug": "airlock",
+      "camera": [
+        7.5,
+        2.5,
+        13.5
+      ],
+      "target": [
+        7.5,
+        2.3,
+        22
+      ]
+    },
+    {
+      "slug": "airlock_chamber",
+      "camera": [
+        4,
+        3.5,
+        18.8
+      ],
+      "target": [
+        8.5,
+        2,
+        22.5
+      ]
+    },
+    {
+      "slug": "colours",
+      "camera": [
+        22.5,
+        2.5,
+        13.5
+      ],
+      "target": [
+        22.5,
+        2.3,
+        24
+      ]
+    },
+    {
+      "slug": "globes",
+      "camera": [
+        18.5,
+        3,
+        17.5
+      ],
+      "target": [
+        23,
+        1.8,
+        22
+      ]
+    },
+    {
+      "slug": "chroma_lights",
+      "camera": [
+        10.5,
+        3,
+        9.5
+      ],
+      "target": [
+        6,
+        2.5,
+        3
+      ]
+    },
+    {
+      "slug": "chroma_hub_screen",
+      "camera": [
+        7.5,
+        1,
+        11.5
+      ],
+      "target": [
+        7.5,
+        1.5,
+        9.5
+      ],
+      "open": [
+        7.5,
+        1.5,
+        9.5
+      ]
+    }
+  ]
+}
