@@ -53,7 +53,7 @@ import za.co.neroland.nerodecor.registry.RegistrationProvider.RegistryEntry;
 
 /**
  * Work package: the bulkhead (12), holo (8) and command (8) collections — resources from {@code bulkhead.py},
- * {@code holo.py} and {@code command.py} under {@code tools/collections/}. Every registration for these collections
+ * {@code holo.py} and {@code command.py} under {@code tools/nerodecor_collections/}. Every registration for these collections
  * lives here; render layers and block-entity renderers are in
  * {@link za.co.neroland.nerodecor.client.collections.BulkheadHoloCommandClient}.
  *

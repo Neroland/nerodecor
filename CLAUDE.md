@@ -14,7 +14,7 @@
   wired through each loader entry point.
 - Mod id: **`nerodecor`** (matches the registry namespace + every loader manifest). Package root:
   `za.co.neroland.nerodecor`. Author: **Neroland**.
-- Version: **0.16.0** (`mod_version` in `gradle.properties` is the source of truth).
+- Version: **0.16.1** (`mod_version` in `gradle.properties` is the source of truth).
 - **Demo exhibit (0.16.0).** `demo/NeroDecorDemoModule` is the plot in Neroland Core's Nero Mods Demo world (26.3 and
   newer): three gallery bays plus `ShowroomScenes.PALETTE`, built open-topped by `Showroom.buildExhibit`. Its Chroma Hub
   belongs to `HubNetwork.EXHIBIT_OWNER`, a made-up id: everyone gets the admin role and no player is stored. Strings are
@@ -32,7 +32,7 @@
   screen or globe. Needs NeroColonies 1.0.0 or later; no new block or item, nothing stored, no Java or manifest
   dependency on NeroColonies.
 - Targets **MC 1.20 through 26.4.1** (`mc_versions`) on **NeoForge (1.20.2+), MinecraftForge/Forge (all but 1.20.5, which
-  Forge has no release for), and Fabric** → **60 cells**. Requires Neroland Core 1.37.3
+  Forge has no release for), and Fabric** → **60 cells**. Requires Neroland Core 1.38.1
   (`nerolandcore_version`). Source is written for 26.x; older lines use `//?` blocks and
   the `legacyRenames` list in `stonecutter.gradle.kts`. **Java 25** for 26.x, **Java 21** for 1.20.5-1.21.x, **Java 17** for 1.20-1.20.4. Mappings =
   official Mojang names (26.x ships de-obfuscated; 1.21.x Fabric uses Loom's Mojang mappings; no Parchment).
@@ -107,7 +107,7 @@
   `CameraPresets` (`grid_*.png`, `showroom_*.png`, the same names `/nerodecor capture` uses), runs a short
   `capture grid 2`, then every Chroma Hub tab: `./gradlew :fabric:26.3:runClientGameTest` (opens a game
   window). Shots land in `fabric/versions/26.3/build/run/clientGameTest/screenshots` (with `showcase-report.txt`)
-  and are copied to `tools/collections/.preview/screens/` (gitignored).
+  and are copied to `tools/nerodecor_collections/.preview/screens/` (gitignored).
 - **Showroom.** `/nerodecor gallery` (creative or op) builds eight bays in a fixed 97 x 13 footprint 3 blocks
   east/south of the command position, clearing it first; `gallery clear` removes it. Bay layouts are data in
   `command/showroom/ShowroomScenes.java`; the `showroom_builds` GameTest rejects any unknown id/property/value.

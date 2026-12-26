@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NeroDecor collection runner -- writes everything the plug-in modules under tools/collections/
+NeroDecor collection runner -- writes everything the plug-in modules under tools/nerodecor_collections/
 declare into common/src/main/resources, guarded by one manifest per collection.
 
   python tools/gen_collections.py                         write every collection, then refresh the
@@ -48,10 +48,10 @@ PKG = "nerodecor_collections"
 
 
 def load_package():
-    """Import tools/collections as `nerodecor_collections` (never as `collections`)."""
+    """Import tools/nerodecor_collections as `nerodecor_collections`."""
     if PKG in sys.modules:
         return sys.modules[PKG]
-    d = os.path.join(HERE, "collections")
+    d = os.path.join(HERE, "nerodecor_collections")
     spec = importlib.util.spec_from_file_location(PKG, os.path.join(d, "__init__.py"),
                                                   submodule_search_locations=[d])
     pkg = importlib.util.module_from_spec(spec)

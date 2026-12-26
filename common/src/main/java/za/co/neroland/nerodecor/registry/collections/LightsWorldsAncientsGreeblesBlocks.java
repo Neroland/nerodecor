@@ -46,7 +46,7 @@ import static za.co.neroland.nerodecor.content.block.lights.ModelShapes.b;
 
 /**
  * Work package: the chroma_lights, seven_worlds, ancients and greebles collections (resources from the matching
- * modules under {@code tools/collections/}). Every registration for these collections lives here; each id matches
+ * modules under {@code tools/nerodecor_collections/}). Every registration for these collections lives here; each id matches
  * the module's {@code Block(id=...)} and each block's state definition matches the module's blockstate contract.
  *
  * <p>Twelve Chroma Lights, twenty-four Seven Worlds blocks, seven Ancients and eight Greebles: 51 blocks, no block

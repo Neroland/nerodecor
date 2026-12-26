@@ -9,7 +9,7 @@ import net.minecraft.world.level.block.state.properties.Property;
 
 /**
  * Blockstate properties of the bulkhead, holo and command collections. Names and values are the contract the
- * collection modules under {@code tools/collections/} generate blockstates for.
+ * collection modules under {@code tools/nerodecor_collections/} generate blockstates for.
  */
 public final class BhcProperties {
 

@@ -12,7 +12,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 
 /**
  * Outline shapes for the collection blocks, derived from the same canonical boxes and the same blockstate
- * rotations the art modules under {@code tools/collections/} use, so the hit box always sits where the model is.
+ * rotations the art modules under {@code tools/nerodecor_collections/} use, so the hit box always sits where the model is.
  * Boxes are {@code {x0, y0, z0, x1, y1, z1}} in model pixels (0..16).
  */
 public final class ModelShapes {

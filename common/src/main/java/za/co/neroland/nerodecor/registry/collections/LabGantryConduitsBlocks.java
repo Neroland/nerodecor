@@ -39,7 +39,7 @@ import za.co.neroland.nerodecor.registry.RegistrationProvider.RegistryEntry;
 
 /**
  * Work package: the lab_habitat, gantry and conduits collections (resources from the matching modules under
- * {@code tools/collections/}), plus the {@code nerodecor:seat} entity. Owned by one agent; keep every registration
+ * {@code tools/nerodecor_collections/}), plus the {@code nerodecor:seat} entity. Owned by one agent; keep every registration
  * for these collections in this class. Block ids match the modules' {@code Block(id=...)}; the blockstate
  * properties match each module's docstring contract. Render layers:
  * {@link za.co.neroland.nerodecor.client.collections.LabGantryConduitsClient}.

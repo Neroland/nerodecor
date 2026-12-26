@@ -65,7 +65,7 @@ lang = {}
 # QUEST_LANG (the NeroQuests "Architect" chapter whose data lives in data/nerodecor/neroquests/) is
 # appended after a blank line, in authored order. English is the source; other languages via Weblate.
 # Chroma (0.8.0) chat/action-bar messages follow the tab title; block and item names for the hub,
-# linker and other collection items come from tools/collections via collections.aggregate().
+# linker and other collection items come from tools/nerodecor_collections via collections.aggregate().
 # Display names of the NeroColonies Promenade levels (data/nerodecor/nerocolonies/blueprints/, written by
 # tools/gen_colony_blueprints.py, which checks these keys).
 COLONY_LANG = [("blueprint.%s.promenade_%d" % (NS, n), "Promenade %s" % r) for n, r in ((1, "I"), (2, "II"), (3, "III"))]
@@ -1350,7 +1350,7 @@ def main():
     emit_chroma_cube_data()
     emit_luminous()
 
-    # The tools/collections layer: gen_collections.py owns those blocks' own files; their shared
+    # The tools/nerodecor_collections layer: gen_collections.py owns those blocks' own files; their shared
     # entries (lang, mineable, neroland:decor/<family>) are merged here so these files keep one owner.
     global COLLECTIONS
     COLLECTIONS = collections_aggregate("--check" in sys.argv[1:])
@@ -1421,7 +1421,7 @@ def _collections_pkg():
     import importlib.util
     pkg = sys.modules.get("nerodecor_collections")
     if pkg is None:
-        d = os.path.join(HERE, "collections")
+        d = os.path.join(HERE, "nerodecor_collections")
         spec = importlib.util.spec_from_file_location("nerodecor_collections", os.path.join(d, "__init__.py"),
                                                       submodule_search_locations=[d])
         pkg = importlib.util.module_from_spec(spec)
@@ -1436,12 +1436,12 @@ CHROMA_FAMILIES = ["hull", "panel", "glass", "neon", "luminous"]
 
 
 def collections_aggregate(strict):
-    """Entries from tools/collections (loaded as `nerodecor_collections`, never as the stdlib name).
+    """Entries from tools/nerodecor_collections.
     strict on --check; otherwise a collection that fails to load is skipped with a warning."""
     import importlib.util
     pkg = sys.modules.get("nerodecor_collections")
     if pkg is None:
-        d = os.path.join(HERE, "collections")
+        d = os.path.join(HERE, "nerodecor_collections")
         spec = importlib.util.spec_from_file_location("nerodecor_collections", os.path.join(d, "__init__.py"),
                                                       submodule_search_locations=[d])
         pkg = importlib.util.module_from_spec(spec)

@@ -15,8 +15,8 @@ collection; gen_resources.py merges the shared files (en_us lang, mineable/picka
 neroland:decor/<family> tags, #nerodecor:chroma_capable from chroma=True, Block.tags such as
 #minecraft:climbable) from aggregate().
 
-This package is loaded by file path under the name `nerodecor_collections` (see load()), never
-as `collections`, so it cannot shadow the standard library.
+The package is named `nerodecor_collections`, not `collections`: a tools/collections folder shadows
+the standard library's module for every script in tools/.
 """
 import importlib
 import json
