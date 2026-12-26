@@ -28,6 +28,7 @@ shapeless ingredients): the crafting table could only ever make one of them.
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -90,7 +91,8 @@ def triggers(recipe):
 
 def criterion(items):
     return {
-        "conditions": {"items": [{"items": items[0] if len(items) == 1 else items}]},
+        # items always as a list (the form the 1.20.x builds convert); a tag stays a plain "#tag" string
+        "conditions": {"items": [{"items": items[0] if len(items) == 1 and items[0].startswith("#") else items}]},
         "trigger": "minecraft:inventory_changed",
     }
 
@@ -131,7 +133,9 @@ def expected():
                 continue
             category = recipe.get("category", "misc")
             target = DATA / ns / "advancement" / "recipes" / category / (rel + ".json")
-            out[target] = json.dumps(advancement(f"{ns}:{rel}", recipe), indent=2) + "\n"
+            text = json.dumps(advancement(f"{ns}:{rel}", recipe), indent=2) + "\n"
+            # a one-item ingredient list stays on one line, as in the shipped files
+            out[target] = re.sub(r'"items": \[\s*("[^"]*")\s*\]', r'"items": [\1]', text)
     return out, skipped
 
 

@@ -22,7 +22,7 @@ import za.co.neroland.nerodecor.registry.RegistrationProvider.RegistryEntry;
  * <p>Blocks registered through {@link #block} are added to {@link DecorBlocks#ALL}, which is what gives them a block
  * item ({@code ModItems}), a creative-tab entry ({@code ModCreativeTab}), the paint tint when they carry
  * {@code DecorProperties.COLOR}, and a line in the link catalogue ({@code NeroDecorLinkSnapshots}). The block ids must
- * match the ids the collection modules under {@code tools/collections/} declare, which generate their resources.
+ * match the ids the collection modules under {@code tools/nerodecor_collections/} declare, which generate their resources.
  * Client renderers go through {@code client.ClientRenderRegistry} from each package's client class.
  */
 public final class CollectionRegistries {

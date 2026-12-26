@@ -47,14 +47,10 @@ centred on X and flush with the plot's south edge, as NeroColonies places an upg
 """
 import sys
 
-# tools/collections (NeroDecor's collection kit) would shadow the standard library's collections module.
-if sys.path and sys.path[0].replace("\\", "/").rstrip("/").endswith("tools"):
-    del sys.path[0]
-
-import json  # noqa: E402
-import math  # noqa: E402
-import os  # noqa: E402
-from collections import deque  # noqa: E402
+import json
+import math
+import os
+from collections import deque
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = os.path.join(ROOT, "common", "src", "main", "resources")

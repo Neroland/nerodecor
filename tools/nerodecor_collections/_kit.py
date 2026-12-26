@@ -1,6 +1,6 @@
 """
 NeroDecor collection kit -- the shared house painting toolkit and JSON emitters every collection
-module under tools/collections/ uses. Deterministic: no RNG, no clocks; every bit of "noise" is a
+module under tools/nerodecor_collections/ uses. Deterministic: no RNG, no clocks; every bit of "noise" is a
 hash of its inputs (det()), so a rerun is byte-identical.
 
 Painting rules this kit enforces (see MODELS.md "Collection layer"):

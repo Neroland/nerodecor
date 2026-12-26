@@ -26,7 +26,7 @@
     "brown":      { "rgb": "835432" }
   },
   "ramps": {
-    "_comment": "5-step hue-shifted ramps for tools/collections (_kit.ramp(name)); index 0 = occlusion .. 4 = glint. Shadows lean blue-violet, highlights lean warm; no pure grey or black.",
+    "_comment": "5-step hue-shifted ramps for tools/nerodecor_collections (_kit.ramp(name)); index 0 = occlusion .. 4 = glint. Shadows lean blue-violet, highlights lean warm; no pure grey or black.",
     "house": {
       "body":         ["0B0E17", "111724", "1C2434", "2E3A50", "4A5B76"],
       "nero_alloy":   ["10333F", "1C5A6B", "2E8B9E", "5CB8C2", "A6E4DC"],

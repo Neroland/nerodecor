@@ -59,7 +59,7 @@ __pycache__/
 node_modules/
 
 # collection preview contact sheets (tools/gen_collections.py --preview)
-tools/collections/.preview/
+tools/nerodecor_collections/.preview/
 /neoforge/versions/1.21.1/logs
 /neoforge/versions/1.21.10/logs
 /neoforge/versions/1.21.8/logs

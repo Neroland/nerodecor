@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.16.1] - 2026-12-26
+
+### Fixed
+
+- For contributors: the asset tools run again. A folder named `tools/collections` hid Python's own `collections` module;
+  it is now `tools/nerodecor_collections`. The recipe-unlock generator writes the same form as the shipped files.
+- Crashes caused by another mod's broken mixin are no longer reported as NeroDecor's.
+
+### Changed
+
+- Requires Neroland Core 1.38.1.
+- Dependencies: NeoForge 26.4.1.7-beta.
+
 ## [0.16.0] - 2026-12-24
 
 ### Added

@@ -59,7 +59,7 @@ import za.co.neroland.nerodecor.registry.ChromaContent;
  * seven world globes, a 2x2 wall screen; then runs {@code /nerodecor gallery grid} and {@code /nerodecor gallery} and
  * shoots the block grid and the showroom from the {@link CameraPresets} viewpoints (the same ones
  * {@code /nerodecor capture} uses, with the same file names), runs a short {@code /nerodecor capture grid 2} through
- * {@link CaptureSession}, then opens the Chroma Hub screen and screenshots each tab and the Scenes composer. World shots hide the HUD and are taken in spectator mode (no hand). Every shot is also copied to {@code tools/collections/.preview/screens/} (gitignored). Test-only: lives in the {@code gametest} source set and never ships in the mod jar.
+ * {@link CaptureSession}, then opens the Chroma Hub screen and screenshots each tab and the Scenes composer. World shots hide the HUD and are taken in spectator mode (no hand). Every shot is also copied to {@code tools/nerodecor_collections/.preview/screens/} (gitignored). Test-only: lives in the {@code gametest} source set and never ships in the mod jar.
  *
  * <p>Every shot is taken at midnight with the daylight cycle stopped, and the block grid stands on a dark
  * deepslate/blackstone floor, so glow layers and hub colours read against the background.
@@ -491,19 +491,19 @@ public class NeroDecorShowcaseClientGameTest implements FabricClientGameTest {
     }
 
     /**
-     * Copies a shot to {@code tools/collections/.preview/screens/} in the repo (gitignored) so reviewers find every
-     * screenshot in one place. The repo root is the first parent of the run directory that has {@code tools/collections}.
+     * Copies a shot to {@code tools/nerodecor_collections/.preview/screens/} in the repo (gitignored) so reviewers find every
+     * screenshot in one place. The repo root is the first parent of the run directory that has {@code tools/nerodecor_collections}.
      */
     private void copyToPreview(Path shot, String name) {
         Path dir = FabricLoader.getInstance().getGameDir().toAbsolutePath();
-        while (dir != null && !Files.isDirectory(dir.resolve("tools").resolve("collections"))) {
+        while (dir != null && !Files.isDirectory(dir.resolve("tools").resolve("nerodecor_collections"))) {
             dir = dir.getParent();
         }
         if (dir == null || shot == null) {
             return;
         }
         try {
-            Path out = dir.resolve("tools").resolve("collections").resolve(".preview").resolve("screens");
+            Path out = dir.resolve("tools").resolve("nerodecor_collections").resolve(".preview").resolve("screens");
             Files.createDirectories(out);
             Files.copy(shot, out.resolve(name), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
         } catch (IOException e) {
