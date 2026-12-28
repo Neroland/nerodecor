@@ -3,9 +3,9 @@
 Player- and contributor-facing documentation for **NeroDecor**, part of the Neroland ecosystem.
 Built on **Neroland Core**.
 
-NeroDecor requires **Neroland Core 1.38.1 or newer** (below 2.0). Fabric supports Minecraft 1.20 through 1.20.6. Forge supports 1.20 through 1.20.4 and 1.20.6. NeoForge supports 1.20.2 through 1.20.6, with the Forge jar for legacy NeoForge 1.20.1. Minecraft 1.21.1 through 26.4.1 run on all three loaders.
+NeroDecor requires **Neroland Core 1.39.2 or newer** (below 2.0). Fabric supports Minecraft 1.20 through 1.20.6. Forge supports 1.20 through 1.20.4 and 1.20.6. NeoForge supports 1.20.2 through 1.20.6, with the Forge jar for legacy NeoForge 1.20.1. Minecraft 1.21.1 through 26.4.1 run on all three loaders.
 
-> **Status:** beta — version `0.16.1`. Paintable hull, panel and glass families, the Luminous
+> **Status:** beta — version `0.17.0`. Paintable hull, panel and glass families, the Luminous
 > collection, ten more collections, and the Chroma system: hubs that colour and animate linked
 > lights. Keep this wiki updated alongside code changes (see [`../AGENTS.md`](../AGENTS.md) /
 > [`../CLAUDE.md`](../CLAUDE.md)).

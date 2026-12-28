@@ -108,4 +108,4 @@ plinth. `/nerodecor gallery clear` removes it with the rest of the gallery.
   `ConnectedGlowBlock`, `DecorPillarBlock`, `FusionLampBlock`); ambience in `content/fx/AmbientFx`.
 - Sounds: `registry/ModSounds.java`, audio synthesised by `tools/gen_sounds.py` (no samples).
 - Textures: `tools/gen_luminous.py` (deterministic; `--check` for drift, `--preview` for a contact
-  sheet). JSON: the `LUMINOUS` spec in `tools/gen_resources.py`. All run via `./gradlew genAssets`.
+  sheet), finished by `tools/neroland_style.py`. JSON: the `LUMINOUS` spec in `tools/gen_resources.py`. All run via `./gradlew genAssets`.
