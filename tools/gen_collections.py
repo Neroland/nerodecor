@@ -81,6 +81,7 @@ def _lint_base(tid, img):
 
 def build(pkg, name, examples=False):
     """-> (outputs {rel: bytes}, arts {tid: Art}, blocks). Raises on any rule violation."""
+    from block_png import block_png_bytes  # needs Pillow, which main() checks first
     k = kit()
     mod = pkg.module(name)
     textures = getattr(mod, "TEXTURES", {})
@@ -125,7 +126,7 @@ def build(pkg, name, examples=False):
     for tid, art in sorted(arts.items()):
         rel = "%s/%s/%s.png" % (TEX_ROOT, name, tid)
         img = k.strip_png(art.frames) if len(art.frames) > 1 else art.frames[0]
-        outs[rel] = k.png_bytes(img)
+        outs[rel] = block_png_bytes(img, rel)  # the Neroland block style, see neroland_style.py
         if len(art.frames) > 1:
             outs[rel + ".mcmeta"] = k.mcmeta(art, "_glow" in tid)
     return outs, arts, blocks

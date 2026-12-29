@@ -13,6 +13,8 @@ and ion vent. Same guarantees as gen_textures.py:
     crystal, plasma) are the same constants gen_textures.py and tools/palette.json use.
   * Guarded — tools/gen_luminous.manifest.json records each output's sha256; --check reports
     drift and writes nothing.
+  * Finished — every texture gets the Neroland block style (tools/neroland_style.py) before it is
+    compared or written.
 
 Per block it emits into common/src/main/resources/assets/nerodecor/textures/block:
 
@@ -29,7 +31,6 @@ Usage:  python tools/gen_luminous.py [--multiloader] [--check] [--force] [--prev
 """
 import argparse
 import hashlib
-import io
 import json
 import math
 import os
@@ -40,6 +41,8 @@ try:
 except ModuleNotFoundError:
     print("gen_luminous: Pillow not installed; skipping (pip install pillow).")
     sys.exit(0)
+
+from block_png import block_png_bytes
 
 S = 16
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -814,12 +817,6 @@ DESIGNS = {
 
 
 # --- emit ---------------------------------------------------------------------------------
-def png_bytes(img):
-    buf = io.BytesIO()
-    img.save(buf, format="PNG")
-    return buf.getvalue()
-
-
 def strip(frames):
     out = Image.new("RGBA", (S, S * len(frames)), (0, 0, 0, 0))
     for i, fr in enumerate(frames):
@@ -911,7 +908,7 @@ def expected_outputs():
     for name in sorted(DESIGNS):
         for suffix, (frames, ft) in sorted(expand(name, DESIGNS[name]()).items()):
             key = "block/%s%s" % (name, suffix)
-            out[key + ".png"] = png_bytes(strip(frames) if len(frames) > 1 else frames[0])
+            out[key + ".png"] = block_png_bytes(strip(frames) if len(frames) > 1 else frames[0], key + ".png")
             if len(frames) > 1:
                 # Cutout glow overlays must not interpolate (blending would add partial alpha).
                 interp = "glow" not in suffix and name != "aurora_glass"

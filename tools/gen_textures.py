@@ -14,6 +14,8 @@ each (family x finish) it emits, into common/src/main/resources/assets/nerodecor
 Design guarantees (Stage D2):
   * Deterministic — no RNG, no timestamps; any detail comes from a hash of (family,finish,x,y),
     so re-running produces BYTE-IDENTICAL PNGs (verify: run twice, diff sha256).
+  * Finished — block textures get the Neroland block style (tools/neroland_style.py) before they are
+    compared or written; item icons do not.
   * Palette-driven — colours come only from palette.json (kept in lockstep with CoreFinishes).
   * Guarded — a checksum manifest (tools/gen_textures.manifest.json) records every output's
     sha256; --check reports drift and writes nothing; orphan outputs (on disk but not in the
@@ -37,6 +39,8 @@ try:
 except ModuleNotFoundError:
     print("gen_textures: Pillow not installed; skipping (pip install pillow).")
     sys.exit(0)
+
+from block_png import block_png_bytes
 
 S = 16  # tile size
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -266,14 +270,15 @@ def expected_outputs(palette):
             base = palette[finish]["rgb"]
             key = "%s_%s" % (family, finish)
             if animate:
-                out["block/%s.png" % key] = png_bytes(animated_strip(base, family, finish))
+                out["block/%s.png" % key] = block_png_bytes(animated_strip(base, family, finish), "block/%s.png" % key)
                 out["block/%s.png.mcmeta" % key] = ANIM_MCMETA.encode("utf-8")
             else:
-                out["block/%s.png" % key] = png_bytes(base_tile(base, family, finish))
-            out["block/%s_ctm.png" % key] = png_bytes(ctm_atlas(base, family, finish))
+                out["block/%s.png" % key] = block_png_bytes(base_tile(base, family, finish), "block/%s.png" % key)
+            out["block/%s_ctm.png" % key] = block_png_bytes(ctm_atlas(base, family, finish), "block/%s_ctm.png" % key)
             out["item/%s.png" % key] = png_bytes(item_icon(base, family, finish))
             if spec["emissive"]:
-                out["block/%s_emissive.png" % key] = png_bytes(emissive_mask(base, family, finish))
+                out["block/%s_emissive.png" % key] = block_png_bytes(emissive_mask(base, family, finish),
+                                                                         "block/%s_emissive.png" % key)
     return out
 
 

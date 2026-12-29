@@ -5,10 +5,17 @@ All notable changes to **NeroDecor** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.17.0] - 2026-12-28
 
 ### Changed
 
+- Block textures have new, brighter shading. Every block keeps its own colours.
+- These textures are unchanged: the see-through glass blocks (Luna Bead Glass did change), the Viewport Frame, glow layers,
+  hologram beams, holo curtains, wall screens, the Void Crystal Lattice, and the plants and soil in planters. In the Seven
+  Worlds collection, Ember Basalt, Ash Tile, Bubble Ice, Frost Plate, Snow Brick, Spore Tile, Regolith Brick, Spherule
+  Stone, Dust Drift Tile, Faceted Crystal and Shard Mosaic are unchanged too.
+- Requires Neroland Core 1.39.2.
+- For contributors: block textures are finished by `tools/neroland_style.py` (`--check`).
 - For contributors: the Run, Debug and Server tasks in the workspace now build the Neroland mods they need before the game
   starts, through `tools/launch.py`, and the Fabric jars Gradle asks for whichever loader you start. They also cover
   Minecraft 26.4.1.

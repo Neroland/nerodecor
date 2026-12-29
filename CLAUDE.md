@@ -14,7 +14,7 @@
   wired through each loader entry point.
 - Mod id: **`nerodecor`** (matches the registry namespace + every loader manifest). Package root:
   `za.co.neroland.nerodecor`. Author: **Neroland**.
-- Version: **0.16.1** (`mod_version` in `gradle.properties` is the source of truth).
+- Version: **0.17.0** (`mod_version` in `gradle.properties` is the source of truth).
 - **Demo exhibit (0.16.0).** `demo/NeroDecorDemoModule` is the plot in Neroland Core's Nero Mods Demo world (26.3 and
   newer): three gallery bays plus `ShowroomScenes.PALETTE`, built open-topped by `Showroom.buildExhibit`. Its Chroma Hub
   belongs to `HubNetwork.EXHIBIT_OWNER`, a made-up id: everyone gets the admin role and no player is stored. Strings are
@@ -32,7 +32,7 @@
   screen or globe. Needs NeroColonies 1.0.0 or later; no new block or item, nothing stored, no Java or manifest
   dependency on NeroColonies.
 - Targets **MC 1.20 through 26.4.1** (`mc_versions`) on **NeoForge (1.20.2+), MinecraftForge/Forge (all but 1.20.5, which
-  Forge has no release for), and Fabric** → **60 cells**. Requires Neroland Core 1.38.1
+  Forge has no release for), and Fabric** → **60 cells**. Requires Neroland Core 1.39.2
   (`nerolandcore_version`). Source is written for 26.x; older lines use `//?` blocks and
   the `legacyRenames` list in `stonecutter.gradle.kts`. **Java 25** for 26.x, **Java 21** for 1.20.5-1.21.x, **Java 17** for 1.20-1.20.4. Mappings =
   official Mojang names (26.x ships de-obfuscated; 1.21.x Fabric uses Loom's Mojang mappings; no Parchment).
@@ -128,6 +128,9 @@
   `./gradlew genAssets` (or directly). A few genuinely bespoke resources may be hand-authored. Validate
   JSON after any edit or regeneration. **Do NOT wire MC datagen** (`runData`) — its HashCache deletes every
   non-generated file under its output dir, and the ecosystem deliberately avoids it in the multiloader.
+- **Block textures go through `tools/neroland_style.py`** (`save_block`, `--check`; the harnesses call it through
+  `tools/block_png.py`). It keeps every pixel's colour and only changes shading; natural blocks are skipped by name.
+  Never run a hue change over a block. The file is shared by every Neroland mod: do not edit it here.
 - **Platform seams via ServiceLoader (no Architectury).** Put loader-agnostic code in `common/`; ship one
   impl per loader plus a `META-INF/services` entry. Keep `common/` free of `net.neoforged.*` /
   `net.fabricmc.*` / `net.minecraftforge.*` imports.

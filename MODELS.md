@@ -77,6 +77,13 @@ tint-only, so blockstates map to a single model per shape (the `COLOR` property 
 the render tint provider, not by the blockstate). To add blocks, extend the `SPEC` list to
 match `DecorBlocks`, rerun, and validate the JSON.
 
+Block textures get one last step, the Neroland block style in `tools/neroland_style.py`: it keeps every pixel's
+colour and only changes shading, with one fixed tone curve, so on and off states, the faces of a block and connected
+sets still match. Natural blocks (by name), see-through textures, glow layers and screens stay as drawn.
+`gen_textures.py`, `gen_luminous.py` and `gen_collections.py` apply it through `tools/block_png.py`, so the
+manifests and `--check` cover the finished files. `python3 -B tools/neroland_style.py --check` fails on a block texture
+that is not finished. Item art and the `--preview` sheets show the art as drawn.
+
 ## `gen_textures` pipeline
 
 `python tools/gen_textures.py [--multiloader] [--check] [--prune] [--force]`
