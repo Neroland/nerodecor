@@ -2,7 +2,7 @@
 
 > Part of the Neroland sci-fi Minecraft mod ecosystem, built on **Neroland Core**.
 
-**Status:** beta — version `0.19.0`. Hull/panel and glass families with paint recolouring, the **Luminous collection**, 24 pieces of **furniture**, a **Room Planner** that saves rooms and builds them again, and ten more collections lit by the **Chroma** system: a hub that colours and animates linked lights, with an in-game editor, scenes, triggers and a paint gun. `/nerodecor gallery` builds a walkable showroom. See [`CHANGELOG.md`](CHANGELOG.md) and the [wiki](wiki/Home.md).
+**Status:** beta — version `0.18.0`. Hull/panel and glass families with paint recolouring, the **Luminous collection**, 24 pieces of **furniture**, a **Room Planner** that saves rooms and builds them again, and ten more collections lit by the **Chroma** system: a hub that colours and animates linked lights, with an in-game editor, scenes, triggers and a paint gun. `/nerodecor gallery` builds a walkable showroom. See [`CHANGELOG.md`](CHANGELOG.md) and the [wiki](wiki/Home.md).
 
 Minecraft 1.20.5 on NeoForge requires loader 20.5.21-beta.
 

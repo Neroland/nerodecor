@@ -14,8 +14,8 @@
   wired through each loader entry point.
 - Mod id: **`nerodecor`** (matches the registry namespace + every loader manifest). Package root:
   `za.co.neroland.nerodecor`. Author: **Neroland**.
-- Version: **0.19.0** (`mod_version` in `gradle.properties` is the source of truth).
-- **Room Planner (0.19.0).** `planner/` over Core's `plan/` API (`Plan`, `Placement`, `PlanCode`, `PlanBlocks`): use it, never copy
+- Version: **0.18.0** (`mod_version` in `gradle.properties` is the source of truth).
+- **Room Planner (0.18.0).** `planner/` over Core's `plan/` API (`Plan`, `Placement`, `PlanCode`, `PlanBlocks`): use it, never copy
   it. The server decides everything. A planner keeps blocks, a name, marks and a spot on the item, never a player. Building
   takes from the builder's own inventory, asks protection for every block, never breaks one and never loads a chunk; paint is
   free. Pure rules are in `RoomRules`; settings are `PlannerConfig` (`planner.*`).
