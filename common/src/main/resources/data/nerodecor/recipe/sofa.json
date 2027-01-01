@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "W  ",
+    "WWW",
+    "IAI"
+  ],
+  "key": {
+    "A": "nerolandcore:nero_alloy_ingot",
+    "I": "minecraft:iron_ingot",
+    "W": "#minecraft:wool"
+  },
+  "result": {
+    "id": "nerodecor:sofa",
+    "count": 2
+  }
+}

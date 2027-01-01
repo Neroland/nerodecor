@@ -1,0 +1,11 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "nerodecor:item/kitchen_counter",
+    "tints": [
+      {
+        "type": "nerodecor:decor_color"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "half=lower,lit=false": {
+      "model": "nerodecor:block/furniture_cabin/floor_lamp_lower"
+    },
+    "half=lower,lit=true": {
+      "model": "nerodecor:block/furniture_cabin/floor_lamp_lower"
+    },
+    "half=upper,lit=false": {
+      "model": "nerodecor:block/furniture_cabin/floor_lamp_upper"
+    },
+    "half=upper,lit=true": {
+      "model": "nerodecor:block/furniture_cabin/floor_lamp_upper_lit"
+    }
+  }
+}

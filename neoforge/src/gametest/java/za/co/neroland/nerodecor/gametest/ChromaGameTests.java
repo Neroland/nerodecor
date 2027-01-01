@@ -8,16 +8,20 @@ import java.util.Optional;
 import java.util.function.Consumer;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.GameType;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.minecraft.world.level.dimension.DimensionType;
 import net.minecraft.world.level.saveddata.SavedDataType;
 import net.minecraft.world.level.storage.LevelResource;
@@ -48,6 +52,7 @@ import za.co.neroland.nerodecor.content.item.PaintGunItem;
 import za.co.neroland.nerodecor.registry.ModDataComponents;
 import za.co.neroland.nerodecor.registry.ChromaContent;
 import za.co.neroland.nerodecor.registry.DecorBlocks;
+import za.co.neroland.nerodecor.registry.collections.FurnitureBlocks;
 
 /**
  * Chroma Stage 2 (server network) GameTests: linking, overlap, roles, caps, hub break/re-place and corrupt-file
@@ -55,6 +60,9 @@ import za.co.neroland.nerodecor.registry.DecorBlocks;
  * mock server players that are not connected (so no chat packets are sent).
  */
 final class ChromaGameTests {
+
+    private static final List<TagKey<Block>> FURNITURE = List.of(collection("furniture_home"),
+            collection("furniture_cabin"));
 
     private ChromaGameTests() {
     }
@@ -105,6 +113,10 @@ final class ChromaGameTests {
                 Identifier.fromNamespaceAndPath(NeroDecorCommon.MOD_ID, id));
     }
 
+    private static TagKey<Block> collection(String family) {
+        return TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath("neroland", "decor/" + family));
+    }
+
     private static BlockPos put(GameTestHelper helper, BlockPos local, Block block) {
         helper.setBlock(local, block);
         return helper.absolutePos(local);
@@ -118,11 +130,13 @@ final class ChromaGameTests {
 
     /**
      * Every paintable block, the Luminous collection and the collection blocks whose module sets {@code chroma=True}
-     * are chroma-capable (the tag is generated from those flags); plain collection furniture, the hub and vanilla
-     * blocks are not.
+     * are chroma-capable (the tag is generated from those flags); furniture, the hub and vanilla blocks are not.
      */
     static void capableTag(GameTestHelper helper) {
         for (Block block : DecorBlocks.paintableBlocks()) {
+            if (FURNITURE.stream().anyMatch(block.defaultBlockState()::is)) {
+                continue; // painted furniture stays as painted; only the Floor Lamp's upper half follows a hub
+            }
             helper.assertTrue(ChromaTags.isCapable(block.defaultBlockState()),
                     block.builtInRegistryHolder().key().identifier() + " is not chroma_capable");
         }
@@ -133,6 +147,9 @@ final class ChromaGameTests {
         for (String id : List.of("crew_bunk", "gantry_ladder")) {
             helper.assertTrue(!ChromaTags.isCapable(decor(id).defaultBlockState()), id + " is chroma_capable");
         }
+        BlockState lamp = FurnitureBlocks.FLOOR_LAMP.get().defaultBlockState();
+        helper.assertTrue(ChromaTags.isCapable(lamp.setValue(BlockStateProperties.DOUBLE_BLOCK_HALF,
+                DoubleBlockHalf.UPPER)) && !ChromaTags.isCapable(lamp), "a lamp's upper half alone is capable");
         helper.assertTrue(!ChromaTags.isCapable(ChromaContent.HUB.get().defaultBlockState()), "hub is capable");
         helper.assertTrue(!ChromaTags.isCapable(Blocks.STONE.defaultBlockState()), "stone is capable");
         helper.succeed();
@@ -283,7 +300,7 @@ final class ChromaGameTests {
         helper.assertTrue(drops.size() == 1, "expected one hub drop, found " + drops.size());
         ItemStack dropped = drops.get(0).getItem().copy();
         drops.forEach(ItemEntity::discard);
-        Long carried = dropped.get(ChromaContent.NETWORK_ID.get());
+        Long carried = ChromaContent.NETWORK_ID.get(dropped);
         helper.assertTrue(carried != null && carried == id, "dropped hub does not carry its network");
 
         long relinked = placeHub(helper, hubLocal, owner, dropped);
@@ -358,7 +375,7 @@ final class ChromaGameTests {
         expect(helper, ChromaVerdict.NOT_CAPABLE, PaintGunItem.paint(level, builder, stone, DecorColor.RED), "stone");
         ItemStack gun = new ItemStack(ChromaContent.PAINT_GUN.get());
         helper.assertTrue(PaintGunItem.colour(gun) == DecorColor.NATURAL, "fresh gun is not natural");
-        gun.set(ModDataComponents.COLOR.get(), DecorColor.CYAN);
+        ModDataComponents.COLOR.set(gun, DecorColor.CYAN);
         helper.assertTrue(PaintGunItem.colour(gun) == DecorColor.CYAN, "gun colour component");
         helper.succeed();
     }
@@ -375,7 +392,7 @@ final class ChromaGameTests {
             ItemStack now = entity.getItem();
             helper.assertTrue(now.is(ChromaContent.cubeItem()), "dropped neon not folded: " + now);
             helper.assertTrue(now.getCount() == 5, "count changed");
-            helper.assertTrue(now.get(ModDataComponents.COLOR.get()) == dye, "colour lost");
+            helper.assertTrue(ModDataComponents.COLOR.get(now) == dye, "colour lost");
         });
     }
 

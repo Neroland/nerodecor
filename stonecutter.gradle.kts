@@ -70,6 +70,8 @@ neroland {
     rename("1.20.5", """super\.getUpdateTag\(registries\)""", "super.getUpdateTag()")
     rename("1.20.5", """Value(Input|Output)\.of\((tag|nbt), registries\)""", "Value\$1.of(\$2, null)")
     rename("1.20.5", """\bprotected ([\w.]+ (?:getRenderShape|getShape|useShapeForLightOcclusion|canBeReplaced|getCollisionShape|getVisualShape|getShadeBrightness|propagatesSkylightDown|rotate|mirror|neighborChanged|isSignalSource|getSignal|getDirectSignal|onRemove|updateShape|attack|onProjectileHit|tick|randomTick|entityInside|skipRendering)\()""", "public \$1")
+    rename("1.20.5", """\bprotected List<ItemStack> getDrops\(""", "public List<ItemStack> getDrops(")
+    rename("1.20.5", """\bprotected (boolean canSurvive|boolean hasAnalogOutputSignal|int getAnalogOutputSignal)\(""", "public \$1(")
     rename("1.20.5", """(Type<(\w+)> TYPE =\s*new Type<>\(\s*(?:id|Identifier\.fromNamespaceAndPath|new ResourceLocation)\([^;]+?\))\);""", "\$1, \$2.class);")
     rename("1.20.5", """\bgetUpdateTag\((?:net\.minecraft\.core\.)?HolderLookup\.Provider registries\)""", "getUpdateTag()")
     rename("1.20.5", """saveCustomOnly\(registries\)""", "saveWithoutMetadata()")

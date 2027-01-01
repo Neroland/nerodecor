@@ -12,6 +12,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 
 import za.co.neroland.nerodecor.client.collections.BulkheadHoloCommandClient;
+import za.co.neroland.nerodecor.client.collections.FurnitureClient;
 import za.co.neroland.nerodecor.client.collections.LabGantryConduitsClient;
 import za.co.neroland.nerodecor.client.collections.LightsWorldsAncientsGreeblesClient;
 
@@ -69,6 +70,7 @@ public final class ClientRenderRegistry {
         LightsWorldsAncientsGreeblesClient.register();
         BulkheadHoloCommandClient.register();
         LabGantryConduitsClient.register();
+        FurnitureClient.register();
         za.co.neroland.nerodecor.chroma.client.ChromaAnimationClient.register(); // Chroma Stage 4 animation layer
     }
 

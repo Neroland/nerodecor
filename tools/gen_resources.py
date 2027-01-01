@@ -73,8 +73,8 @@ COLONY_LANG = [("blueprint.%s.promenade_%d" % (NS, n), "Promenade %s" % r) for n
 DEMO_LANG = [("demo.%s.%s" % (NS, k), v) for k, v in (
     ("name", "NeroDecor"),
     ("guide.1", "Sci-fi building blocks that light up,"),
-    ("guide.2", "open and move. Four small rooms:"),
-    ("guide.3", "colour, a bridge, an airlock and paint."),
+    ("guide.2", "open and move, and furniture. Six rooms:"),
+    ("guide.3", "light, a bridge, a galley and more."),
     ("chroma.title", "Chroma room"),
     ("chroma.try", "Open the Chroma Hub and play another scene"),
     ("bridge.title", "Command bridge"),
@@ -82,7 +82,11 @@ DEMO_LANG = [("demo.%s.%s" % (NS, k), v) for k, v in (
     ("airlock.title", "Airlock"),
     ("airlock.try", "Go in and open the big blast door"),
     ("colours.title", "Seventeen paint colours, seven worlds"),
-    ("colours.try", "Right-click a globe to change its world"))]
+    ("colours.try", "Right-click a globe to change its world"),
+    ("galley.title", "Galley and mess room"),
+    ("galley.try", "Open the fridge, then take a seat"),
+    ("quarters.title", "Crew quarters"),
+    ("quarters.try", "Use a switch: the lamp, the curtain, the shower"))]
 LANG_HEAD = [
     ("itemGroup.%s" % NS, "NeroDecor"),
     ("message.nerodecor.chroma.ok",
@@ -1377,7 +1381,11 @@ def main():
         rel = "data/%s/tags/block/%s.json" % (ns, path)
         if rel in files:
             raise SystemExit("gen_resources: collection tag %s collides with another emitted file" % tag)
-        files[rel] = {"replace": False, "values": ids if tag == CHROMA_TAG else sorted(ids)}
+        if ns in ("minecraft", NS):
+            values = ids if tag == CHROMA_TAG else sorted(ids)
+        else:  # a tag of another mod: optional entries, so it never fails to load
+            values = [{"id": i, "required": False} for i in sorted(ids)]
+        files[rel] = {"replace": False, "values": values}
 
     # Core item highlights (neroland:highlight/<category>, Core 1.5.0): every decor block is a building
     # material; the collections add their own categories (the Chroma Hub is a machine, its handheld
@@ -1454,7 +1462,7 @@ def collections_aggregate(strict):
 OWNED_DIRS = ["assets/%s/blockstates" % NS, "assets/%s/models" % NS, "assets/%s/items" % NS,
               "data/%s/loot_table" % NS, "data/%s/recipe" % NS,
               "data/minecraft/tags/block", "data/neroland/tags/block", "data/%s/tags/block" % NS,
-              "data/neroland/tags/item/highlight"]
+              "data/neroagriculture/tags/block", "data/neroland/tags/item/highlight"]
 OWNED_FILES = [LANG_FILE, "assets/%s/sounds.json" % NS]
 
 

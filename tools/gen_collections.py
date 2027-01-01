@@ -179,7 +179,8 @@ def aggregate_problems(pkg, names):
                 out.append("aggregate: mineable/pickaxe %s" % bid)
             for tag in (k.block_tags(b) if pkg.has_data(b) else ()):
                 ns, path = tag.split(":", 1)
-                if bid not in load("data/%s/tags/block/%s.json" % (ns, path)).get("values", []):
+                values = load("data/%s/tags/block/%s.json" % (ns, path)).get("values", [])
+                if bid not in [v["id"] if isinstance(v, dict) else v for v in values]:
                     out.append("aggregate: #%s %s" % (tag, bid))
             fam_ids = {v["id"] for v in load("data/neroland/tags/block/decor/%s.json" % fam).get("values", [])}
             if bid not in fam_ids:

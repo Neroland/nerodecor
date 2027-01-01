@@ -1,0 +1,1301 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "nerodecor:block/furniture_cabin/cabin_ceramic",
+    "cabin_ceramic": "nerodecor:block/furniture_cabin/cabin_ceramic",
+    "cabin_props": "nerodecor:block/furniture_cabin/cabin_props",
+    "glassware_glass": "nerodecor:block/furniture_cabin/glassware_glass"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        2
+      ],
+      "to": [
+        15,
+        0.5,
+        14
+      ],
+      "faces": {
+        "down": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            1,
+            2,
+            15,
+            14
+          ],
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            1,
+            2,
+            15,
+            14
+          ]
+        },
+        "north": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            1,
+            15.5,
+            15,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            1,
+            15.5,
+            15,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            2,
+            15.5,
+            14,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            2,
+            15.5,
+            14,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.1,
+        1.25,
+        9.1
+      ],
+      "to": [
+        4.9,
+        4.5,
+        10.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            8,
+            5.800000000000001,
+            11.25
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            8,
+            5.800000000000001,
+            11.25
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            8,
+            5.800000000000001,
+            11.25
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            8,
+            5.800000000000001,
+            11.25
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            8,
+            5.800000000000001,
+            9.8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        4.5,
+        9.5
+      ],
+      "to": [
+        4.6,
+        5.25,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            8,
+            5.1,
+            8.75
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            8,
+            5.1,
+            8.75
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            8,
+            5.0,
+            8.75
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            8,
+            5.0,
+            8.75
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            8,
+            5.1,
+            9.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2.25,
+        0.5,
+        8.25
+      ],
+      "to": [
+        5.75,
+        6,
+        11.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2.25,
+        0.5,
+        11.7
+      ],
+      "to": [
+        5.75,
+        6,
+        11.7
+      ],
+      "faces": {
+        "north": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2.25,
+        0.5,
+        8.3
+      ],
+      "to": [
+        5.75,
+        6,
+        8.3
+      ],
+      "faces": {
+        "south": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.7,
+        0.5,
+        8.25
+      ],
+      "to": [
+        5.7,
+        6,
+        11.75
+      ],
+      "faces": {
+        "west": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2.3,
+        0.5,
+        8.25
+      ],
+      "to": [
+        2.3,
+        6,
+        11.75
+      ],
+      "faces": {
+        "east": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2.1,
+        6,
+        8.1
+      ],
+      "to": [
+        5.9,
+        7,
+        11.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            0,
+            11.8,
+            1
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            0,
+            11.8,
+            1
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            0,
+            11.8,
+            1
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            0,
+            11.8,
+            1
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            0,
+            11.8,
+            3.8000000000000007
+          ]
+        },
+        "down": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            0,
+            11.8,
+            3.8000000000000007
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.35,
+        1.25,
+        9.1
+      ],
+      "to": [
+        9.15,
+        4.5,
+        10.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            4,
+            13.8,
+            7.25
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            4,
+            13.8,
+            7.25
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            4,
+            13.8,
+            7.25
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            4,
+            13.8,
+            7.25
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            4,
+            13.8,
+            5.800000000000001
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.75,
+        4.5,
+        9.5
+      ],
+      "to": [
+        8.85,
+        5.25,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            4,
+            13.1,
+            4.75
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            4,
+            13.1,
+            4.75
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            4,
+            13.0,
+            4.75
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            4,
+            13.0,
+            4.75
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            4,
+            13.1,
+            5.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        0.5,
+        8.25
+      ],
+      "to": [
+        10.0,
+        6,
+        11.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        0.5,
+        11.7
+      ],
+      "to": [
+        10.0,
+        6,
+        11.7
+      ],
+      "faces": {
+        "north": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        0.5,
+        8.3
+      ],
+      "to": [
+        10.0,
+        6,
+        8.3
+      ],
+      "faces": {
+        "south": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        9.95,
+        0.5,
+        8.25
+      ],
+      "to": [
+        9.95,
+        6,
+        11.75
+      ],
+      "faces": {
+        "west": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.55,
+        0.5,
+        8.25
+      ],
+      "to": [
+        6.55,
+        6,
+        11.75
+      ],
+      "faces": {
+        "east": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.35,
+        6,
+        8.1
+      ],
+      "to": [
+        10.15,
+        7,
+        11.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            8,
+            15.8,
+            9
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            8,
+            15.8,
+            9
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            8,
+            15.8,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            8,
+            15.8,
+            9
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            8,
+            15.8,
+            11.8
+          ]
+        },
+        "down": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            8,
+            15.8,
+            11.8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        11.6,
+        1.25,
+        9.1
+      ],
+      "to": [
+        13.4,
+        4.5,
+        10.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            8,
+            1.8000000000000007,
+            11.25
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            8,
+            1.8000000000000007,
+            11.25
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            8,
+            1.8000000000000007,
+            11.25
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            8,
+            1.8000000000000007,
+            11.25
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            8,
+            1.8000000000000007,
+            9.8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        12.0,
+        4.5,
+        9.5
+      ],
+      "to": [
+        13.1,
+        5.25,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            8,
+            1.0999999999999996,
+            8.75
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            8,
+            1.0999999999999996,
+            8.75
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            8,
+            1.0,
+            8.75
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            8,
+            1.0,
+            8.75
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            8,
+            1.0999999999999996,
+            9.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.75,
+        0.5,
+        8.25
+      ],
+      "to": [
+        14.25,
+        6,
+        11.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.75,
+        0.5,
+        11.7
+      ],
+      "to": [
+        14.25,
+        6,
+        11.7
+      ],
+      "faces": {
+        "north": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.75,
+        0.5,
+        8.3
+      ],
+      "to": [
+        14.25,
+        6,
+        8.3
+      ],
+      "faces": {
+        "south": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        14.2,
+        0.5,
+        8.25
+      ],
+      "to": [
+        14.2,
+        6,
+        11.75
+      ],
+      "faces": {
+        "west": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.8,
+        0.5,
+        8.25
+      ],
+      "to": [
+        10.8,
+        6,
+        11.75
+      ],
+      "faces": {
+        "east": {
+          "texture": "#glassware_glass",
+          "uv": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.6,
+        6,
+        8.1
+      ],
+      "to": [
+        14.4,
+        7,
+        11.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            0,
+            7.800000000000001,
+            1
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            0,
+            7.800000000000001,
+            1
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            0,
+            7.800000000000001,
+            1
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            0,
+            7.800000000000001,
+            1
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            0,
+            7.800000000000001,
+            3.8000000000000007
+          ]
+        },
+        "down": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            0,
+            7.800000000000001,
+            3.8000000000000007
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.0,
+        0.5,
+        3.5
+      ],
+      "to": [
+        6.0,
+        0.9,
+        6.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            8,
+            11.0,
+            8.4
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            8,
+            11.0,
+            8.4
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            8,
+            11.0,
+            8.4
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            8,
+            11.0,
+            8.4
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            8,
+            11.0,
+            11.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.4,
+        0.9,
+        3.9
+      ],
+      "to": [
+        5.6,
+        1.1,
+        6.1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            0,
+            14.2,
+            0.20000000000000007
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            0,
+            14.2,
+            0.20000000000000007
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            0,
+            14.2,
+            0.20000000000000007
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            0,
+            14.2,
+            0.20000000000000007
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            12,
+            0,
+            14.2,
+            2.1999999999999997
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        9.0,
+        0.5,
+        3.5
+      ],
+      "to": [
+        12.0,
+        0.9,
+        6.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            8,
+            11.0,
+            8.4
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            8,
+            11.0,
+            8.4
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            8,
+            11.0,
+            8.4
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            8,
+            11.0,
+            8.4
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            8,
+            8,
+            11.0,
+            11.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        9.4,
+        0.9,
+        3.9
+      ],
+      "to": [
+        11.6,
+        1.1,
+        6.1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            12,
+            6.199999999999999,
+            12.2
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            12,
+            6.199999999999999,
+            12.2
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            12,
+            6.199999999999999,
+            12.2
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            12,
+            6.199999999999999,
+            12.2
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            12,
+            6.199999999999999,
+            14.2
+          ]
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout"
+}

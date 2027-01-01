@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    "PBP"
+  ],
+  "key": {
+    "B": "#minecraft:beds",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "nerodecor:bed",
+    "count": 1
+  }
+}

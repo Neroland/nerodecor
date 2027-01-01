@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "ACA"
+  ],
+  "key": {
+    "A": "nerolandcore:nero_alloy_ingot",
+    "C": "minecraft:chest",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "nerodecor:overhead_locker",
+    "count": 1
+  }
+}

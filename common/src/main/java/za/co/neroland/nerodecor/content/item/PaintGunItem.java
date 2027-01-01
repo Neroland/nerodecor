@@ -25,6 +25,7 @@ import za.co.neroland.nerodecor.chroma.server.ChromaNetworks;
 import za.co.neroland.nerodecor.chroma.server.ChromaVerdict;
 import za.co.neroland.nerodecor.content.DecorColor;
 import za.co.neroland.nerodecor.content.DecorProperties;
+import za.co.neroland.nerodecor.content.block.furniture.TwoPartBlock;
 import za.co.neroland.nerodecor.registry.ModDataComponents;
 
 /**
@@ -75,7 +76,7 @@ public class PaintGunItem extends Item {
     }
 
     /**
-     * Paints the block at {@code pos} {@code colour} if {@code player} may modify it.
+     * Paints the block at {@code pos} (both halves of a two-block piece) {@code colour} if {@code player} may modify it.
      *
      * @return {@link ChromaVerdict#OK}, {@link ChromaVerdict#NOT_CAPABLE} (no paint property) or
      *         {@link ChromaVerdict#PROTECTED}
@@ -90,6 +91,7 @@ public class PaintGunItem extends Item {
         }
         if (state.getValue(DecorProperties.COLOR) != colour) {
             level.setBlock(pos, state.setValue(DecorProperties.COLOR, colour), Block.UPDATE_ALL);
+            TwoPartBlock.changeOther(level, pos, state, s -> s.setValue(DecorProperties.COLOR, colour));
             level.playSound(null, pos, SoundEvents.DYE_USE, SoundSource.BLOCKS, 0.6F, 1.4F);
         }
         return ChromaVerdict.OK;

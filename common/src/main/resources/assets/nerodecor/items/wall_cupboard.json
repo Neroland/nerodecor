@@ -1,0 +1,11 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "nerodecor:item/wall_cupboard",
+    "tints": [
+      {
+        "type": "nerodecor:decor_color"
+      }
+    ]
+  }
+}

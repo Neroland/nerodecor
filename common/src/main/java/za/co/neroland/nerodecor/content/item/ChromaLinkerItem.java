@@ -22,6 +22,7 @@ import za.co.neroland.nerodecor.chroma.server.ChromaValidator;
 import za.co.neroland.nerodecor.chroma.server.ChromaVerdict;
 import za.co.neroland.nerodecor.chroma.server.HubNetwork;
 import za.co.neroland.nerodecor.content.block.ChromaHubBlockEntity;
+import za.co.neroland.nerodecor.content.block.furniture.FloorLampBlock;
 import za.co.neroland.nerodecor.registry.ChromaContent;
 
 /**
@@ -48,7 +49,7 @@ public class ChromaLinkerItem extends Item {
         }
         ItemStack stack = context.getItemInHand();
         LinkerState linker = ChromaContent.LINKER_STATE.getOrDefault(stack, LinkerState.EMPTY);
-        BlockPos pos = context.getClickedPos();
+        BlockPos pos = FloorLampBlock.lamp(level, context.getClickedPos());
         if (level.getBlockEntity(pos) instanceof ChromaHubBlockEntity hub) {
             HubNetwork network = ChromaNetworks.store(level).get(hub.networkId());
             ChromaVerdict verdict = ChromaValidator.checkAction(network, player.getUUID(), ChromaAction.LINK);

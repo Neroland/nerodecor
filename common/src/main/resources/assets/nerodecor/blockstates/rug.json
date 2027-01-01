@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "east=true,north=true,south=true,west=true": {
+      "model": "nerodecor:block/furniture_home/rug_f0"
+    },
+    "east=false,north=true,south=true,west=true": {
+      "model": "nerodecor:block/furniture_home/rug_f1"
+    },
+    "east=true,north=true,south=true,west=false": {
+      "model": "nerodecor:block/furniture_home/rug_f2"
+    },
+    "east=false,north=true,south=true,west=false": {
+      "model": "nerodecor:block/furniture_home/rug_f3"
+    },
+    "east=true,north=true,south=false,west=true": {
+      "model": "nerodecor:block/furniture_home/rug_f4"
+    },
+    "east=false,north=true,south=false,west=true": {
+      "model": "nerodecor:block/furniture_home/rug_f5"
+    },
+    "east=true,north=true,south=false,west=false": {
+      "model": "nerodecor:block/furniture_home/rug_f6"
+    },
+    "east=false,north=true,south=false,west=false": {
+      "model": "nerodecor:block/furniture_home/rug_f7"
+    },
+    "east=true,north=false,south=true,west=true": {
+      "model": "nerodecor:block/furniture_home/rug_f8"
+    },
+    "east=false,north=false,south=true,west=true": {
+      "model": "nerodecor:block/furniture_home/rug_f9"
+    },
+    "east=true,north=false,south=true,west=false": {
+      "model": "nerodecor:block/furniture_home/rug_f10"
+    },
+    "east=false,north=false,south=true,west=false": {
+      "model": "nerodecor:block/furniture_home/rug_f11"
+    },
+    "east=true,north=false,south=false,west=true": {
+      "model": "nerodecor:block/furniture_home/rug_f12"
+    },
+    "east=false,north=false,south=false,west=true": {
+      "model": "nerodecor:block/furniture_home/rug_f13"
+    },
+    "east=true,north=false,south=false,west=false": {
+      "model": "nerodecor:block/furniture_home/rug_f14"
+    },
+    "east=false,north=false,south=false,west=false": {
+      "model": "nerodecor:block/furniture_home/rug_f15"
+    }
+  }
+}

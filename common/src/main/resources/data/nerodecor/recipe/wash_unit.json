@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "QBQ",
+    "III"
+  ],
+  "key": {
+    "B": "minecraft:bucket",
+    "G": "minecraft:glass_pane",
+    "I": "minecraft:iron_ingot",
+    "Q": "minecraft:quartz"
+  },
+  "result": {
+    "id": "nerodecor:wash_unit",
+    "count": 1
+  }
+}

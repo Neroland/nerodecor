@@ -205,10 +205,10 @@ final class ChromaSceneGameTests {
         expect(helper, ChromaVerdict.OK, SceneChipItem.copy(level, guest, hubPos, copy), "sneak copy");
         helper.assertTrue(SceneChipItem.scene(copy).orElseThrow().equals(calm(3)), "copied scene");
 
-        byte[] bytes = chip.get(ChromaContent.SCENE_CHIP.get()).data();
+        byte[] bytes = ChromaContent.SCENE_CHIP.get(chip).data();
         bytes[bytes.length / 2] ^= 0x5A;
         ItemStack tampered = new ItemStack(ChromaContent.SCENE_CHIP_ITEM.get());
-        tampered.set(ChromaContent.SCENE_CHIP.get(), new SceneChipData(bytes));
+        ChromaContent.SCENE_CHIP.set(tampered, new SceneChipData(bytes));
         expect(helper, ChromaVerdict.BAD_SCENE, SceneChipItem.load(level, owner, hubPos, tampered).verdict(),
                 "tampered chip");
         helper.succeed();

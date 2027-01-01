@@ -1,0 +1,11 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "nerodecor:item/low_table",
+    "tints": [
+      {
+        "type": "nerodecor:decor_color"
+      }
+    ]
+  }
+}

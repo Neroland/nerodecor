@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "facing=north,look=nebula": {
+      "model": "nerodecor:block/furniture_cabin/picture_nebula"
+    },
+    "facing=north,look=ringed_planet": {
+      "model": "nerodecor:block/furniture_cabin/picture_ringed_planet"
+    },
+    "facing=north,look=station": {
+      "model": "nerodecor:block/furniture_cabin/picture_station"
+    },
+    "facing=north,look=comet": {
+      "model": "nerodecor:block/furniture_cabin/picture_comet"
+    },
+    "facing=north,look=launch": {
+      "model": "nerodecor:block/furniture_cabin/picture_launch"
+    },
+    "facing=north,look=moon_base": {
+      "model": "nerodecor:block/furniture_cabin/picture_moon_base"
+    },
+    "facing=north,look=galaxy": {
+      "model": "nerodecor:block/furniture_cabin/picture_galaxy"
+    },
+    "facing=north,look=sunrise": {
+      "model": "nerodecor:block/furniture_cabin/picture_sunrise"
+    },
+    "facing=east,look=nebula": {
+      "model": "nerodecor:block/furniture_cabin/picture_nebula",
+      "y": 90
+    },
+    "facing=east,look=ringed_planet": {
+      "model": "nerodecor:block/furniture_cabin/picture_ringed_planet",
+      "y": 90
+    },
+    "facing=east,look=station": {
+      "model": "nerodecor:block/furniture_cabin/picture_station",
+      "y": 90
+    },
+    "facing=east,look=comet": {
+      "model": "nerodecor:block/furniture_cabin/picture_comet",
+      "y": 90
+    },
+    "facing=east,look=launch": {
+      "model": "nerodecor:block/furniture_cabin/picture_launch",
+      "y": 90
+    },
+    "facing=east,look=moon_base": {
+      "model": "nerodecor:block/furniture_cabin/picture_moon_base",
+      "y": 90
+    },
+    "facing=east,look=galaxy": {
+      "model": "nerodecor:block/furniture_cabin/picture_galaxy",
+      "y": 90
+    },
+    "facing=east,look=sunrise": {
+      "model": "nerodecor:block/furniture_cabin/picture_sunrise",
+      "y": 90
+    },
+    "facing=south,look=nebula": {
+      "model": "nerodecor:block/furniture_cabin/picture_nebula",
+      "y": 180
+    },
+    "facing=south,look=ringed_planet": {
+      "model": "nerodecor:block/furniture_cabin/picture_ringed_planet",
+      "y": 180
+    },
+    "facing=south,look=station": {
+      "model": "nerodecor:block/furniture_cabin/picture_station",
+      "y": 180
+    },
+    "facing=south,look=comet": {
+      "model": "nerodecor:block/furniture_cabin/picture_comet",
+      "y": 180
+    },
+    "facing=south,look=launch": {
+      "model": "nerodecor:block/furniture_cabin/picture_launch",
+      "y": 180
+    },
+    "facing=south,look=moon_base": {
+      "model": "nerodecor:block/furniture_cabin/picture_moon_base",
+      "y": 180
+    },
+    "facing=south,look=galaxy": {
+      "model": "nerodecor:block/furniture_cabin/picture_galaxy",
+      "y": 180
+    },
+    "facing=south,look=sunrise": {
+      "model": "nerodecor:block/furniture_cabin/picture_sunrise",
+      "y": 180
+    },
+    "facing=west,look=nebula": {
+      "model": "nerodecor:block/furniture_cabin/picture_nebula",
+      "y": 270
+    },
+    "facing=west,look=ringed_planet": {
+      "model": "nerodecor:block/furniture_cabin/picture_ringed_planet",
+      "y": 270
+    },
+    "facing=west,look=station": {
+      "model": "nerodecor:block/furniture_cabin/picture_station",
+      "y": 270
+    },
+    "facing=west,look=comet": {
+      "model": "nerodecor:block/furniture_cabin/picture_comet",
+      "y": 270
+    },
+    "facing=west,look=launch": {
+      "model": "nerodecor:block/furniture_cabin/picture_launch",
+      "y": 270
+    },
+    "facing=west,look=moon_base": {
+      "model": "nerodecor:block/furniture_cabin/picture_moon_base",
+      "y": 270
+    },
+    "facing=west,look=galaxy": {
+      "model": "nerodecor:block/furniture_cabin/picture_galaxy",
+      "y": 270
+    },
+    "facing=west,look=sunrise": {
+      "model": "nerodecor:block/furniture_cabin/picture_sunrise",
+      "y": 270
+    }
+  }
+}

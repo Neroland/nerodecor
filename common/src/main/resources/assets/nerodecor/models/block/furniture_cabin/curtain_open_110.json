@@ -1,0 +1,110 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "nerodecor:block/furniture_cabin/curtain_cloth",
+    "cabin_steel": "nerodecor:block/furniture_cabin/cabin_steel",
+    "cabin_dark": "nerodecor:block/furniture_cabin/cabin_dark"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        14,
+        7.25
+      ],
+      "to": [
+        16,
+        15,
+        8.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_steel",
+          "uv": [
+            0,
+            1,
+            16,
+            2
+          ]
+        },
+        "south": {
+          "texture": "#cabin_steel",
+          "uv": [
+            0,
+            1,
+            16,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#cabin_steel",
+          "uv": [
+            0,
+            7.25,
+            16,
+            8.75
+          ]
+        },
+        "down": {
+          "texture": "#cabin_steel",
+          "uv": [
+            0,
+            7.25,
+            16,
+            8.75
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        15,
+        7.5
+      ],
+      "to": [
+        8.5,
+        16,
+        8.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_dark",
+          "uv": [
+            7.5,
+            0,
+            8.5,
+            1
+          ]
+        },
+        "south": {
+          "texture": "#cabin_dark",
+          "uv": [
+            7.5,
+            0,
+            8.5,
+            1
+          ]
+        },
+        "west": {
+          "texture": "#cabin_dark",
+          "uv": [
+            7.5,
+            0,
+            8.5,
+            1
+          ]
+        },
+        "east": {
+          "texture": "#cabin_dark",
+          "uv": [
+            7.5,
+            0,
+            8.5,
+            1
+          ]
+        }
+      }
+    }
+  ]
+}

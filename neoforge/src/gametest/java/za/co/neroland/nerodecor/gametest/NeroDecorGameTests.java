@@ -63,6 +63,7 @@ public final class NeroDecorGameTests {
         ChromaLinkGameTests.register(FUNCTIONS); // Chroma Stage 8 (NeroLink)
         RecipeGameTests.register(FUNCTIONS); // Stage 6 (recipes + unlocks)
         ShowroomGameTests.register(FUNCTIONS); // Stage 9 (showroom)
+        FurnitureGameTests.register(FUNCTIONS);
     }
 
     public NeroDecorGameTests(IEventBus modEventBus) {
@@ -152,7 +153,7 @@ public final class NeroDecorGameTests {
                     helper.assertBlockProperty(pos, ChromaCubeBlock.LIGHT, 15);
                     helper.assertTrue(level.getLightEmission(helper.absolutePos(pos)) == 15, path + " lost its light");
                     helper.assertTrue(stored.stream().anyMatch(s -> s.is(cube.asItem())
-                            && s.get(ModDataComponents.COLOR.get()) == dye), "no " + dye + " chroma cube for " + path);
+                            && ModDataComponents.COLOR.get(s) == dye), "no " + dye + " chroma cube for " + path);
                     continue;
                 }
                 Identifier id = Identifier.fromNamespaceAndPath(NeroDecorCommon.MOD_ID, path);

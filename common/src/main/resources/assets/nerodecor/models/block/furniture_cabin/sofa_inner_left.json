@@ -1,0 +1,508 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "nerodecor:block/furniture_cabin/sofa_cloth",
+    "sofa_plinth": "nerodecor:block/furniture_cabin/sofa_plinth",
+    "sofa_cushion": "nerodecor:block/furniture_cabin/sofa_cushion",
+    "sofa_cloth": "nerodecor:block/furniture_cabin/sofa_cloth",
+    "cabin_steel": "nerodecor:block/furniture_cabin/cabin_steel"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        1,
+        0
+      ],
+      "to": [
+        16,
+        3,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#sofa_plinth",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#sofa_plinth",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#sofa_plinth",
+          "uv": [
+            0,
+            13,
+            16,
+            15
+          ],
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#sofa_plinth",
+          "uv": [
+            0,
+            13,
+            16,
+            15
+          ],
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#sofa_plinth",
+          "uv": [
+            0,
+            13,
+            16,
+            15
+          ],
+          "cullface": "west"
+        },
+        "east": {
+          "texture": "#sofa_plinth",
+          "uv": [
+            0,
+            13,
+            16,
+            15
+          ],
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        0.2,
+        3,
+        0.2
+      ],
+      "to": [
+        11.4,
+        7,
+        11.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            0,
+            12,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            0,
+            12,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            0,
+            12,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            0,
+            12,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0.2,
+        7,
+        10.6
+      ],
+      "to": [
+        10.4,
+        15,
+        13.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            13.0,
+            8,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            13.0,
+            8,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            0,
+            13.0,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            0,
+            13.0,
+            16,
+            16
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        10.6,
+        7,
+        0.2
+      ],
+      "to": [
+        13.6,
+        15,
+        13.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            13.0,
+            8,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            13.0,
+            8,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            13.0,
+            2.5999999999999996,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#sofa_cushion",
+          "uv": [
+            13.0,
+            2.5999999999999996,
+            16,
+            16
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        3,
+        13.6
+      ],
+      "to": [
+        16,
+        13.5,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#sofa_cloth",
+          "uv": [
+            0,
+            0,
+            16,
+            2.4000000000000004
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#sofa_cloth",
+          "uv": [
+            0,
+            13.6,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#sofa_cloth",
+          "uv": [
+            0,
+            2.5,
+            16,
+            13
+          ],
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#sofa_cloth",
+          "uv": [
+            0,
+            2.5,
+            16,
+            13
+          ],
+          "cullface": "south",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#sofa_cloth",
+          "uv": [
+            13.6,
+            2.5,
+            16,
+            13
+          ],
+          "cullface": "west",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#sofa_cloth",
+          "uv": [
+            0,
+            2.5,
+            2.4000000000000004,
+            13
+          ],
+          "cullface": "east",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        13.6,
+        3,
+        0
+      ],
+      "to": [
+        16,
+        13.5,
+        13.6
+      ],
+      "faces": {
+        "west": {
+          "texture": "#sofa_cloth",
+          "uv": [
+            0,
+            2.5,
+            13.6,
+            13
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#sofa_cloth",
+          "uv": [
+            2.4000000000000004,
+            2.5,
+            16,
+            13
+          ],
+          "cullface": "east",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#sofa_cloth",
+          "uv": [
+            0,
+            2.5,
+            2.4000000000000004,
+            13
+          ],
+          "cullface": "north",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#sofa_cloth",
+          "uv": [
+            13.6,
+            0,
+            16,
+            13.6
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        13.5,
+        0,
+        13.5
+      ],
+      "to": [
+        15.0,
+        1,
+        15.0
+      ],
+      "faces": {
+        "down": {
+          "texture": "#cabin_steel",
+          "uv": [
+            13.5,
+            1.0,
+            15.0,
+            2.5
+          ],
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#cabin_steel",
+          "uv": [
+            13.5,
+            13.5,
+            15.0,
+            15.0
+          ]
+        },
+        "north": {
+          "texture": "#cabin_steel",
+          "uv": [
+            1.0,
+            15,
+            2.5,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#cabin_steel",
+          "uv": [
+            13.5,
+            15,
+            15.0,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#cabin_steel",
+          "uv": [
+            13.5,
+            15,
+            15.0,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#cabin_steel",
+          "uv": [
+            1.0,
+            15,
+            2.5,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

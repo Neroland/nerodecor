@@ -1,0 +1,120 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "nerodecor:block/furniture_home/table_top",
+    "home_laminate_v": "nerodecor:block/furniture_home/home_laminate_v",
+    "home_handle": "nerodecor:block/furniture_home/home_handle"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        2,
+        1
+      ],
+      "to": [
+        3.5,
+        14,
+        3.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            12.5,
+            2,
+            15,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            12.5,
+            2,
+            15,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            1,
+            2,
+            3.5,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            1,
+            2,
+            3.5,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.25,
+        0,
+        1.25
+      ],
+      "to": [
+        3.25,
+        2,
+        3.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#home_handle",
+          "uv": [
+            12.75,
+            14,
+            14.75,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#home_handle",
+          "uv": [
+            12.75,
+            14,
+            14.75,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#home_handle",
+          "uv": [
+            1.25,
+            14,
+            3.25,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#home_handle",
+          "uv": [
+            1.25,
+            14,
+            3.25,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#home_handle",
+          "uv": [
+            1.25,
+            12.75,
+            3.25,
+            14.75
+          ],
+          "cullface": "down"
+        }
+      }
+    }
+  ]
+}

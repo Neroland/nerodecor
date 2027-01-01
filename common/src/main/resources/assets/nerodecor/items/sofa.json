@@ -1,0 +1,11 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "nerodecor:item/sofa",
+    "tints": [
+      {
+        "type": "nerodecor:decor_color"
+      }
+    ]
+  }
+}

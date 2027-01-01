@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WWW",
+    "TTT"
+  ],
+  "key": {
+    "T": "minecraft:string",
+    "W": "#minecraft:wool"
+  },
+  "result": {
+    "id": "nerodecor:rug",
+    "count": 4
+  }
+}

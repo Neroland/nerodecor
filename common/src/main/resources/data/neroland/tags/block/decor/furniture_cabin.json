@@ -1,0 +1,61 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "nerodecor:curtain",
+      "required": false
+    },
+    {
+      "id": "nerodecor:floor_lamp",
+      "required": false
+    },
+    {
+      "id": "nerodecor:folding_table",
+      "required": false
+    },
+    {
+      "id": "nerodecor:glassware",
+      "required": false
+    },
+    {
+      "id": "nerodecor:low_table",
+      "required": false
+    },
+    {
+      "id": "nerodecor:microscope",
+      "required": false
+    },
+    {
+      "id": "nerodecor:overhead_locker",
+      "required": false
+    },
+    {
+      "id": "nerodecor:picture",
+      "required": false
+    },
+    {
+      "id": "nerodecor:shelf",
+      "required": false
+    },
+    {
+      "id": "nerodecor:shower",
+      "required": false
+    },
+    {
+      "id": "nerodecor:sofa",
+      "required": false
+    },
+    {
+      "id": "nerodecor:toilet",
+      "required": false
+    },
+    {
+      "id": "nerodecor:wash_unit",
+      "required": false
+    },
+    {
+      "id": "nerodecor:whiteboard",
+      "required": false
+    }
+  ]
+}

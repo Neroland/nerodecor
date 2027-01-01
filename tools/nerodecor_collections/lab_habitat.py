@@ -1116,7 +1116,7 @@ BLOCKS.append(Block(
                              "crew_bunk_end_foot", "crew_bunk_head_in", "crew_bunk_roof",
                              "crew_bunk_head_bed", "crew_bunk_foot_bed", "crew_bunk_pillow"]},
     model=_bunk_models, blockstate=_bunk_state, item_model="crew_bunk_head",
-    loot=half_loot("crew_bunk", "part", "head")))
+    loot=half_loot("crew_bunk", "part", "head"), tags=("minecraft:beds",)))
 
 
 # =================================================================================================

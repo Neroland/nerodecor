@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nerodecor:block/furniture_cabin/microscope"
+    },
+    "facing=east": {
+      "model": "nerodecor:block/furniture_cabin/microscope",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nerodecor:block/furniture_cabin/microscope",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nerodecor:block/furniture_cabin/microscope",
+      "y": 270
+    }
+  }
+}

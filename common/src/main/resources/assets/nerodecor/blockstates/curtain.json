@@ -1,0 +1,116 @@
+{
+  "variants": {
+    "axis=x,neg_link=false,open=false,pos_link=false,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_000"
+    },
+    "axis=x,neg_link=false,open=false,pos_link=false,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_001"
+    },
+    "axis=x,neg_link=false,open=false,pos_link=true,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_100"
+    },
+    "axis=x,neg_link=false,open=false,pos_link=true,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_101"
+    },
+    "axis=x,neg_link=true,open=false,pos_link=false,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_010"
+    },
+    "axis=x,neg_link=true,open=false,pos_link=false,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_011"
+    },
+    "axis=x,neg_link=true,open=false,pos_link=true,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_110"
+    },
+    "axis=x,neg_link=true,open=false,pos_link=true,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_111"
+    },
+    "axis=x,neg_link=false,open=true,pos_link=false,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_000"
+    },
+    "axis=x,neg_link=false,open=true,pos_link=false,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_001"
+    },
+    "axis=x,neg_link=false,open=true,pos_link=true,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_100"
+    },
+    "axis=x,neg_link=false,open=true,pos_link=true,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_101"
+    },
+    "axis=x,neg_link=true,open=true,pos_link=false,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_010"
+    },
+    "axis=x,neg_link=true,open=true,pos_link=false,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_011"
+    },
+    "axis=x,neg_link=true,open=true,pos_link=true,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_110"
+    },
+    "axis=x,neg_link=true,open=true,pos_link=true,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_111"
+    },
+    "axis=z,neg_link=false,open=false,pos_link=false,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_000",
+      "y": 90
+    },
+    "axis=z,neg_link=false,open=false,pos_link=false,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_001",
+      "y": 90
+    },
+    "axis=z,neg_link=false,open=false,pos_link=true,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_100",
+      "y": 90
+    },
+    "axis=z,neg_link=false,open=false,pos_link=true,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_101",
+      "y": 90
+    },
+    "axis=z,neg_link=true,open=false,pos_link=false,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_010",
+      "y": 90
+    },
+    "axis=z,neg_link=true,open=false,pos_link=false,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_011",
+      "y": 90
+    },
+    "axis=z,neg_link=true,open=false,pos_link=true,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_110",
+      "y": 90
+    },
+    "axis=z,neg_link=true,open=false,pos_link=true,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_closed_111",
+      "y": 90
+    },
+    "axis=z,neg_link=false,open=true,pos_link=false,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_000",
+      "y": 90
+    },
+    "axis=z,neg_link=false,open=true,pos_link=false,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_001",
+      "y": 90
+    },
+    "axis=z,neg_link=false,open=true,pos_link=true,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_100",
+      "y": 90
+    },
+    "axis=z,neg_link=false,open=true,pos_link=true,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_101",
+      "y": 90
+    },
+    "axis=z,neg_link=true,open=true,pos_link=false,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_010",
+      "y": 90
+    },
+    "axis=z,neg_link=true,open=true,pos_link=false,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_011",
+      "y": 90
+    },
+    "axis=z,neg_link=true,open=true,pos_link=true,up=false": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_110",
+      "y": 90
+    },
+    "axis=z,neg_link=true,open=true,pos_link=true,up=true": {
+      "model": "nerodecor:block/furniture_cabin/curtain_open_111",
+      "y": 90
+    }
+  }
+}

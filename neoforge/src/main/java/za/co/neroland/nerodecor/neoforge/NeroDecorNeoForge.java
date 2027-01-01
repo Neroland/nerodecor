@@ -35,6 +35,7 @@ public final class NeroDecorNeoForge {
         NeroDecorTelemetry.init();
         // ...then attach every collected register to the mod event bus.
         NeoForgeRegistrationFactory.registerAll(modEventBus);
+        NeoForgeFurnitureStorage.register(modEventBus);
         // Showcase command (/nerodecor gallery) on the game bus.
         NeoForge.EVENT_BUS.addListener((RegisterCommandsEvent event) ->
                 NeroDecorCommands.register(event.getDispatcher()));

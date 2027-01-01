@@ -1,0 +1,244 @@
+{
+  "variants": {
+    "facing=north,half=lower,left=false,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower"
+    },
+    "facing=north,half=lower,left=false,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_r"
+    },
+    "facing=north,half=lower,left=true,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_l"
+    },
+    "facing=north,half=lower,left=true,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_l_r"
+    },
+    "facing=north,half=lower,left=false,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open"
+    },
+    "facing=north,half=lower,left=false,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open_r"
+    },
+    "facing=north,half=lower,left=true,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open_l"
+    },
+    "facing=north,half=lower,left=true,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open_l_r"
+    },
+    "facing=north,half=upper,left=false,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper"
+    },
+    "facing=north,half=upper,left=false,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_r"
+    },
+    "facing=north,half=upper,left=true,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_l"
+    },
+    "facing=north,half=upper,left=true,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_l_r"
+    },
+    "facing=north,half=upper,left=false,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open"
+    },
+    "facing=north,half=upper,left=false,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open_r"
+    },
+    "facing=north,half=upper,left=true,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open_l"
+    },
+    "facing=north,half=upper,left=true,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open_l_r"
+    },
+    "facing=east,half=lower,left=false,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower",
+      "y": 90
+    },
+    "facing=east,half=lower,left=false,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_r",
+      "y": 90
+    },
+    "facing=east,half=lower,left=true,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_l",
+      "y": 90
+    },
+    "facing=east,half=lower,left=true,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_l_r",
+      "y": 90
+    },
+    "facing=east,half=lower,left=false,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open",
+      "y": 90
+    },
+    "facing=east,half=lower,left=false,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open_r",
+      "y": 90
+    },
+    "facing=east,half=lower,left=true,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open_l",
+      "y": 90
+    },
+    "facing=east,half=lower,left=true,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open_l_r",
+      "y": 90
+    },
+    "facing=east,half=upper,left=false,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,left=false,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_r",
+      "y": 90
+    },
+    "facing=east,half=upper,left=true,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_l",
+      "y": 90
+    },
+    "facing=east,half=upper,left=true,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_l_r",
+      "y": 90
+    },
+    "facing=east,half=upper,left=false,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open",
+      "y": 90
+    },
+    "facing=east,half=upper,left=false,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open_r",
+      "y": 90
+    },
+    "facing=east,half=upper,left=true,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open_l",
+      "y": 90
+    },
+    "facing=east,half=upper,left=true,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open_l_r",
+      "y": 90
+    },
+    "facing=south,half=lower,left=false,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower",
+      "y": 180
+    },
+    "facing=south,half=lower,left=false,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_r",
+      "y": 180
+    },
+    "facing=south,half=lower,left=true,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_l",
+      "y": 180
+    },
+    "facing=south,half=lower,left=true,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_l_r",
+      "y": 180
+    },
+    "facing=south,half=lower,left=false,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open",
+      "y": 180
+    },
+    "facing=south,half=lower,left=false,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open_r",
+      "y": 180
+    },
+    "facing=south,half=lower,left=true,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open_l",
+      "y": 180
+    },
+    "facing=south,half=lower,left=true,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open_l_r",
+      "y": 180
+    },
+    "facing=south,half=upper,left=false,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,left=false,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_r",
+      "y": 180
+    },
+    "facing=south,half=upper,left=true,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_l",
+      "y": 180
+    },
+    "facing=south,half=upper,left=true,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_l_r",
+      "y": 180
+    },
+    "facing=south,half=upper,left=false,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open",
+      "y": 180
+    },
+    "facing=south,half=upper,left=false,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open_r",
+      "y": 180
+    },
+    "facing=south,half=upper,left=true,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open_l",
+      "y": 180
+    },
+    "facing=south,half=upper,left=true,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open_l_r",
+      "y": 180
+    },
+    "facing=west,half=lower,left=false,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower",
+      "y": 270
+    },
+    "facing=west,half=lower,left=false,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_r",
+      "y": 270
+    },
+    "facing=west,half=lower,left=true,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_l",
+      "y": 270
+    },
+    "facing=west,half=lower,left=true,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_l_r",
+      "y": 270
+    },
+    "facing=west,half=lower,left=false,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open",
+      "y": 270
+    },
+    "facing=west,half=lower,left=false,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open_r",
+      "y": 270
+    },
+    "facing=west,half=lower,left=true,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open_l",
+      "y": 270
+    },
+    "facing=west,half=lower,left=true,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_lower_open_l_r",
+      "y": 270
+    },
+    "facing=west,half=upper,left=false,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,left=false,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_r",
+      "y": 270
+    },
+    "facing=west,half=upper,left=true,open=false,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_l",
+      "y": 270
+    },
+    "facing=west,half=upper,left=true,open=false,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_l_r",
+      "y": 270
+    },
+    "facing=west,half=upper,left=false,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open",
+      "y": 270
+    },
+    "facing=west,half=upper,left=false,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open_r",
+      "y": 270
+    },
+    "facing=west,half=upper,left=true,open=true,right=false": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open_l",
+      "y": 270
+    },
+    "facing=west,half=upper,left=true,open=true,right=true": {
+      "model": "nerodecor:block/furniture_home/wardrobe_upper_open_l_r",
+      "y": 270
+    }
+  }
+}

@@ -7,6 +7,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 
 import za.co.neroland.nerodecor.NeroDecorCommon;
+import za.co.neroland.nerodecor.content.block.furniture.FloorLampBlock;
 
 /**
  * {@code #nerodecor:chroma_capable}: the blocks a hub may control — every paintable NeroDecor block (hull, panel,
@@ -21,6 +22,6 @@ public final class ChromaTags {
     }
 
     public static boolean isCapable(BlockState state) {
-        return state.is(CAPABLE);
+        return state.is(CAPABLE) && !FloorLampBlock.isPole(state);
     }
 }

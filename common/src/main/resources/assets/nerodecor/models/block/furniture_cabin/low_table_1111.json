@@ -1,0 +1,115 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "nerodecor:block/furniture_cabin/low_table_top",
+    "low_table_top": "nerodecor:block/furniture_cabin/low_table_top",
+    "cabin_dark": "nerodecor:block/furniture_cabin/cabin_dark"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        5,
+        0
+      ],
+      "to": [
+        16,
+        7,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#low_table_top",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#cabin_dark",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        0
+      ],
+      "to": [
+        16,
+        5,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#cabin_dark",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#cabin_dark",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#cabin_dark",
+          "uv": [
+            0,
+            11,
+            16,
+            12
+          ],
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#cabin_dark",
+          "uv": [
+            0,
+            11,
+            16,
+            12
+          ],
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#cabin_dark",
+          "uv": [
+            0,
+            11,
+            16,
+            12
+          ],
+          "cullface": "west"
+        },
+        "east": {
+          "texture": "#cabin_dark",
+          "uv": [
+            0,
+            11,
+            16,
+            12
+          ],
+          "cullface": "east"
+        }
+      }
+    }
+  ]
+}
