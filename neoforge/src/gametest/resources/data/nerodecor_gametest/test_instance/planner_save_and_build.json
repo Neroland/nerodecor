@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "nerodecor_gametest:planner_save_and_build",
+  "environment": "minecraft:default",
+  "structure": "nerodecor_gametest:chroma_arena",
+  "max_ticks": 100
+}

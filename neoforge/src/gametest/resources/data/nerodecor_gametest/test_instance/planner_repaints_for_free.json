@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "nerodecor_gametest:planner_repaints_for_free",
+  "environment": "minecraft:default",
+  "structure": "nerodecor_gametest:chroma_arena",
+  "max_ticks": 100
+}

@@ -1,13 +1,14 @@
 # Recipes
 
 Every block and Chroma tool is craftable from vanilla materials, plus Neroland Core's Nero Alloy for the Hangar Door
-and some furniture, and its Plasma Glass for the Floor Lamp. Nothing is gated: no other mod and no progression step is needed. The Seven Worlds blocks use vanilla
+some furniture and the Room Planner, and its Plasma Glass for the Floor Lamp. Nothing is gated: no other mod and no progression step is needed. The Seven Worlds blocks use vanilla
 stand-ins for each world's rock, so they need no Nerospace install.
 
 - Each recipe unlocks in the recipe book the first time you hold one of its ingredients.
 - Plain tiles and trim make 4 to 8 per craft, so decorating in bulk stays cheap.
 - Each Seven Worlds world has one crafted base block; its other shapes come off the stonecutter one for one.
   The stonecutter also cuts slabs (two per block) and the Ancients shapes.
+- The [Room Planner](Room-Planner.md) lists everything a whole room needs, and sets the blocks for you.
 - Recipe viewers (JEI, EMI) show an information page for the Chroma Hub, Chroma Linker, Paint Gun and Scene
   Chip. The legacy neon items are hidden there. Neither viewer is on Minecraft 26.4 yet.
 
@@ -211,3 +212,4 @@ The Chroma Cube (4 glass around 1 glowstone dust makes 4) and the Paint Gun keep
 | Chroma Linker | 1 | Crafting: 1 Amethyst Shard, 1 Iron Ingot, 1 Redstone |
 | Scene Chip | 2 | Crafting: 2 Gold Nugget, 2 Iron Nugget, 1 Quartz, 1 Redstone |
 | Paint Gun | 1 | Crafting: 1 Iron Ingot, 1 Glass Bottle, 1 Stick |
+| Room Planner | 1 | Crafting: 2 Nero Alloy Ingot, 1 Glass Pane, 2 Paper, 1 Redstone |

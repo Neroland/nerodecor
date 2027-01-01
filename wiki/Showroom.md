@@ -12,9 +12,10 @@ creative worlds, screenshots and modpack previews.
 | `/nerodecor gallery` | Builds the showroom 3 blocks east and 3 blocks south of you |
 | `/nerodecor gallery clear` | Removes the last showroom built in this dimension since the server started. With none remembered it refuses and changes nothing |
 | `/nerodecor gallery grid` | Builds the block grid 3 blocks east and 3 blocks south of you |
+| `/nerodecor gallery rooms` | Builds the eight [ready-made rooms](Room-Planner.md) in a row. `/nerodecor gallery clear` removes them |
 | `/nerodecor gallery grid clear` | Removes the last grid built in this dimension since the server started. With none remembered it refuses and changes nothing |
 
-All four need **operator rights** (permission level 2); creative mode alone is not enough, because the
+All of them need **operator rights** (permission level 2); creative mode alone is not enough, because the
 showroom replaces a large box of blocks and removes any Chroma hub network whose hub stood in that box,
 whoever owns it. `clear` reports how many blocks and hub networks it removed. To build somewhere exact, run it
 positioned: `/execute positioned 100 64 200 run nerodecor gallery`.

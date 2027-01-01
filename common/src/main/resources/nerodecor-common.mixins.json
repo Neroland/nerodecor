@@ -4,7 +4,9 @@
   "package": "za.co.neroland.nerodecor.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [],
-  "client": [],
+  "client": [
+    "client.LevelRendererMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   }

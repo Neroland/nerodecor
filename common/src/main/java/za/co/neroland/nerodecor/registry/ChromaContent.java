@@ -126,6 +126,7 @@ public final class ChromaContent {
                 key -> new PaintGunItem(new Item.Properties().setId(key).stacksTo(1)));
         SCENE_CHIP_ITEM = ModItems.ITEMS.register("scene_chip",
                 key -> new SceneChipItem(new Item.Properties().setId(key).stacksTo(16)));
+        za.co.neroland.nerodecor.planner.PlannerContent.initItems();
         for (RegistryEntry<Block> shim : DecorBlocks.NEON_SHIMS) {
             NEON_SHIM_ITEMS.add(ModItems.ITEMS.register(shim.id().getPath(),
                     key -> new NeonShimItem(shim.get(), new Item.Properties().setId(key))));

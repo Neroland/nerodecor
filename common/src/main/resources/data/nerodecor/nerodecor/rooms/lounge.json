@@ -1,0 +1,88 @@
+{
+  "order": 40,
+  "name": "room.nerodecor.lounge",
+  "front": "south",
+  "key": {
+    "A": "minecraft:oak_planks",
+    "B": "nerodecor:panel_nero_alloy[color=blue]",
+    "C": "minecraft:gray_concrete",
+    "D": "nerodecor:sofa[color=blue,facing=south,shape=inner_left]",
+    "E": "nerodecor:sofa[color=blue,facing=south]",
+    "F": "nerodecor:sofa[color=blue,facing=south,shape=inner_right]",
+    "G": "nerodecor:sofa[color=blue,facing=east]",
+    "H": "nerodecor:rug[color=light_blue,east=true,south=true]",
+    "I": "nerodecor:rug[color=light_blue,east=true,west=true]",
+    "J": "nerodecor:rug[color=light_blue,south=true,west=true]",
+    "K": "nerodecor:sofa[color=blue,facing=west]",
+    "L": "nerodecor:rug[color=light_blue,north=true,south=true]",
+    "M": "nerodecor:low_table[color=white,east=true]",
+    "N": "nerodecor:low_table[color=white,east=true,west=true]",
+    "O": "nerodecor:low_table[color=white,west=true]",
+    "P": "nerodecor:floor_lamp",
+    "Q": "nerodecor:rug[color=light_blue,east=true,north=true]",
+    "R": "nerodecor:rug[color=light_blue,north=true,west=true]",
+    "S": "nerodecor:planter[plant=3]",
+    "T": "minecraft:light_gray_concrete",
+    "U": "nerodecor:viewport_frame[east=true,up=true]",
+    "V": "nerodecor:viewport_frame[east=true,up=true,west=true]",
+    "W": "nerodecor:viewport_frame[up=true,west=true]",
+    "X": "nerodecor:viewport_frame[down=true,east=true]",
+    "Y": "nerodecor:viewport_frame[down=true,east=true,west=true]",
+    "Z": "nerodecor:viewport_frame[down=true,west=true]",
+    "a": "nerodecor:shelf[color=white,facing=east,look=plants]",
+    "b": "nerodecor:shelf[color=white,facing=west,look=models]",
+    "c": "nerodecor:shelf[color=white,facing=east]",
+    "d": "nerodecor:halo_ring",
+    "e": "nerodecor:shelf[color=white,facing=west]",
+    "f": "nerodecor:sconce_bar[facing=east]",
+    "g": "nerodecor:sconce_bar[facing=west]",
+    "h": "minecraft:white_concrete"
+  },
+  "layers": [
+    [
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA"
+    ],
+    [
+      "BCCCCCCCB",
+      "CDEEEEEFC",
+      "CGHIIIJKC",
+      "CGLMNOLKC",
+      "CPQIIIRPC",
+      "CS     SC",
+      "B       B"
+    ],
+    [
+      "BTUVVVWTB",
+      "T       T",
+      "T       T",
+      "T       T",
+      "T       T",
+      "T       T",
+      "B       B"
+    ],
+    [
+      "BTXYYYZTB",
+      "T       T",
+      "Ta     bT",
+      "Tc  d  eT",
+      "T       T",
+      "Tf     gT",
+      "B       B"
+    ],
+    [
+      "BhhhhhhhB",
+      "hhhhhhhhh",
+      "hhhhhhhhh",
+      "hhhhhhhhh",
+      "hhhhhhhhh",
+      "hhhhhhhhh",
+      "BBBBBBBBB"
+    ]
+  ]
+}

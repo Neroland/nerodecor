@@ -64,6 +64,7 @@ public final class NeroDecorGameTests {
         RecipeGameTests.register(FUNCTIONS); // Stage 6 (recipes + unlocks)
         ShowroomGameTests.register(FUNCTIONS); // Stage 9 (showroom)
         FurnitureGameTests.register(FUNCTIONS);
+        PlannerGameTests.register(FUNCTIONS);
     }
 
     public NeroDecorGameTests(IEventBus modEventBus) {

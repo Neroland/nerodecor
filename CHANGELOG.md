@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.19.0] - 2027-01-01
+
+### Added
+
+- **Room Planner**, a tool that saves a room and builds it again somewhere else.
+  - Mark two corners and give the room a name. Save everything, or only the furniture.
+  - A see-through room shows where it will stand. Turn it and move it until it fits.
+  - It lists the materials and sets the blocks from your inventory. Paint is free, and it never breaks a block.
+  - Use it on a finished room and it puts back what is missing.
+- **Eight ready-made rooms**: Galley, Mess Room, Bedroom, Lounge, Crew Cabin, Captain's Cabin, Lab and Washroom.
+- **Share codes**: send a room to a friend as a line of text, also to another server or Minecraft version.
+- Data packs can add rooms. The wiki page Room Planner explains the files.
+- Two quests in the Architect chapter: Move Right In, and Same Again, Please.
+- Server settings: `planner.enabled`, `planner.maxRoomSide` and `planner.blocksPerSecond`.
+- `/nerodecor gallery rooms` builds the eight rooms in a row.
+
 ## [0.18.0] - 2027-01-01
 
 ### Added

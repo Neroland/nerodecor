@@ -620,6 +620,52 @@ LANG_HEAD = [
     ("black", "Black"), ("red", "Red"), ("orange", "Orange"), ("yellow", "Yellow"), ("lime", "Lime"),
     ("green", "Green"), ("cyan", "Cyan"), ("light_blue", "Light Blue"), ("blue", "Blue"),
     ("purple", "Purple"), ("magenta", "Magenta"), ("pink", "Pink"), ("brown", "Brown"))] + COLONY_LANG + DEMO_LANG
+# The eight ready-made rooms of the Room Planner (data/nerodecor/nerodecor/rooms, written by tools/gen_rooms.py). Every other
+# text of the planner is in tools/planner_lang.py.
+ROOM_LANG = [("room.%s.%s" % (NS, k), v) for k, v in (
+    ("galley", "Galley"), ("mess_room", "Mess Room"), ("bedroom", "Bedroom"), ("lounge", "Lounge"),
+    ("crew_cabin", "Crew Cabin"), ("captains_cabin", "Captain's Cabin"), ("lab", "Lab"), ("washroom", "Washroom"))]
+
+# What the Room Planner's "Furniture only" leaves out and always keeps (planner/RoomRules.furniture). Without a tag it drops full
+# cubes, doors, glass and panes and keeps everything else, so these lists name only the exceptions.
+ROOM_TAGS = {
+    "room_shell": ["#minecraft:slabs", "#minecraft:walls", "minecraft:dirt_path", "minecraft:farmland"] + [
+        "%s:%s" % (NS, n) for n in (
+            "airlock_frame", "ancient_pillar", "arch_lintel", "canopy_glass", "catwalk", "ceiling_coffer",
+            "circuit_plating_slab", "deck_sign", "edge_trim", "floor_arrow", "floor_grate", "floor_grate_slab",
+            "floor_tile", "floor_tile_slab", "glass_cyan_slab", "glass_light_blue_slab", "glass_plasma_glass_slab",
+            "holo_grid_floor_slab", "hull_nero_alloy_slab", "hull_nero_alloy_wall", "hull_starsteel_slab",
+            "hull_starsteel_wall", "hull_void_crystal_slab", "hull_void_crystal_wall", "iris_hatch", "light_pane",
+            "louvre_vent", "lumen_panel_slab", "panel_nero_alloy_slab", "panel_starsteel_slab",
+            "panel_void_crystal_slab", "porthole", "pressure_trapdoor", "shutter", "smart_glass",
+            "starsteel_pillar", "strut", "truss_beam", "viewport_frame")],
+    "room_furniture": ["#minecraft:beds", "minecraft:bookshelf", "minecraft:cartography_table", "minecraft:composter",
+                       "minecraft:crafting_table", "minecraft:fletching_table", "minecraft:loom",
+                       "minecraft:note_block", "minecraft:smithing_table"] + [
+        "%s:%s" % (NS, n) for n in (
+            "bed", "bedside_table", "chroma_hub", "command_console", "crew_bunk", "crew_fridge", "curtain",
+            "dining_chair", "dining_table", "drive_rack", "floor_lamp", "folding_table", "fume_hood", "glassware",
+            "halo_ring", "holo_plinth", "holo_projector", "holo_table", "keyboard_shelf", "kitchen_counter",
+            "lab_bench", "lab_stool", "locker", "low_table", "microscope", "operator_chair", "overhead_locker",
+            "picture", "planter", "rug", "sample_fridge", "sconce_bar", "server_rack", "shelf", "shower", "sofa",
+            "specimen_tank", "tableware", "toilet", "wall_cupboard", "wardrobe", "wash_unit", "whiteboard",
+            "world_globe")],
+}
+
+
+def planner_lang():
+    """The Room Planner's texts: PLANNER_LANG in tools/planner_lang.py."""
+    import importlib.util
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "planner_lang.py")
+    if not os.path.isfile(path):
+        return {}
+    sys.dont_write_bytecode = True
+    spec = importlib.util.spec_from_file_location("planner_lang", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return dict(module.PLANNER_LANG)
+
+
 QUEST_LANG = [
     ("chapter.nerodecor.architect.title",
      "Architect"),
@@ -667,6 +713,14 @@ QUEST_LANG = [
      "Master Architect"),
     ("quest.nerodecor.architect.master_architect.desc",
      "Power, void and garden: you have built with every family NeroDecor has to offer. Whatever stands on your land now, it was designed."),
+    ("quest.nerodecor.architect.room_furnished.title",
+     "Move Right In"),
+    ("quest.nerodecor.architect.room_furnished.desc",
+     "Pick one of the ready-made rooms on a Room Planner, set it down and bring what it asks for. It is done when the last block stands."),
+    ("quest.nerodecor.architect.room_rebuilt.title",
+     "Same Again, Please"),
+    ("quest.nerodecor.architect.room_rebuilt.desc",
+     "Save a room of your own with the Room Planner, or take one from a share code, and build it again somewhere else."),
 ]
 mineable = []
 decor_tags = {}     # family -> [block ids]
@@ -1365,6 +1419,8 @@ def main():
     # Extra block tags from the collection modules (Block.tags; chroma=True -> #nerodecor:chroma_capable).
     block_tags = {t: list(ids) for t, ids in COLLECTIONS["tags"].items()}
     # #nerodecor:chroma_capable also takes every paintable SPEC family and the Luminous collection.
+    for tag, ids in ROOM_TAGS.items():
+        block_tags["%s:%s" % (NS, tag)] = list(ids)
     block_tags.setdefault(CHROMA_TAG, [])
     block_tags[CHROMA_TAG] = ["#neroland:decor/%s" % f for f in CHROMA_FAMILIES] + sorted(block_tags[CHROMA_TAG])
 
@@ -1398,7 +1454,10 @@ def main():
         files["data/neroland/tags/item/highlight/%s.json" % cat] = {"replace": False, "values": sorted(set(ids))}
 
     # lang
-    files[LANG_FILE] = dict(LANG_HEAD + sorted(lang.items()))
+    texts = dict(ROOM_LANG)
+    texts.update(planner_lang())
+    texts.update(lang)
+    files[LANG_FILE] = dict(LANG_HEAD + sorted(texts.items()))
 
     out = {rel: render(rel, obj) for rel, obj in files.items()}
     if "--check" in sys.argv[1:]:

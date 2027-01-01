@@ -18,6 +18,7 @@ Items (item-only art, declared through the runner's ITEMS / ITEM_TEXTURES hook, 
 textures land in textures/item/chroma_core/<tid>.png):
   chroma_linker  handheld wand: ring antenna cradling a plasma node
   scene_chip     data chip; layer1 = the scene-colour stripe (near-white, tint index 1)
+  room_planner   drawing tablet with a room's floor plan on its screen, and a pen
   paint_gun      spray tool; layer1 = the paint canister (near-white, tint index 1)
 """
 import math
@@ -561,10 +562,33 @@ def paint_gun_paint():
     ])
 
 
+def room_planner():
+    """A drawing tablet: a floor plan in light lines on a plasma screen, and a steel pen laid over its corner."""
+    return _sprite([
+        "................",
+        ".oooooooooooo...",
+        "oghhhhhhhhhhbo..",
+        "ohqqqqqqqqqqdo..",
+        "ohq54444444qdo..",
+        "ohq4qq4qqq4qdo..",
+        "ohq4qq4qpq4qdo..",
+        "ohq4qqqqpq4qdo..",
+        "ohq4444qqq4qoWo.",
+        "ohq4qqqqqq4oWSwo",
+        "ohq4qqqq44oWSwo.",
+        "ohqqqqqqqoWSwo..",
+        "ohbbPbbboCSwo...",
+        "obddddddocCo....",
+        ".ooooooooooo....",
+        "................",
+    ])
+
+
 ITEM_TEXTURES = {
     "chroma_linker": chroma_linker,
     "scene_chip": scene_chip,
     "scene_chip_stripe": scene_chip_stripe,
+    "room_planner": room_planner,
     "paint_gun": paint_gun,
     "paint_gun_paint": paint_gun_paint,
 }
@@ -578,6 +602,7 @@ _SCENE_TINT = {"type": "minecraft:dye", "default": (0xFF000000 | (PLASMA[2][0] <
 ITEMS = [
     Item("chroma_linker", ["chroma_linker"], parent="minecraft:item/handheld", name="Chroma Linker"),
     Item("scene_chip", ["scene_chip", "scene_chip_stripe"], tints=[_WHITE, _SCENE_TINT], name="Scene Chip"),
+    Item("room_planner", ["room_planner"], name="Room Planner"),
     Item("paint_gun", ["paint_gun", "paint_gun_paint"], parent="minecraft:item/handheld",
          tints=[_WHITE, {"type": "%s:decor_color" % NS}], name="Paint Gun"),
 ]
@@ -600,6 +625,9 @@ for _it in ITEMS:
     if _it.id == "chroma_linker":
         _it.recipe = shaped("chroma_linker", 1, [" A", " R", "I "], A="minecraft:amethyst_shard",
                             I="minecraft:iron_ingot", R="minecraft:redstone")
+    elif _it.id == "room_planner":
+        _it.recipe = shaped("room_planner", 1, ["NGN", "PRP"], N="nerolandcore:nero_alloy_ingot",
+                            G="minecraft:glass_pane", P="minecraft:paper", R="minecraft:redstone")
     elif _it.id == "scene_chip":
         _it.recipe = shaped("scene_chip", 2, ["GRG", "NQN"], G="minecraft:gold_nugget", N="minecraft:iron_nugget",
                             Q="minecraft:quartz", R="minecraft:redstone")

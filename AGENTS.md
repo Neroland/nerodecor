@@ -14,7 +14,20 @@
   wired through each loader entry point.
 - Mod id: **`nerodecor`** (matches the registry namespace + every loader manifest). Package root:
   `za.co.neroland.nerodecor`. Author: **Neroland**.
-- Version: **0.18.0** (`mod_version` in `gradle.properties` is the source of truth).
+- Version: **0.19.0** (`mod_version` in `gradle.properties` is the source of truth).
+- **Room Planner (0.19.0).** `planner/` over Core's `plan/` API (`Plan`, `Placement`, `PlanCode`, `PlanBlocks`): use it, never copy
+  it. The server decides everything. A planner keeps blocks, a name, marks and a spot on the item, never a player. Building
+  takes from the builder's own inventory, asks protection for every block, never breaks one and never loads a chunk; paint is
+  free. Pure rules are in `RoomRules`; settings are `PlannerConfig` (`planner.*`).
+  - Rooms are data: `data/<namespace>/nerodecor/rooms/<id>.json` with `order`, `name` (key or text), `front`, `key` (one character to
+    `id[prop=value]`) and `layers` (bottom up, rows north to south, characters west to east, space = nothing). Only the first
+    half of a two-block piece is written. The eight shipped ones come from `tools/gen_rooms.py` (`--check`): edit the Python, never the
+    JSON. It checks states, support, light and that every piece can be reached. `--materials` prints the lists for the wiki.
+  - Texts are in `tools/planner_lang.py` (room names and quests in `tools/gen_resources.py`, which merges all of it). `ROOM_TAGS` there
+    writes `#nerodecor:room_shell` and `#nerodecor:room_furniture`, the exceptions of "Furniture only". Put a new block there when
+    the rule (full cubes, glass, panes and doors go) gets it wrong.
+  - The gates `first_room_furnished` and `first_room_rebuilt` are records, never read for access. Their quests are never a
+    prerequisite, because a server can turn the planner off.
 - **Furniture (0.18.0).** `registry/collections/FurnitureBlocks` and `content/block/furniture/`: 24 blocks. Joining rules
   (corners, table legs, curtain reach) are pure in `FurnitureRules`. `facing` is the side the front looks at. Only the Wall
   Cupboard, Overhead Locker, Crew Fridge and Wardrobe store items (`FurnitureStorageBlockEntity`, items and an anvil name,

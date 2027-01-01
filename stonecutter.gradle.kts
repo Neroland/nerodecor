@@ -56,6 +56,9 @@ neroland {
             "tools/gen_sounds.py", "tools/gen_collections.py")
 
     // Mechanical renames for older lines, applied after Neroland Core's baseline.
+    // 26.1 moved the level render states into renderer.state.level.
+    rename("26.1", """net\.minecraft\.client\.renderer\.state\.level\.""", "net.minecraft.client.renderer.state.")
+    rename("26.1", """net/minecraft/client/renderer/state/level/""", "net/minecraft/client/renderer/state/")
     rename("1.21", """\bSoundType\.TUFF_BRICKS\b""", "SoundType.TUFF")
     rename("1.21", """\bSoundType\.COPPER_BULB\b""", "SoundType.COPPER")
     rename("1.20.3", """\breturn super\.playerWillDestroy\(""", "super.playerWillDestroy(")

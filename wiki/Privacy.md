@@ -41,6 +41,12 @@ player's data does **not** change it. Don't write personal information on signs.
 **Scene Chips** are items in the world, so they keep their scene names after an erasure; whoever
 holds one can overwrite or destroy it.
 
+## Room Planner
+
+A planner is an item in the world. It keeps the blocks of a room, the name somebody typed, and the corners or the spot that
+were marked. No player is stored on it, and the server keeps no list of rooms or of who built one. A share code holds
+only the blocks and the name.
+
 ## Erasing a player
 
 Chroma is part of Neroland Core's shared erasure (`/neroland data eraseme`, or an operator acting on

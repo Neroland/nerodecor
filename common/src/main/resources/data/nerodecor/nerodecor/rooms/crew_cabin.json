@@ -1,0 +1,70 @@
+{
+  "order": 50,
+  "name": "room.nerodecor.crew_cabin",
+  "front": "south",
+  "key": {
+    "A": "nerodecor:station_tread_plate",
+    "B": "nerodecor:panel_nero_alloy[color=gray]",
+    "C": "minecraft:cyan_terracotta",
+    "D": "nerodecor:wash_unit[color=white,facing=west]",
+    "E": "nerodecor:crew_bunk",
+    "F": "nerodecor:bedside_table[color=white,facing=east]",
+    "G": "nerodecor:folding_table[color=white,facing=west]",
+    "H": "nerodecor:locker[facing=east]",
+    "I": "nerodecor:dining_chair[color=cyan]",
+    "J": "nerodecor:sliding_door",
+    "K": "minecraft:light_gray_concrete",
+    "L": "nerodecor:porthole",
+    "M": "nerodecor:tableware[facing=east,look=mugs]",
+    "N": "nerodecor:picture[facing=west,look=moon_base]",
+    "O": "nerodecor:overhead_locker[color=white,facing=east]",
+    "P": "nerodecor:light_strip[axis=z,face=up]"
+  },
+  "layers": [
+    [
+      "AAAAA",
+      "AAAAA",
+      "AAAAA",
+      "AAAAA",
+      "AAAAA",
+      "AAAAA",
+      "AAAAA"
+    ],
+    [
+      "BCCCB",
+      "C  DC",
+      "CE  C",
+      "CF GC",
+      "CH IC",
+      "C   C",
+      "BCJCB"
+    ],
+    [
+      "BKLKB",
+      "K   K",
+      "KE  K",
+      "KM NK",
+      "KH  K",
+      "K   K",
+      "BK KB"
+    ],
+    [
+      "BKKKB",
+      "KOP K",
+      "KOP K",
+      "K P K",
+      "K P K",
+      "K P K",
+      "BKKKB"
+    ],
+    [
+      "BKKKB",
+      "KKKKK",
+      "KKKKK",
+      "KKKKK",
+      "KKKKK",
+      "KKKKK",
+      "BKKKB"
+    ]
+  ]
+}

@@ -47,7 +47,7 @@ final class ForeignMixinFailure {
      * new mixin; {@code ForeignMixinFailureTest} checks the common ones.
      */
     static final Set<String> OWN_TARGETS = Set.of(
-            "net.minecraft.world.entity.item.ItemEntity");
+            "net.minecraft.client.renderer.LevelRenderer", "net.minecraft.world.entity.item.ItemEntity");
 
     private ForeignMixinFailure() {
     }

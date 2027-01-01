@@ -9,6 +9,8 @@ import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.server.level.ServerPlayer;
 
+import za.co.neroland.nerodecor.planner.PlannerActions;
+import za.co.neroland.nerodecor.planner.PlannerPayloads;
 import za.co.neroland.nerodecor.content.block.holo.net.HoloNet;
 import za.co.neroland.nerodecor.content.block.holo.net.HoloSignEditPayload;
 
@@ -40,7 +42,12 @@ public final class ChromaNet {
             new Clientbound<>(ChromaScenePayloads.SceneState.TYPE, ChromaScenePayloads.SceneState.STREAM_CODEC,
                     p -> ChromaScenePayloads.onClientScene(p.data())),
             new Clientbound<>(ChromaScenePayloads.ZoneMap.TYPE, ChromaScenePayloads.ZoneMap.STREAM_CODEC,
-                    p -> ChromaScenePayloads.onClientZones(p.data())));
+                    p -> ChromaScenePayloads.onClientZones(p.data())),
+            // Room Planner
+            new Clientbound<>(PlannerPayloads.Rooms.TYPE, PlannerPayloads.Rooms.STREAM_CODEC, PlannerPayloads::onRooms),
+            new Clientbound<>(PlannerPayloads.Said.TYPE, PlannerPayloads.Said.STREAM_CODEC, PlannerPayloads::onSaid),
+            new Clientbound<>(PlannerPayloads.Progress.TYPE, PlannerPayloads.Progress.STREAM_CODEC,
+                    PlannerPayloads::onProgress));
 
     private static final List<Serverbound<?>> SERVERBOUND = List.of(
             new Serverbound<>(ChromaPayloads.Ops.TYPE, ChromaPayloads.Ops.STREAM_CODEC,
@@ -50,7 +57,9 @@ public final class ChromaNet {
                     (p, player) -> ChromaHubNet.handle(player, p.data())),
             // Stage 4 (scenes)
             new Serverbound<>(ChromaScenePayloads.SceneEdit.TYPE, ChromaScenePayloads.SceneEdit.STREAM_CODEC,
-                    (p, player) -> ChromaSceneEdits.handle(player, p.data())));
+                    (p, player) -> ChromaSceneEdits.handle(player, p.data())),
+            // Room Planner
+            new Serverbound<>(PlannerPayloads.Action.TYPE, PlannerPayloads.Action.STREAM_CODEC, PlannerActions::handle));
 
     private ChromaNet() {
     }

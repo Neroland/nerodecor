@@ -98,6 +98,7 @@ public final class ChromaSync {
         za.co.neroland.nerodecor.link.NeroDecorLinkModule.serverTick(server); // NeroLink: reach the stores
         // The neon fold's chunk-load swaps run here (outside chunk loading), whether Chroma is enabled or not.
         za.co.neroland.nerodecor.content.NeonFold.drainPending();
+        za.co.neroland.nerodecor.planner.PlannerBuilder.tick(server);
         // Retention (networks and export files) and rate-limit pruning run even when Chroma is disabled.
         za.co.neroland.nerodecor.chroma.server.privacy.ChromaPrivacy.tick(server);
         if (!ChromaConfig.ENABLED.get()) {

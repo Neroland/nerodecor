@@ -35,6 +35,9 @@ public final class NeroDecorCommon {
         za.co.neroland.nerodecor.chroma.server.ChromaNetworks.init();
         za.co.neroland.nerodecor.chroma.net.ChromaSceneSlotsBridge.register(); // Stage 4 scene slots -> hub editor
 
+        // Room Planner: which properties of our blocks are looks a plan keeps.
+        za.co.neroland.nerodecor.planner.PlannerContent.init();
+
         // Nero Mods Demo: the exhibit in Core's demo world. Core's demo worlds exist on Minecraft 26.3 and newer.
         //? if >=26.3
         za.co.neroland.nerodecor.demo.NeroDecorDemoModule.register();

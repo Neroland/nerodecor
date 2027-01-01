@@ -13,6 +13,8 @@ and a lab.
   lockers and whiteboards lose the frame between them.
 - **Two-block pieces** (fridge, wardrobe, lamp, wash unit, shower) need a free block above them.
 
+Short of ideas? The [Room Planner](Room-Planner.md) has eight furnished rooms and builds them for you.
+
 ## Galley and mess room
 
 | Block | What it does | Empty hand |

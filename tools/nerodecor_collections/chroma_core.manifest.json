@@ -9,6 +9,7 @@
     "assets/nerodecor/items/chroma_hub.json": "7f4dc270b5a2f8712e1d90824f61635fad7b2646b642171fc99fdc12db9d51aa",
     "assets/nerodecor/items/chroma_linker.json": "f6e8b09b4019f0a23fcaeb3812f0a200edde4b9e1ab52287ccbd192f0125caa5",
     "assets/nerodecor/items/paint_gun.json": "9be72715e18de2241a8bcd546fa00fa4871b755429cfe5664c32aaa8c3e5f9e1",
+    "assets/nerodecor/items/room_planner.json": "eb60b26cd3252f9eee4faf92c242b1c001663f1f57a28f85671ddfa9b0a333c6",
     "assets/nerodecor/items/scene_chip.json": "0e684d3f46bdac2bf01d574b3c0c479af290cce8324ae7b41cca9e47d09be16e",
     "assets/nerodecor/models/block/chroma_core/chroma_cube_down_f0.json": "084abc6282b1b20bad542332fc9456da78350051a7fc6c3abe73157adbfd8590",
     "assets/nerodecor/models/block/chroma_core/chroma_cube_down_f1.json": "347a319ae4f6903cad2decdb0c408bbc56c0b8a72447eed5920bf5f89b42503a",
@@ -112,6 +113,7 @@
     "assets/nerodecor/models/item/chroma_hub.json": "e6fe9e7dbcce88b0ee8ff69d464ee47fa5659e55d4f188e949035786a12b2dd9",
     "assets/nerodecor/models/item/chroma_linker.json": "60f4914ef71feac8024c9dffa7e4d07557a067f581d437bab6ccfdad83b85958",
     "assets/nerodecor/models/item/paint_gun.json": "bf0a924bad5cc08a011fa4a04c638df270576a8354aa3703ce7ff5c73db6f8ac",
+    "assets/nerodecor/models/item/room_planner.json": "84335459f2528dbcf40b70c2842144bc9241ae31beac0000c96b7e61c57bdf10",
     "assets/nerodecor/models/item/scene_chip.json": "730f7e676b5dad6be69d1019ff9387a067a220489c8a48ceb53fbd7766f9e4b4",
     "assets/nerodecor/textures/block/chroma_core/chroma_cube.png": "c71e69ccb783eec167249d6b0dc1abb5793d332203dd78076f7930be558dbbdd",
     "assets/nerodecor/textures/block/chroma_core/chroma_cube_f0.png": "c71e69ccb783eec167249d6b0dc1abb5793d332203dd78076f7930be558dbbdd",
@@ -175,12 +177,14 @@
     "assets/nerodecor/textures/item/chroma_core/chroma_linker.png": "e3349c14f116884dc4c211c27cd30de8e9ed68c792a37096e140d1482d06ba42",
     "assets/nerodecor/textures/item/chroma_core/paint_gun.png": "e26a03cc54aedaa4c2f60833216cbc00df847ba23f11f137298af3698ec9a9da",
     "assets/nerodecor/textures/item/chroma_core/paint_gun_paint.png": "32b0e48c8eddfce7fc5ac616fef4a7adac739e4b1ef24d113c9a35075fb09e1d",
+    "assets/nerodecor/textures/item/chroma_core/room_planner.png": "560c1f9945b38da4035efccc0838d246fe0b53338df4e09ca879f066e3b13765",
     "assets/nerodecor/textures/item/chroma_core/scene_chip.png": "a2ebb4768ce62ccad2960e1b8b44569753b45f303cf8c029785ff1eea889f253",
     "assets/nerodecor/textures/item/chroma_core/scene_chip_stripe.png": "23074a7543ecce9f46cceffef2c964303ad50013d7d828369d2a76f8c61d78bf",
     "data/nerodecor/loot_table/blocks/chroma_cube.json": "e096dcbab2bd7dd5ca49c9f9bb74c018389eb0a0c4aae60cc2472ea4ec3fa6b6",
     "data/nerodecor/loot_table/blocks/chroma_hub.json": "38576c0eebbeb20c7dca6425bf4caa964e542e4cebdc0fad26d2768480b84abf",
     "data/nerodecor/recipe/chroma_hub.json": "f11057773e78f8abfe48fa93c5476af1069fdcf54a2fd5f014c17af231e461f2",
     "data/nerodecor/recipe/chroma_linker.json": "b2c5a64b798ef16a9707a0779405f157b30901ef8e4e8a73f1b44d5d8f723d0a",
+    "data/nerodecor/recipe/room_planner.json": "8630211c924ed3ecef88339bcc80cfb7e595c73943091556bd713eea6409b539",
     "data/nerodecor/recipe/scene_chip.json": "a304e316e41a0c6085bb44a7a9f3a31046e7f40baffa7dc31d727096a37682e5"
   }
 }

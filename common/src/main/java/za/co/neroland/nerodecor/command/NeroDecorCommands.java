@@ -21,6 +21,7 @@ import net.minecraft.world.level.Level;
 import za.co.neroland.nerodecor.chroma.server.privacy.ChromaPrivacyCommands;
 import za.co.neroland.nerodecor.command.showroom.BlockGrid;
 import za.co.neroland.nerodecor.command.showroom.CameraPresets;
+import za.co.neroland.nerodecor.command.showroom.RoomGallery;
 import za.co.neroland.nerodecor.command.showroom.Showroom;
 import za.co.neroland.nerodecor.command.showroom.ShowroomScenes;
 import za.co.neroland.nerolandcore.command.CommandArguments;
@@ -29,7 +30,8 @@ import za.co.neroland.nerolandcore.command.CommandArguments;
  * Showcase commands. Every {@code /nerodecor gallery} subcommand needs operator permission (level 2): the showroom and
  * the grid replace a large box of blocks without drops and delete any Chroma hub network whose hub stood in it,
  * whoever owns it. {@code /nerodecor gallery} builds the walkable {@link Showroom} (eight staged bays) at a fixed
- * offset from the command position; {@code /nerodecor gallery clear} removes the last one built in this dimension.
+ * offset from the command position; {@code /nerodecor gallery rooms} builds the ready-made rooms in a row
+ * ({@link RoomGallery}); {@code /nerodecor gallery clear} removes the last of both built in this dimension.
  * {@code /nerodecor gallery grid} builds the {@link BlockGrid} catalogue (every visible block, one row per collection,
  * plus paint swatches and a Chroma demo strip) the same way, and {@code gallery grid clear} removes the last grid built
  * in this dimension. Both clears refuse when this dimension has no remembered build (they never fall back to the
@@ -53,6 +55,7 @@ public final class NeroDecorCommands {
                         .requires(operator())
                         .executes(ctx -> showroom(ctx.getSource()))
                         .then(Commands.literal("clear").executes(ctx -> clearShowroom(ctx.getSource())))
+                        .then(Commands.literal("rooms").executes(ctx -> rooms(ctx.getSource())))
                         .then(Commands.literal("grid")
                                 .executes(ctx -> grid(ctx.getSource()))
                                 .then(Commands.literal("clear").executes(ctx -> clearGrid(ctx.getSource())))))
@@ -68,6 +71,8 @@ public final class NeroDecorCommands {
 
     /** Last showroom origin per dimension (this session), so {@code gallery clear} finds it again. */
     private static final Map<ResourceKey<Level>, BlockPos> SHOWROOMS = new HashMap<>();
+    /** Last row of ready-made rooms per dimension (this session), so {@code gallery clear} finds it again. */
+    private static final Map<ResourceKey<Level>, RoomGallery.Layout> ROOMS = new HashMap<>();
     /** Last grid origin per dimension (this session), so {@code gallery grid clear} finds it again. */
     private static final Map<ResourceKey<Level>, BlockPos> GRIDS = new HashMap<>();
 
@@ -127,6 +132,15 @@ public final class NeroDecorCommands {
         }
         ServerLevel level = source.getLevel();
         BlockPos origin = SHOWROOMS.remove(level.dimension());
+        RoomGallery.Layout rooms = ROOMS.remove(level.dimension());
+        if (rooms != null) {
+            Showroom.Cleared gone = Showroom.clearBox(level, rooms.min(), rooms.max());
+            source.sendSuccess(() -> Component.literal("NeroDecor ready-made rooms cleared (" + gone.blocks()
+                    + " blocks)."), false);
+            if (origin == null) {
+                return 1;
+            }
+        }
         if (origin == null) {
             source.sendFailure(Component.literal("No NeroDecor showroom has been built in this dimension since the "
                     + "server started, so there is nothing to clear. Nothing was changed."));
@@ -139,6 +153,37 @@ public final class NeroDecorCommands {
                 + cleared.hubs() + " Chroma hub network(s), " + lo.toShortString() + " to " + hi.toShortString()
                 + ")."), false);
         return 1;
+    }
+
+    private static int rooms(CommandSourceStack source) {
+        if (source.getPlayer() == null) {
+            source.sendFailure(Component.literal("Run this as a player."));
+            return 0;
+        }
+        if (!allowed(source)) {
+            source.sendFailure(Component.literal("The NeroDecor rooms need operator rights."));
+            return 0;
+        }
+        ServerLevel level = source.getLevel();
+        RoomGallery.Layout layout = RoomGallery.layout(level,
+                Showroom.originFor(BlockPos.containing(source.getPosition())));
+        if (layout.rooms().isEmpty()) {
+            source.sendFailure(Component.literal("There are no ready-made rooms; the log says why."));
+            return 0;
+        }
+        if (!RoomGallery.fits(level, layout)) {
+            source.sendFailure(Component.literal("The rooms do not fit inside the build height here."));
+            return 0;
+        }
+        RoomGallery.Result result = RoomGallery.build(level, layout);
+        ROOMS.put(level.dimension(), layout);
+        source.sendSuccess(() -> Component.literal("NeroDecor ready-made rooms built: " + layout.rooms().size()
+                + " rooms, " + result.placed() + " blocks, from " + layout.min().toShortString() + " to "
+                + layout.max().toShortString() + ". /nerodecor gallery clear removes them."), false);
+        for (String error : result.errors()) {
+            source.sendFailure(Component.literal(error));
+        }
+        return result.errors().isEmpty() ? 1 : 0;
     }
 
     private static int grid(CommandSourceStack source) {
