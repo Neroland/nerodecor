@@ -56,6 +56,13 @@ display text that another mod pushes to these blocks: it persists in the world l
 text. Anyone may break or edit the block as the world's protection rules allow. Do not put personal
 information on signs.
 
+### Room Planners
+
+A Room Planner keeps the blocks of a room, the name typed for it, the marked corners and the spot where the room is set
+down, all on the item. It stores **no player**, and the server keeps no record of rooms, builders or share codes. A share code
+holds only the blocks and the name. The two milestones for finishing a room are saved by Neroland Core with its other
+progress of a player, and Core's erasure removes them.
+
 ### Scene Chips
 
 A Scene Chip is an item holding a copy of a scene: its name and colour keyframes, no author. Chips are

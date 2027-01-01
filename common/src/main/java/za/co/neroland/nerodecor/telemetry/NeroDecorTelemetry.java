@@ -25,6 +25,8 @@ import io.sentry.protocol.SentryException;
 import io.sentry.protocol.SentryStackFrame;
 import io.sentry.protocol.SentryStackTrace;
 
+import za.co.neroland.nerolandcore.telemetry.RegistrationKnockOn;
+
 import za.co.neroland.nerodecor.NeroDecorCommon;
 import za.co.neroland.nerodecor.config.NeroDecorConfig;
 import za.co.neroland.nerodecor.platform.Services;
@@ -159,7 +161,8 @@ public final class NeroDecorTelemetry {
         String modVersion = Services.PLATFORM.getModVersion();
         boolean dev = Services.PLATFORM.isDevelopmentEnvironment();
         SentryOptions options = baseOptions(modVersion, dev ? "development" : environmentOf(modVersion));
-        options.setBeforeSend((event, hint) -> ForeignMixinFailure.matches(event) ? null : filterAndScrub(event));
+        options.setBeforeSend((event, hint) -> ForeignMixinFailure.matches(event)
+                || RegistrationKnockOn.matches(event.getThrowable()) ? null : filterAndScrub(event));
         IScopes own = isolatedScopes(options, "nerodecor");
         scopes = own;
         own.configureScope(scope -> {

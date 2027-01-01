@@ -20,16 +20,17 @@ import za.co.neroland.nerodecor.command.showroom.Showroom;
 import za.co.neroland.nerodecor.command.showroom.ShowroomScene;
 import za.co.neroland.nerodecor.command.showroom.ShowroomScenes;
 
-// NeroDecor's exhibit in a Neroland Core Nero Mods Demo world: four open-topped rooms facing the path through the
-// middle of the plot. North: the Chroma room, whose hub anyone may open, and the command bridge. South: the airlock and
-// the colour wall. The first three are bays of /nerodecor gallery. Fixed offsets only, and nothing about the player is
+// NeroDecor's exhibit in a Neroland Core Nero Mods Demo world: six open-topped rooms facing the path through the
+// middle of the plot. North: the Chroma room, whose hub anyone may open, the command bridge and the galley. South: the
+// airlock, the colour wall and the crew quarters. All but the colour wall are bays of /nerodecor gallery. Fixed offsets only, and nothing about the player is
 // read or stored: the hub belongs to a made-up exhibit id.
 public final class NeroDecorDemoModule implements DemoModule {
 
-    private static final DemoFootprint FOOTPRINT = DemoFootprint.of(30, 27);
+    private static final DemoFootprint FOOTPRINT = DemoFootprint.of(45, 27);
 
     private static final int WEST = 1;
     private static final int EAST = 16;
+    private static final int HOME = 31;
     // The first row of each room: back wall of the north pair, open front of the south pair.
     private static final int NORTH = 1;
     private static final int SOUTH = 16;
@@ -74,8 +75,10 @@ public final class NeroDecorDemoModule implements DemoModule {
         surround(ctx);
         room(ctx, "chroma", ShowroomScenes.CHROMA_CORRIDOR, WEST, NORTH, true);
         room(ctx, "bridge", ShowroomScenes.COMMAND_BRIDGE, EAST, NORTH, true);
+        room(ctx, "galley", ShowroomScenes.GALLEY, HOME, NORTH, true);
         room(ctx, "airlock", ShowroomScenes.AIRLOCK, WEST, SOUTH, false);
         room(ctx, "colours", ShowroomScenes.PALETTE, EAST, SOUTH, false);
+        room(ctx, "quarters", ShowroomScenes.CREW_QUARTERS, HOME, SOUTH, false);
     }
 
     // The plot floor around the path in the mod's own plating, and a lit gate at both ends of the path.

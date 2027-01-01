@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "east=false,north=false,south=false,west=false": {
+      "model": "nerodecor:block/furniture_cabin/low_table_0000"
+    },
+    "east=false,north=false,south=false,west=true": {
+      "model": "nerodecor:block/furniture_cabin/low_table_0001"
+    },
+    "east=false,north=false,south=true,west=false": {
+      "model": "nerodecor:block/furniture_cabin/low_table_0010"
+    },
+    "east=false,north=false,south=true,west=true": {
+      "model": "nerodecor:block/furniture_cabin/low_table_0011"
+    },
+    "east=true,north=false,south=false,west=false": {
+      "model": "nerodecor:block/furniture_cabin/low_table_0100"
+    },
+    "east=true,north=false,south=false,west=true": {
+      "model": "nerodecor:block/furniture_cabin/low_table_0101"
+    },
+    "east=true,north=false,south=true,west=false": {
+      "model": "nerodecor:block/furniture_cabin/low_table_0110"
+    },
+    "east=true,north=false,south=true,west=true": {
+      "model": "nerodecor:block/furniture_cabin/low_table_0111"
+    },
+    "east=false,north=true,south=false,west=false": {
+      "model": "nerodecor:block/furniture_cabin/low_table_1000"
+    },
+    "east=false,north=true,south=false,west=true": {
+      "model": "nerodecor:block/furniture_cabin/low_table_1001"
+    },
+    "east=false,north=true,south=true,west=false": {
+      "model": "nerodecor:block/furniture_cabin/low_table_1010"
+    },
+    "east=false,north=true,south=true,west=true": {
+      "model": "nerodecor:block/furniture_cabin/low_table_1011"
+    },
+    "east=true,north=true,south=false,west=false": {
+      "model": "nerodecor:block/furniture_cabin/low_table_1100"
+    },
+    "east=true,north=true,south=false,west=true": {
+      "model": "nerodecor:block/furniture_cabin/low_table_1101"
+    },
+    "east=true,north=true,south=true,west=false": {
+      "model": "nerodecor:block/furniture_cabin/low_table_1110"
+    },
+    "east=true,north=true,south=true,west=true": {
+      "model": "nerodecor:block/furniture_cabin/low_table_1111"
+    }
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "nerodecor:block/furniture_home/rug_field",
+    "rug_edge": "nerodecor:block/furniture_home/rug_edge",
+    "rug_band": "nerodecor:block/furniture_home/rug_band",
+    "rug_field": "nerodecor:block/furniture_home/rug_field"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        1,
+        1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            15,
+            16,
+            16
+          ],
+          "cullface": "north",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rug_edge",
+          "uv": [
+            15,
+            15,
+            16,
+            16
+          ],
+          "cullface": "east",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            15,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            15,
+            1,
+            16
+          ],
+          "cullface": "west",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            15,
+            16,
+            16
+          ],
+          "cullface": "down",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        15
+      ],
+      "to": [
+        16,
+        1,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            15,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            15,
+            1,
+            16
+          ],
+          "cullface": "east",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            15,
+            16,
+            16
+          ],
+          "cullface": "south",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rug_edge",
+          "uv": [
+            15,
+            15,
+            16,
+            16
+          ],
+          "cullface": "west",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            15,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ],
+          "cullface": "down",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        1
+      ],
+      "to": [
+        16,
+        1,
+        2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rug_band",
+          "uv": [
+            0,
+            15,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#rug_band",
+          "uv": [
+            14,
+            15,
+            15,
+            16
+          ],
+          "cullface": "east"
+        },
+        "south": {
+          "texture": "#rug_band",
+          "uv": [
+            0,
+            15,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#rug_band",
+          "uv": [
+            1,
+            15,
+            2,
+            16
+          ],
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#rug_band",
+          "uv": [
+            0,
+            1,
+            16,
+            2
+          ]
+        },
+        "down": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            14,
+            16,
+            15
+          ],
+          "cullface": "down",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        14
+      ],
+      "to": [
+        16,
+        1,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rug_band",
+          "uv": [
+            0,
+            15,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#rug_band",
+          "uv": [
+            1,
+            15,
+            2,
+            16
+          ],
+          "cullface": "east"
+        },
+        "south": {
+          "texture": "#rug_band",
+          "uv": [
+            0,
+            15,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#rug_band",
+          "uv": [
+            14,
+            15,
+            15,
+            16
+          ],
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#rug_band",
+          "uv": [
+            0,
+            14,
+            16,
+            15
+          ]
+        },
+        "down": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            1,
+            16,
+            2
+          ],
+          "cullface": "down",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        2
+      ],
+      "to": [
+        16,
+        1,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            15,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rug_edge",
+          "uv": [
+            2,
+            15,
+            14,
+            16
+          ],
+          "cullface": "east",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            15,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rug_edge",
+          "uv": [
+            2,
+            15,
+            14,
+            16
+          ],
+          "cullface": "west",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rug_field",
+          "uv": [
+            0,
+            2,
+            16,
+            14
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rug_edge",
+          "uv": [
+            0,
+            2,
+            16,
+            14
+          ],
+          "cullface": "down",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

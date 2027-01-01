@@ -1,0 +1,304 @@
+{
+  "variants": {
+    "facing=north,look=drawers,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_drawers"
+    },
+    "facing=north,look=drawers,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner"
+    },
+    "facing=north,look=drawers,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 90
+    },
+    "facing=north,look=drawers,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer"
+    },
+    "facing=north,look=drawers,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 90
+    },
+    "facing=north,look=cupboard,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_cupboard"
+    },
+    "facing=north,look=cupboard,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner"
+    },
+    "facing=north,look=cupboard,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 90
+    },
+    "facing=north,look=cupboard,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer"
+    },
+    "facing=north,look=cupboard,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 90
+    },
+    "facing=north,look=sink,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_sink"
+    },
+    "facing=north,look=sink,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner"
+    },
+    "facing=north,look=sink,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 90
+    },
+    "facing=north,look=sink,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer"
+    },
+    "facing=north,look=sink,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 90
+    },
+    "facing=north,look=shelf,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_shelf"
+    },
+    "facing=north,look=shelf,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner"
+    },
+    "facing=north,look=shelf,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 90
+    },
+    "facing=north,look=shelf,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer"
+    },
+    "facing=north,look=shelf,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 90
+    },
+    "facing=east,look=drawers,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_drawers",
+      "y": 90
+    },
+    "facing=east,look=drawers,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 90
+    },
+    "facing=east,look=drawers,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 180
+    },
+    "facing=east,look=drawers,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 90
+    },
+    "facing=east,look=drawers,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 180
+    },
+    "facing=east,look=cupboard,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_cupboard",
+      "y": 90
+    },
+    "facing=east,look=cupboard,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 90
+    },
+    "facing=east,look=cupboard,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 180
+    },
+    "facing=east,look=cupboard,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 90
+    },
+    "facing=east,look=cupboard,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 180
+    },
+    "facing=east,look=sink,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_sink",
+      "y": 90
+    },
+    "facing=east,look=sink,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 90
+    },
+    "facing=east,look=sink,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 180
+    },
+    "facing=east,look=sink,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 90
+    },
+    "facing=east,look=sink,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 180
+    },
+    "facing=east,look=shelf,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_shelf",
+      "y": 90
+    },
+    "facing=east,look=shelf,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 90
+    },
+    "facing=east,look=shelf,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 180
+    },
+    "facing=east,look=shelf,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 90
+    },
+    "facing=east,look=shelf,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 180
+    },
+    "facing=south,look=drawers,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_drawers",
+      "y": 180
+    },
+    "facing=south,look=drawers,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 180
+    },
+    "facing=south,look=drawers,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 270
+    },
+    "facing=south,look=drawers,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 180
+    },
+    "facing=south,look=drawers,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 270
+    },
+    "facing=south,look=cupboard,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_cupboard",
+      "y": 180
+    },
+    "facing=south,look=cupboard,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 180
+    },
+    "facing=south,look=cupboard,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 270
+    },
+    "facing=south,look=cupboard,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 180
+    },
+    "facing=south,look=cupboard,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 270
+    },
+    "facing=south,look=sink,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_sink",
+      "y": 180
+    },
+    "facing=south,look=sink,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 180
+    },
+    "facing=south,look=sink,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 270
+    },
+    "facing=south,look=sink,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 180
+    },
+    "facing=south,look=sink,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 270
+    },
+    "facing=south,look=shelf,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_shelf",
+      "y": 180
+    },
+    "facing=south,look=shelf,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 180
+    },
+    "facing=south,look=shelf,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 270
+    },
+    "facing=south,look=shelf,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 180
+    },
+    "facing=south,look=shelf,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 270
+    },
+    "facing=west,look=drawers,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_drawers",
+      "y": 270
+    },
+    "facing=west,look=drawers,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 270
+    },
+    "facing=west,look=drawers,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner"
+    },
+    "facing=west,look=drawers,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 270
+    },
+    "facing=west,look=drawers,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer"
+    },
+    "facing=west,look=cupboard,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_cupboard",
+      "y": 270
+    },
+    "facing=west,look=cupboard,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 270
+    },
+    "facing=west,look=cupboard,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner"
+    },
+    "facing=west,look=cupboard,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 270
+    },
+    "facing=west,look=cupboard,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer"
+    },
+    "facing=west,look=sink,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_sink",
+      "y": 270
+    },
+    "facing=west,look=sink,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 270
+    },
+    "facing=west,look=sink,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner"
+    },
+    "facing=west,look=sink,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 270
+    },
+    "facing=west,look=sink,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer"
+    },
+    "facing=west,look=shelf,shape=straight": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_shelf",
+      "y": 270
+    },
+    "facing=west,look=shelf,shape=inner_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner",
+      "y": 270
+    },
+    "facing=west,look=shelf,shape=inner_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_inner"
+    },
+    "facing=west,look=shelf,shape=outer_left": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer",
+      "y": 270
+    },
+    "facing=west,look=shelf,shape=outer_right": {
+      "model": "nerodecor:block/furniture_home/kitchen_counter_outer"
+    }
+  }
+}

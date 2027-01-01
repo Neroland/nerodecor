@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    " AI"
+  ],
+  "key": {
+    "A": "nerolandcore:nero_alloy_ingot",
+    "I": "minecraft:iron_ingot",
+    "S": "minecraft:smooth_stone_slab"
+  },
+  "result": {
+    "id": "nerodecor:folding_table",
+    "count": 1
+  }
+}

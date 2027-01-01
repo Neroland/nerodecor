@@ -56,6 +56,16 @@
       "quest": "nerodecor:architect/master_architect",
       "x": 8,
       "y": 3
+    },
+    {
+      "quest": "nerodecor:architect/room_furnished",
+      "x": 2,
+      "y": 5
+    },
+    {
+      "quest": "nerodecor:architect/room_rebuilt",
+      "x": 4,
+      "y": 6
     }
   ]
 }

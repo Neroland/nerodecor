@@ -2,21 +2,44 @@
 
 > NeroDecor is published on CurseForge and GitHub only. Do not reference or link any other mod host.
 
-> This and `CLAUDE.md` are kept identical; update both together.
+> This and `AGENTS.md` are kept identical; update both together.
 
 ## The mod
 
 - **NeroDecor** — part of the Neroland sci-fi Minecraft mod ecosystem, built on **Neroland Core**.
   A sci-fi decoration mod: paintable hull, panels and glass, the Luminous collection, and since 0.8.0
-  "Chroma" ten more collections (165 registered blocks of a 200 cap, 12 of them hidden neon shims dropped
+  "Chroma" ten more collections, since 0.18.0 furniture (189 registered blocks of a 200 cap, 12 of them hidden neon shims dropped
   in 0.9.0) lit by the Chroma system (hubs that colour and animate linked blocks), 11 block entity types
   (doors, holograms, wall screens, the hub) and a seat entity. Shared content lives under `common/` and is
   wired through each loader entry point.
 - Mod id: **`nerodecor`** (matches the registry namespace + every loader manifest). Package root:
   `za.co.neroland.nerodecor`. Author: **Neroland**.
-- Version: **0.17.0** (`mod_version` in `gradle.properties` is the source of truth).
+- Version: **0.18.0** (`mod_version` in `gradle.properties` is the source of truth).
+- **Room Planner (0.18.0).** `planner/` over Core's `plan/` API (`Plan`, `Placement`, `PlanCode`, `PlanBlocks`): use it, never copy
+  it. The server decides everything. A planner keeps blocks, a name, marks and a spot on the item, never a player. Building
+  takes from the builder's own inventory, asks protection for every block, never breaks one and never loads a chunk; paint is
+  free. Pure rules are in `RoomRules`; settings are `PlannerConfig` (`planner.*`).
+  - Rooms are data: `data/<namespace>/nerodecor/rooms/<id>.json` with `order`, `name` (key or text), `front`, `key` (one character to
+    `id[prop=value]`) and `layers` (bottom up, rows north to south, characters west to east, space = nothing). Only the first
+    half of a two-block piece is written. The eight shipped ones come from `tools/gen_rooms.py` (`--check`): edit the Python, never the
+    JSON. It checks states, support, light and that every piece can be reached. `--materials` prints the lists for the wiki.
+  - Texts are in `tools/planner_lang.py` (room names and quests in `tools/gen_resources.py`, which merges all of it). `ROOM_TAGS` there
+    writes `#nerodecor:room_shell` and `#nerodecor:room_furniture`, the exceptions of "Furniture only". Put a new block there when
+    the rule (full cubes, glass, panes and doors go) gets it wrong.
+  - After a change here run `./gradlew :fabric:26.4.1:testPlanner` (opens the game; local only): `PlannerClientGameTest` plays the
+    planner with real clicks and keys and fails on a wrong outcome. `-Ppictures` also writes `wiki/images/room-*.png`
+    (`-Ppictures=only` skips the play). Look at every picture, and save them as palette PNGs under 500 KB.
+  - The gates `first_room_furnished` and `first_room_rebuilt` are records, never read for access. Their quests are never a
+    prerequisite, because a server can turn the planner off.
+- **Furniture (0.18.0).** `registry/collections/FurnitureBlocks` and `content/block/furniture/`: 24 blocks. Joining rules
+  (corners, table legs, curtain reach) are pure in `FurnitureRules`. `facing` is the side the front looks at. Only the Wall
+  Cupboard, Overhead Locker, Crew Fridge and Wardrobe store items (`FurnitureStorageBlockEntity`, items and an anvil name,
+  never a player). `DecorBedBlock` is a vanilla `BedBlock` without a block entity, drawn from its model; the Crew Bunk is one
+  too. A block has one tint, so it is paintable or Chroma capable, never both (the Floor Lamp is Chroma only). Models and
+  textures come from `tools/nerodecor_collections/furniture_home.py` and `furniture_cabin.py`. The GameTests are
+  `FurnitureGameTests`.
 - **Demo exhibit (0.16.0).** `demo/NeroDecorDemoModule` is the plot in Neroland Core's Nero Mods Demo world (26.3 and
-  newer): three gallery bays plus `ShowroomScenes.PALETTE`, built open-topped by `Showroom.buildExhibit`. Its Chroma Hub
+  newer): five gallery bays plus `ShowroomScenes.PALETTE`, built open-topped by `Showroom.buildExhibit`. Its Chroma Hub
   belongs to `HubNetwork.EXHIBIT_OWNER`, a made-up id: everyone gets the admin role and no player is stored. Strings are
   `DEMO_LANG` in `tools/gen_resources.py`; shots are `fabric/src/gallery/resources/demo_shots.json`
   (`:fabric:26.4.1:captureDemo`, images in `art/demo/`); wiki `Demo-World.md`.
@@ -32,7 +55,7 @@
   screen or globe. Needs NeroColonies 1.0.0 or later; no new block or item, nothing stored, no Java or manifest
   dependency on NeroColonies.
 - Targets **MC 1.20 through 26.4.1** (`mc_versions`) on **NeoForge (1.20.2+), MinecraftForge/Forge (all but 1.20.5, which
-  Forge has no release for), and Fabric** → **60 cells**. Requires Neroland Core 1.39.2
+  Forge has no release for), and Fabric** → **60 cells**. Requires Neroland Core 1.42.0
   (`nerolandcore_version`). Source is written for 26.x; older lines use `//?` blocks and
   the `legacyRenames` list in `stonecutter.gradle.kts`. **Java 25** for 26.x, **Java 21** for 1.20.5-1.21.x, **Java 17** for 1.20-1.20.4. Mappings =
   official Mojang names (26.x ships de-obfuscated; 1.21.x Fabric uses Loom's Mojang mappings; no Parchment).
@@ -84,7 +107,7 @@
   `client/render/bhc/BhcRenderer` (one BE-renderer shim across 1.21.1-26.3), `client/screen/chroma/` (hub
   editor screen + 3D viewport), `client/ctm/` (legacy CTM solver, unit-tested, not bound).
 - `command/` — `/nerodecor gallery` (showroom), `gallery grid` (collection catalogue), `capture goto`;
-  `command/showroom/` holds the showroom builder (`Showroom`), the eight bays as plan-view data (`ShowroomScenes`),
+  `command/showroom/` holds the showroom builder (`Showroom`), the eleven bays as plan-view data (`ShowroomScenes`),
   the registry-driven block grid (`BlockGrid`) and the camera presets (`CameraPresets`). `client/capture/` is the
   client-only `/nerodecor capture` command (screenshots from the presets), registered per loader.
 - `compat/` — `ViewerInfo` + JEI/EMI plugins (only on the 26.1.2, 26.2 and 26.3 cells; omitted on every cell without the APIs, 26.4 included).
@@ -108,7 +131,7 @@
   `capture grid 2`, then every Chroma Hub tab: `./gradlew :fabric:26.3:runClientGameTest` (opens a game
   window). Shots land in `fabric/versions/26.3/build/run/clientGameTest/screenshots` (with `showcase-report.txt`)
   and are copied to `tools/nerodecor_collections/.preview/screens/` (gitignored).
-- **Showroom.** `/nerodecor gallery` (creative or op) builds eight bays in a fixed 97 x 13 footprint 3 blocks
+- **Showroom.** `/nerodecor gallery` (creative or op) builds eleven bays in a fixed 133 x 13 footprint 3 blocks
   east/south of the command position, clearing it first; `gallery clear` removes it. Bay layouts are data in
   `command/showroom/ShowroomScenes.java`; the `showroom_builds` GameTest rejects any unknown id/property/value.
   `/nerodecor gallery grid` builds every visible block, one row per collection (`BlockGrid`); a new block needs a

@@ -1,0 +1,244 @@
+{
+  "variants": {
+    "facing=north,left=false,look=formulas,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_00"
+    },
+    "facing=north,left=false,look=formulas,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_01"
+    },
+    "facing=north,left=true,look=formulas,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_10"
+    },
+    "facing=north,left=true,look=formulas,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_11"
+    },
+    "facing=north,left=false,look=star_map,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_00"
+    },
+    "facing=north,left=false,look=star_map,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_01"
+    },
+    "facing=north,left=true,look=star_map,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_10"
+    },
+    "facing=north,left=true,look=star_map,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_11"
+    },
+    "facing=north,left=false,look=rocket,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_00"
+    },
+    "facing=north,left=false,look=rocket,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_01"
+    },
+    "facing=north,left=true,look=rocket,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_10"
+    },
+    "facing=north,left=true,look=rocket,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_11"
+    },
+    "facing=north,left=false,look=blank,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_00"
+    },
+    "facing=north,left=false,look=blank,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_01"
+    },
+    "facing=north,left=true,look=blank,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_10"
+    },
+    "facing=north,left=true,look=blank,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_11"
+    },
+    "facing=east,left=false,look=formulas,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_00",
+      "y": 90
+    },
+    "facing=east,left=false,look=formulas,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_01",
+      "y": 90
+    },
+    "facing=east,left=true,look=formulas,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_10",
+      "y": 90
+    },
+    "facing=east,left=true,look=formulas,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_11",
+      "y": 90
+    },
+    "facing=east,left=false,look=star_map,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_00",
+      "y": 90
+    },
+    "facing=east,left=false,look=star_map,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_01",
+      "y": 90
+    },
+    "facing=east,left=true,look=star_map,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_10",
+      "y": 90
+    },
+    "facing=east,left=true,look=star_map,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_11",
+      "y": 90
+    },
+    "facing=east,left=false,look=rocket,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_00",
+      "y": 90
+    },
+    "facing=east,left=false,look=rocket,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_01",
+      "y": 90
+    },
+    "facing=east,left=true,look=rocket,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_10",
+      "y": 90
+    },
+    "facing=east,left=true,look=rocket,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_11",
+      "y": 90
+    },
+    "facing=east,left=false,look=blank,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_00",
+      "y": 90
+    },
+    "facing=east,left=false,look=blank,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_01",
+      "y": 90
+    },
+    "facing=east,left=true,look=blank,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_10",
+      "y": 90
+    },
+    "facing=east,left=true,look=blank,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_11",
+      "y": 90
+    },
+    "facing=south,left=false,look=formulas,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_00",
+      "y": 180
+    },
+    "facing=south,left=false,look=formulas,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_01",
+      "y": 180
+    },
+    "facing=south,left=true,look=formulas,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_10",
+      "y": 180
+    },
+    "facing=south,left=true,look=formulas,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_11",
+      "y": 180
+    },
+    "facing=south,left=false,look=star_map,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_00",
+      "y": 180
+    },
+    "facing=south,left=false,look=star_map,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_01",
+      "y": 180
+    },
+    "facing=south,left=true,look=star_map,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_10",
+      "y": 180
+    },
+    "facing=south,left=true,look=star_map,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_11",
+      "y": 180
+    },
+    "facing=south,left=false,look=rocket,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_00",
+      "y": 180
+    },
+    "facing=south,left=false,look=rocket,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_01",
+      "y": 180
+    },
+    "facing=south,left=true,look=rocket,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_10",
+      "y": 180
+    },
+    "facing=south,left=true,look=rocket,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_11",
+      "y": 180
+    },
+    "facing=south,left=false,look=blank,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_00",
+      "y": 180
+    },
+    "facing=south,left=false,look=blank,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_01",
+      "y": 180
+    },
+    "facing=south,left=true,look=blank,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_10",
+      "y": 180
+    },
+    "facing=south,left=true,look=blank,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_11",
+      "y": 180
+    },
+    "facing=west,left=false,look=formulas,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_00",
+      "y": 270
+    },
+    "facing=west,left=false,look=formulas,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_01",
+      "y": 270
+    },
+    "facing=west,left=true,look=formulas,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_10",
+      "y": 270
+    },
+    "facing=west,left=true,look=formulas,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_formulas_11",
+      "y": 270
+    },
+    "facing=west,left=false,look=star_map,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_00",
+      "y": 270
+    },
+    "facing=west,left=false,look=star_map,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_01",
+      "y": 270
+    },
+    "facing=west,left=true,look=star_map,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_10",
+      "y": 270
+    },
+    "facing=west,left=true,look=star_map,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_star_map_11",
+      "y": 270
+    },
+    "facing=west,left=false,look=rocket,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_00",
+      "y": 270
+    },
+    "facing=west,left=false,look=rocket,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_01",
+      "y": 270
+    },
+    "facing=west,left=true,look=rocket,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_10",
+      "y": 270
+    },
+    "facing=west,left=true,look=rocket,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_rocket_11",
+      "y": 270
+    },
+    "facing=west,left=false,look=blank,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_00",
+      "y": 270
+    },
+    "facing=west,left=false,look=blank,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_01",
+      "y": 270
+    },
+    "facing=west,left=true,look=blank,right=false": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_10",
+      "y": 270
+    },
+    "facing=west,left=true,look=blank,right=true": {
+      "model": "nerodecor:block/furniture_cabin/whiteboard_blank_11",
+      "y": 270
+    }
+  }
+}

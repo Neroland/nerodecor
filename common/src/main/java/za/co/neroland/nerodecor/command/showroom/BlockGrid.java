@@ -87,8 +87,8 @@ public final class BlockGrid {
 
     /** Collection titles in row order, north to south. */
     public static final List<String> COLLECTIONS = List.of("ORIGINAL HULL PANEL GLASS", "LUMINOUS", "CHROMA LIGHTS",
-            "BULKHEAD", "HOLO", "COMMAND", "LAB AND HABITAT", "GANTRY", "CONDUITS", "SEVEN WORLDS", "ANCIENTS",
-            "GREEBLES", "CHROMA CORE");
+            "BULKHEAD", "HOLO", "COMMAND", "LAB AND HABITAT", "FURNITURE HOME", "FURNITURE CABIN", "GANTRY", "CONDUITS",
+            "SEVEN WORLDS", "ANCIENTS", "GREEBLES", "CHROMA CORE");
 
     private static final Map<String, String> MEMBERS = new LinkedHashMap<>();
 
@@ -114,6 +114,10 @@ public final class BlockGrid {
                 "drive_rack", "patch_panel", "blinkenlight_panel");
         members("LAB AND HABITAT", "lab_bench", "fume_hood", "specimen_tank", "sample_fridge", "lab_stool",
                 "crew_bunk", "locker", "planter");
+        members("FURNITURE HOME", "kitchen_counter", "wall_cupboard", "crew_fridge", "dining_table", "dining_chair",
+                "tableware", "bed", "bedside_table", "wardrobe", "rug");
+        members("FURNITURE CABIN", "curtain", "sofa", "low_table", "shelf", "floor_lamp", "picture", "microscope",
+                "glassware", "whiteboard", "folding_table", "overhead_locker", "wash_unit", "shower", "toilet");
         members("GANTRY", "catwalk", "catwalk_stairs", "railing", "gantry_ladder", "floor_grate", "floor_grate_slab",
                 "strut", "truss_beam");
         members("CONDUITS", "decor_pipe", "pipe_valve", "pipe_gauge", "cable_tray", "hanging_cables", "duct",
@@ -209,6 +213,21 @@ public final class BlockGrid {
         return Exhibit.of(cells);
     }
 
+    /** A piece two blocks tall, placed the way its item would. */
+    private static Exhibit tall(String spec) {
+        return Exhibit.of(new Cell(0, 0, spec), new Cell(0, 1, "minecraft:air"));
+    }
+
+    /** Small things side by side on a table. */
+    private static Exhibit onTable(String... specs) {
+        Cell[] cells = new Cell[specs.length * 2];
+        for (int i = 0; i < specs.length; i++) {
+            cells[2 * i] = new Cell(i, 0, "dining_table");
+            cells[2 * i + 1] = new Cell(i, 1, specs[i]);
+        }
+        return Exhibit.of(cells);
+    }
+
     private static Exhibit row(int dy, String... specs) {
         Cell[] cells = new Cell[specs.length];
         for (int i = 0; i < specs.length; i++) {
@@ -284,6 +303,29 @@ public final class BlockGrid {
             case "lab_bench" -> run(0, "lab_bench[axis=x]");
             case "fume_hood", "sample_fridge" -> one(path + "[facing=south]");
             case "specimen_tank" -> column(2, path);
+            case "kitchen_counter" -> row(0, "kitchen_counter[facing=south,look=drawers]",
+                    "kitchen_counter[facing=south,look=sink]", "kitchen_counter[facing=south,look=cupboard]");
+            case "wall_cupboard", "shelf", "picture" -> at(1, path + "[facing=south]");
+            case "crew_fridge", "wash_unit", "shower" -> tall("!" + path + "[facing=south]");
+            case "wardrobe" -> Exhibit.of(new Cell(0, 0, "!wardrobe[facing=south]"), new Cell(0, 1, "minecraft:air"),
+                    new Cell(1, 0, "!wardrobe[facing=south]"), new Cell(1, 1, "minecraft:air"));
+            case "floor_lamp" -> tall("!floor_lamp[lit=true]");
+            case "dining_table", "low_table", "rug" -> run(0, path);
+            case "dining_chair", "bedside_table", "toilet" -> one(path + "[facing=south]");
+            case "sofa" -> run(0, "sofa[facing=south]");
+            case "tableware" -> onTable("tableware[facing=south,look=plates]", "tableware[facing=south,look=mugs]",
+                    "tableware[facing=south,look=place_setting]", "tableware[facing=south,look=fruit_bowl]");
+            case "glassware" -> onTable("glassware[facing=south,look=flasks]",
+                    "glassware[facing=south,look=test_tubes]", "glassware[facing=south,look=burner]",
+                    "glassware[facing=south,look=samples]");
+            case "microscope" -> onTable("microscope[facing=south]");
+            case "bed" -> Exhibit.of(new Cell(0, 0, "!bed[facing=east]"), new Cell(1, 0, "minecraft:air"));
+            case "curtain" -> Exhibit.of(new Cell(0, 0, "curtain[axis=x]"), new Cell(1, 0, "curtain[axis=x]"),
+                    new Cell(0, 1, "curtain[axis=x]"), new Cell(1, 1, "curtain[axis=x]"));
+            case "whiteboard" -> run(1, "whiteboard[facing=south]");
+            case "folding_table" -> row(0, "folding_table[facing=south,open=false]",
+                    "folding_table[facing=south,open=true]");
+            case "overhead_locker" -> run(1, "overhead_locker[facing=south]");
             case "crew_bunk" -> Exhibit.of(new Cell(0, 0, "!crew_bunk[facing=east]"), new Cell(1, 0, "minecraft:air"));
             case "locker" -> run(0, "locker[facing=south]");
             case "planter" -> row(0, "planter[axis=x,plant=0]", "planter[axis=x,plant=1]", "planter[axis=x,plant=2]");

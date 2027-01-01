@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    " I ",
+    "IRI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "P": "nerolandcore:plasma_glass_block",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "nerodecor:floor_lamp",
+    "count": 1
+  }
+}

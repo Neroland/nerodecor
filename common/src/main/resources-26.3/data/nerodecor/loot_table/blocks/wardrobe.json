@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "nerodecor:wardrobe",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "nerodecor:wardrobe"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

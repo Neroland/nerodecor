@@ -1,0 +1,30 @@
+{
+  "title": "quest.nerodecor.architect.room_furnished.title",
+  "description": "quest.nerodecor.architect.room_furnished.desc",
+  "icon": "nerodecor:room_planner",
+  "prerequisites": [
+    "nerodecor:architect/first_light"
+  ],
+  "objectives": [
+    {
+      "type": "neroquests:gate_open",
+      "gate": "nerodecor:first_room_furnished"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "neroquests:xp",
+      "amount": 80
+    },
+    {
+      "type": "neroquests:currency",
+      "amount": 80
+    },
+    {
+      "type": "neroquests:item",
+      "item": "nerodecor:planter",
+      "count": 4
+    }
+  ],
+  "scope": "player"
+}

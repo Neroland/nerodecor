@@ -1,0 +1,1023 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "nerodecor:block/furniture_cabin/cabin_paint",
+    "cabin_dark": "nerodecor:block/furniture_cabin/cabin_dark",
+    "cabin_paint": "nerodecor:block/furniture_cabin/cabin_paint",
+    "toilet_bowl": "nerodecor:block/furniture_cabin/toilet_bowl",
+    "cabin_ceramic": "nerodecor:block/furniture_cabin/cabin_ceramic",
+    "cabin_steel": "nerodecor:block/furniture_cabin/cabin_steel",
+    "cabin_tie": "nerodecor:block/furniture_cabin/cabin_tie",
+    "cabin_props": "nerodecor:block/furniture_cabin/cabin_props",
+    "toilet_lid": "nerodecor:block/furniture_cabin/toilet_lid"
+  },
+  "elements": [
+    {
+      "from": [
+        4.5,
+        0,
+        4
+      ],
+      "to": [
+        11.5,
+        1,
+        14
+      ],
+      "faces": {
+        "down": {
+          "texture": "#cabin_dark",
+          "uv": [
+            4.5,
+            2,
+            11.5,
+            12
+          ],
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#cabin_dark",
+          "uv": [
+            4.5,
+            4,
+            11.5,
+            14
+          ]
+        },
+        "north": {
+          "texture": "#cabin_dark",
+          "uv": [
+            4.5,
+            15,
+            11.5,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#cabin_dark",
+          "uv": [
+            4.5,
+            15,
+            11.5,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#cabin_dark",
+          "uv": [
+            4,
+            15,
+            14,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#cabin_dark",
+          "uv": [
+            2,
+            15,
+            12,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        1,
+        4.5
+      ],
+      "to": [
+        11,
+        4,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_paint",
+          "uv": [
+            5,
+            12,
+            11,
+            15
+          ],
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#cabin_paint",
+          "uv": [
+            5,
+            12,
+            11,
+            15
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#cabin_paint",
+          "uv": [
+            4.5,
+            12,
+            14,
+            15
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#cabin_paint",
+          "uv": [
+            2,
+            12,
+            11.5,
+            15
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        4,
+        1.5
+      ],
+      "to": [
+        12.5,
+        7,
+        3.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#cabin_paint",
+          "uv": [
+            3.5,
+            12.5,
+            12.5,
+            14.5
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#cabin_paint",
+          "uv": [
+            3.5,
+            1.5,
+            12.5,
+            3.5
+          ],
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#cabin_paint",
+          "uv": [
+            3.5,
+            9,
+            12.5,
+            12
+          ],
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#cabin_paint",
+          "uv": [
+            3.5,
+            9,
+            12.5,
+            12
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#cabin_paint",
+          "uv": [
+            1.5,
+            9,
+            3.5,
+            12
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#cabin_paint",
+          "uv": [
+            12.5,
+            9,
+            14.5,
+            12
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        4,
+        10.5
+      ],
+      "to": [
+        12.5,
+        7,
+        12
+      ],
+      "faces": {
+        "down": {
+          "texture": "#cabin_paint",
+          "uv": [
+            3.5,
+            4,
+            12.5,
+            5.5
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#cabin_paint",
+          "uv": [
+            3.5,
+            10.5,
+            12.5,
+            12
+          ],
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#cabin_paint",
+          "uv": [
+            3.5,
+            9,
+            12.5,
+            12
+          ],
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#cabin_paint",
+          "uv": [
+            3.5,
+            9,
+            12.5,
+            12
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#cabin_paint",
+          "uv": [
+            10.5,
+            9,
+            12,
+            12
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#cabin_paint",
+          "uv": [
+            4,
+            9,
+            5.5,
+            12
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        4,
+        3.5
+      ],
+      "to": [
+        5.5,
+        7,
+        10.5
+      ],
+      "faces": {
+        "west": {
+          "texture": "#cabin_paint",
+          "uv": [
+            3.5,
+            9,
+            10.5,
+            12
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#cabin_paint",
+          "uv": [
+            5.5,
+            9,
+            12.5,
+            12
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#cabin_paint",
+          "uv": [
+            3.5,
+            3.5,
+            5.5,
+            10.5
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#cabin_paint",
+          "uv": [
+            3.5,
+            5.5,
+            5.5,
+            12.5
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        10.5,
+        4,
+        3.5
+      ],
+      "to": [
+        12.5,
+        7,
+        10.5
+      ],
+      "faces": {
+        "west": {
+          "texture": "#cabin_paint",
+          "uv": [
+            3.5,
+            9,
+            10.5,
+            12
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#cabin_paint",
+          "uv": [
+            5.5,
+            9,
+            12.5,
+            12
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#cabin_paint",
+          "uv": [
+            10.5,
+            3.5,
+            12.5,
+            10.5
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#cabin_paint",
+          "uv": [
+            10.5,
+            5.5,
+            12.5,
+            12.5
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        4,
+        3.5
+      ],
+      "to": [
+        10.5,
+        5,
+        10.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#toilet_bowl",
+          "uv": [
+            5.5,
+            3.5,
+            10.5,
+            10.5
+          ]
+        },
+        "down": {
+          "texture": "#cabin_paint",
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            12.5
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        3.25,
+        7,
+        1.25
+      ],
+      "to": [
+        12.75,
+        8,
+        3.25
+      ],
+      "faces": {
+        "down": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            3.25,
+            12.75,
+            12.75,
+            14.75
+          ]
+        },
+        "up": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            3.25,
+            1.25,
+            12.75,
+            3.25
+          ]
+        },
+        "north": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            3.25,
+            8,
+            12.75,
+            9
+          ]
+        },
+        "south": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            3.25,
+            8,
+            12.75,
+            9
+          ]
+        },
+        "west": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            1.25,
+            8,
+            3.25,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            12.75,
+            8,
+            14.75,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.25,
+        7,
+        10
+      ],
+      "to": [
+        12.75,
+        8,
+        11.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            3.25,
+            4.5,
+            12.75,
+            6
+          ]
+        },
+        "up": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            3.25,
+            10,
+            12.75,
+            11.5
+          ]
+        },
+        "north": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            3.25,
+            8,
+            12.75,
+            9
+          ]
+        },
+        "south": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            3.25,
+            8,
+            12.75,
+            9
+          ]
+        },
+        "west": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            10,
+            8,
+            11.5,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            4.5,
+            8,
+            6,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.25,
+        7,
+        3.25
+      ],
+      "to": [
+        5.25,
+        8,
+        10
+      ],
+      "faces": {
+        "west": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            3.25,
+            8,
+            10,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            6,
+            8,
+            12.75,
+            9
+          ]
+        },
+        "up": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            3.25,
+            3.25,
+            5.25,
+            10
+          ]
+        },
+        "down": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            3.25,
+            6,
+            5.25,
+            12.75
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.75,
+        7,
+        3.25
+      ],
+      "to": [
+        12.75,
+        8,
+        10
+      ],
+      "faces": {
+        "west": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            3.25,
+            8,
+            10,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            6,
+            8,
+            12.75,
+            9
+          ]
+        },
+        "up": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            10.75,
+            3.25,
+            12.75,
+            10
+          ]
+        },
+        "down": {
+          "texture": "#cabin_ceramic",
+          "uv": [
+            10.75,
+            6,
+            12.75,
+            12.75
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        4,
+        12
+      ],
+      "to": [
+        13.5,
+        14,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#cabin_paint",
+          "uv": [
+            2.5,
+            0,
+            13.5,
+            4
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#cabin_paint",
+          "uv": [
+            2.5,
+            12,
+            13.5,
+            16
+          ],
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#cabin_paint",
+          "uv": [
+            2.5,
+            2,
+            13.5,
+            12
+          ],
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#cabin_paint",
+          "uv": [
+            2.5,
+            2,
+            13.5,
+            12
+          ],
+          "cullface": "south",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#cabin_paint",
+          "uv": [
+            12,
+            2,
+            16,
+            12
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#cabin_paint",
+          "uv": [
+            0,
+            2,
+            4,
+            12
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        14,
+        11.5
+      ],
+      "to": [
+        14,
+        15,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#cabin_steel",
+          "uv": [
+            2,
+            0,
+            14,
+            4.5
+          ]
+        },
+        "up": {
+          "texture": "#cabin_steel",
+          "uv": [
+            2,
+            11.5,
+            14,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#cabin_steel",
+          "uv": [
+            2,
+            1,
+            14,
+            2
+          ]
+        },
+        "south": {
+          "texture": "#cabin_steel",
+          "uv": [
+            2,
+            1,
+            14,
+            2
+          ],
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#cabin_steel",
+          "uv": [
+            11.5,
+            1,
+            16,
+            2
+          ]
+        },
+        "east": {
+          "texture": "#cabin_steel",
+          "uv": [
+            0,
+            1,
+            4.5,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        9.25,
+        11.9
+      ],
+      "to": [
+        13.5,
+        10,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_tie",
+          "uv": [
+            2.5,
+            6,
+            13.5,
+            6.75
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.25,
+        15,
+        13
+      ],
+      "to": [
+        7.75,
+        15.25,
+        14.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            4,
+            5.5,
+            4.25
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            4,
+            5.5,
+            4.25
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            4,
+            5.5,
+            4.25
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            4,
+            5.5,
+            4.25
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            4,
+            4,
+            5.5,
+            5.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        8.25,
+        15,
+        13
+      ],
+      "to": [
+        9.75,
+        15.25,
+        14.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            4,
+            1.5,
+            4.25
+          ]
+        },
+        "south": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            4,
+            1.5,
+            4.25
+          ]
+        },
+        "west": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            4,
+            1.5,
+            4.25
+          ]
+        },
+        "east": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            4,
+            1.5,
+            4.25
+          ]
+        },
+        "up": {
+          "texture": "#cabin_props",
+          "uv": [
+            0,
+            4,
+            1.5,
+            5.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.25,
+        8,
+        10.9
+      ],
+      "to": [
+        12.75,
+        17,
+        11.65
+      ],
+      "faces": {
+        "north": {
+          "texture": "#toilet_lid",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#toilet_lid",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#cabin_paint",
+          "uv": [
+            3.25,
+            10.9,
+            12.75,
+            11.65
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#cabin_paint",
+          "uv": [
+            3.25,
+            4.35,
+            12.75,
+            5.1
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#cabin_paint",
+          "uv": [
+            10.9,
+            0,
+            11.65,
+            9
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#cabin_paint",
+          "uv": [
+            4.35,
+            0,
+            5.1,
+            9
+          ],
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

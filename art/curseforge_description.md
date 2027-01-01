@@ -4,7 +4,7 @@
 
 ![A starship corridor lit by glowing cyan lights](https://raw.githubusercontent.com/Neroland/nerodecor/main/art/gallery/nerodecor_gallery_01_chroma_corridor.png)
 
-NeroDecor is a sci-fi Minecraft decoration mod with more than 150 blocks for bases, ships, labs and command rooms. What makes it special is Chroma: link your lights to a hub, pick your colours, and set the whole room pulsing, rippling or fading like a sunrise.
+NeroDecor is a sci-fi Minecraft decoration mod with more than 170 blocks for bases, ships, labs and command rooms. What makes it special is Chroma: link your lights to a hub, pick your colours, and set the whole room pulsing, rippling or fading like a sunrise.
 
 ## Why you'll want it
 
@@ -12,6 +12,8 @@ NeroDecor is a sci-fi Minecraft decoration mod with more than 150 blocks for bas
 - 🎵 **Rooms that react.** Let redstone, the time of day or the music from a nearby jukebox drive your lights.
 - 🚪 **Doors with drama.** Sliding doors, round iris hatches and a huge three by three hangar door, all animated.
 - 🖥️ **A bridge worthy of a captain.** Consoles, server racks and chairs you can sit in. Put wall screens side by side and they join into one big display.
+- 🛋️ **Rooms to live in.** Counters, tables, sofas, real beds, a washroom and a lab. Pieces join up, turn corners and take your colours, and the fridge, wardrobe and lockers hold items.
+- 📐 **Rooms you can take with you.** The Room Planner saves a room and builds it again from your own blocks. Start with eight ready-made rooms, or swap yours with friends as a code.
 - 🔮 **Holograms.** Floating signs with your own words, projectors, map tables and slowly turning planet globes.
 - 🎨 **Paint what you like.** Use the Paint Gun to recolour hull, panels and lights, or copy a colour from one block to another.
 - 🪐 **Seven worlds of style.** Moon dust, Martian rust, glowing basalt and alien crystal, all made from everyday Minecraft materials.

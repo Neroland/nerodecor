@@ -1,0 +1,91 @@
+{
+  "order": 70,
+  "name": "room.nerodecor.lab",
+  "front": "south",
+  "key": {
+    "A": "minecraft:smooth_stone",
+    "B": "nerodecor:panel_nero_alloy[color=light_blue]",
+    "C": "minecraft:light_blue_terracotta",
+    "D": "nerodecor:specimen_tank",
+    "E": "nerodecor:lab_bench",
+    "F": "nerodecor:sample_fridge[facing=south]",
+    "G": "nerodecor:kitchen_counter[color=white,facing=west]",
+    "H": "nerodecor:lab_stool",
+    "I": "nerodecor:kitchen_counter[color=white,facing=west,look=sink]",
+    "J": "nerodecor:kitchen_counter[color=white,facing=west,look=cupboard]",
+    "K": "nerodecor:planter[plant=3]",
+    "L": "nerodecor:glass_light_blue",
+    "M": "nerodecor:sliding_door",
+    "N": "minecraft:white_concrete",
+    "O": "nerodecor:viewport_frame[east=true]",
+    "P": "nerodecor:viewport_frame[east=true,west=true]",
+    "Q": "nerodecor:viewport_frame[west=true]",
+    "R": "nerodecor:glassware[facing=south]",
+    "S": "nerodecor:glassware[facing=south,look=samples]",
+    "T": "nerodecor:fume_hood[facing=south]",
+    "U": "nerodecor:whiteboard[facing=east]",
+    "V": "nerodecor:microscope[facing=south]",
+    "W": "nerodecor:glassware[facing=south,look=test_tubes]",
+    "X": "nerodecor:glassware[facing=south,look=burner]",
+    "Y": "nerodecor:glassware[facing=west,look=samples]",
+    "Z": "nerodecor:whiteboard[facing=east,look=star_map]",
+    "a": "nerodecor:glassware[facing=west]",
+    "b": "nerodecor:shelf[color=white,facing=south,look=models]",
+    "c": "nerodecor:shelf[color=white,facing=south]",
+    "d": "nerodecor:light_strip[face=up]",
+    "e": "nerodecor:wall_cupboard[color=light_blue,facing=west]",
+    "f": "nerodecor:lumen_panel"
+  },
+  "layers": [
+    [
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA"
+    ],
+    [
+      "BCCCCCCCB",
+      "CDEEEEFFC",
+      "C       C",
+      "C  EEE GC",
+      "C  H H IC",
+      "C      JC",
+      "CK     DC",
+      "BLLBMBLLB"
+    ],
+    [
+      "BNOPQNNNB",
+      "NDR ST  N",
+      "N       N",
+      "NU VWX YN",
+      "NU      N",
+      "NZ     aN",
+      "N      DN",
+      "BLLB BLLB"
+    ],
+    [
+      "BNNNNNNNB",
+      "N bcc   N",
+      "N       N",
+      "N  ddd eN",
+      "N      eN",
+      "N      eN",
+      "N       N",
+      "BLLBBBLLB"
+    ],
+    [
+      "BNNNNNNNB",
+      "NNNNfNNNN",
+      "NNNNNNNNN",
+      "NNNNNNNNN",
+      "NNNNNNNNN",
+      "NNfNNNfNN",
+      "NNNNNNNNN",
+      "BNNNNNNNB"
+    ]
+  ]
+}

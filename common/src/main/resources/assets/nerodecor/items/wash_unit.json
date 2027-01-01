@@ -1,0 +1,11 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "nerodecor:item/wash_unit",
+    "tints": [
+      {
+        "type": "nerodecor:decor_color"
+      }
+    ]
+  }
+}

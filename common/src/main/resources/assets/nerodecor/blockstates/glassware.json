@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,look=flasks": {
+      "model": "nerodecor:block/furniture_cabin/glassware_flasks"
+    },
+    "facing=north,look=test_tubes": {
+      "model": "nerodecor:block/furniture_cabin/glassware_test_tubes"
+    },
+    "facing=north,look=burner": {
+      "model": "nerodecor:block/furniture_cabin/glassware_burner"
+    },
+    "facing=north,look=samples": {
+      "model": "nerodecor:block/furniture_cabin/glassware_samples"
+    },
+    "facing=east,look=flasks": {
+      "model": "nerodecor:block/furniture_cabin/glassware_flasks",
+      "y": 90
+    },
+    "facing=east,look=test_tubes": {
+      "model": "nerodecor:block/furniture_cabin/glassware_test_tubes",
+      "y": 90
+    },
+    "facing=east,look=burner": {
+      "model": "nerodecor:block/furniture_cabin/glassware_burner",
+      "y": 90
+    },
+    "facing=east,look=samples": {
+      "model": "nerodecor:block/furniture_cabin/glassware_samples",
+      "y": 90
+    },
+    "facing=south,look=flasks": {
+      "model": "nerodecor:block/furniture_cabin/glassware_flasks",
+      "y": 180
+    },
+    "facing=south,look=test_tubes": {
+      "model": "nerodecor:block/furniture_cabin/glassware_test_tubes",
+      "y": 180
+    },
+    "facing=south,look=burner": {
+      "model": "nerodecor:block/furniture_cabin/glassware_burner",
+      "y": 180
+    },
+    "facing=south,look=samples": {
+      "model": "nerodecor:block/furniture_cabin/glassware_samples",
+      "y": 180
+    },
+    "facing=west,look=flasks": {
+      "model": "nerodecor:block/furniture_cabin/glassware_flasks",
+      "y": 270
+    },
+    "facing=west,look=test_tubes": {
+      "model": "nerodecor:block/furniture_cabin/glassware_test_tubes",
+      "y": 270
+    },
+    "facing=west,look=burner": {
+      "model": "nerodecor:block/furniture_cabin/glassware_burner",
+      "y": 270
+    },
+    "facing=west,look=samples": {
+      "model": "nerodecor:block/furniture_cabin/glassware_samples",
+      "y": 270
+    }
+  }
+}

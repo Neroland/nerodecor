@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "IPI",
+    "III"
+  ],
+  "key": {
+    "I": "minecraft:iron_nugget",
+    "P": "minecraft:painting"
+  },
+  "result": {
+    "id": "nerodecor:picture",
+    "count": 2
+  }
+}

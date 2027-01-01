@@ -131,6 +131,7 @@ public final class ChromaClientSync {
     public static void tick() {
         bind();
         ChromaAnimationClient.tick(); // Stage 4: animation layer (no re-mesh)
+        za.co.neroland.nerodecor.client.planner.PlannerGhost.tick();
         if (REMESH.pendingCount() == 0) {
             return;
         }

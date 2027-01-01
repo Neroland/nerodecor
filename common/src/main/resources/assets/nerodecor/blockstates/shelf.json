@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,look=books": {
+      "model": "nerodecor:block/furniture_cabin/shelf_books"
+    },
+    "facing=north,look=models": {
+      "model": "nerodecor:block/furniture_cabin/shelf_models"
+    },
+    "facing=north,look=plants": {
+      "model": "nerodecor:block/furniture_cabin/shelf_plants"
+    },
+    "facing=north,look=empty": {
+      "model": "nerodecor:block/furniture_cabin/shelf_empty"
+    },
+    "facing=east,look=books": {
+      "model": "nerodecor:block/furniture_cabin/shelf_books",
+      "y": 90
+    },
+    "facing=east,look=models": {
+      "model": "nerodecor:block/furniture_cabin/shelf_models",
+      "y": 90
+    },
+    "facing=east,look=plants": {
+      "model": "nerodecor:block/furniture_cabin/shelf_plants",
+      "y": 90
+    },
+    "facing=east,look=empty": {
+      "model": "nerodecor:block/furniture_cabin/shelf_empty",
+      "y": 90
+    },
+    "facing=south,look=books": {
+      "model": "nerodecor:block/furniture_cabin/shelf_books",
+      "y": 180
+    },
+    "facing=south,look=models": {
+      "model": "nerodecor:block/furniture_cabin/shelf_models",
+      "y": 180
+    },
+    "facing=south,look=plants": {
+      "model": "nerodecor:block/furniture_cabin/shelf_plants",
+      "y": 180
+    },
+    "facing=south,look=empty": {
+      "model": "nerodecor:block/furniture_cabin/shelf_empty",
+      "y": 180
+    },
+    "facing=west,look=books": {
+      "model": "nerodecor:block/furniture_cabin/shelf_books",
+      "y": 270
+    },
+    "facing=west,look=models": {
+      "model": "nerodecor:block/furniture_cabin/shelf_models",
+      "y": 270
+    },
+    "facing=west,look=plants": {
+      "model": "nerodecor:block/furniture_cabin/shelf_plants",
+      "y": 270
+    },
+    "facing=west,look=empty": {
+      "model": "nerodecor:block/furniture_cabin/shelf_empty",
+      "y": 270
+    }
+  }
+}

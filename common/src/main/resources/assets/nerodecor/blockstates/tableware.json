@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,look=plates": {
+      "model": "nerodecor:block/furniture_home/tableware_plates"
+    },
+    "facing=north,look=mugs": {
+      "model": "nerodecor:block/furniture_home/tableware_mugs"
+    },
+    "facing=north,look=place_setting": {
+      "model": "nerodecor:block/furniture_home/tableware_place_setting"
+    },
+    "facing=north,look=fruit_bowl": {
+      "model": "nerodecor:block/furniture_home/tableware_fruit_bowl"
+    },
+    "facing=east,look=plates": {
+      "model": "nerodecor:block/furniture_home/tableware_plates",
+      "y": 90
+    },
+    "facing=east,look=mugs": {
+      "model": "nerodecor:block/furniture_home/tableware_mugs",
+      "y": 90
+    },
+    "facing=east,look=place_setting": {
+      "model": "nerodecor:block/furniture_home/tableware_place_setting",
+      "y": 90
+    },
+    "facing=east,look=fruit_bowl": {
+      "model": "nerodecor:block/furniture_home/tableware_fruit_bowl",
+      "y": 90
+    },
+    "facing=south,look=plates": {
+      "model": "nerodecor:block/furniture_home/tableware_plates",
+      "y": 180
+    },
+    "facing=south,look=mugs": {
+      "model": "nerodecor:block/furniture_home/tableware_mugs",
+      "y": 180
+    },
+    "facing=south,look=place_setting": {
+      "model": "nerodecor:block/furniture_home/tableware_place_setting",
+      "y": 180
+    },
+    "facing=south,look=fruit_bowl": {
+      "model": "nerodecor:block/furniture_home/tableware_fruit_bowl",
+      "y": 180
+    },
+    "facing=west,look=plates": {
+      "model": "nerodecor:block/furniture_home/tableware_plates",
+      "y": 270
+    },
+    "facing=west,look=mugs": {
+      "model": "nerodecor:block/furniture_home/tableware_mugs",
+      "y": 270
+    },
+    "facing=west,look=place_setting": {
+      "model": "nerodecor:block/furniture_home/tableware_place_setting",
+      "y": 270
+    },
+    "facing=west,look=fruit_bowl": {
+      "model": "nerodecor:block/furniture_home/tableware_fruit_bowl",
+      "y": 270
+    }
+  }
+}

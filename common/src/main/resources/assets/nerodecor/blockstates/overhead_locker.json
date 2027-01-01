@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "facing=north,left=false,open=false,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_00"
+    },
+    "facing=north,left=false,open=false,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_01"
+    },
+    "facing=north,left=true,open=false,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_10"
+    },
+    "facing=north,left=true,open=false,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_11"
+    },
+    "facing=north,left=false,open=true,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_00"
+    },
+    "facing=north,left=false,open=true,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_01"
+    },
+    "facing=north,left=true,open=true,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_10"
+    },
+    "facing=north,left=true,open=true,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_11"
+    },
+    "facing=east,left=false,open=false,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_00",
+      "y": 90
+    },
+    "facing=east,left=false,open=false,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_01",
+      "y": 90
+    },
+    "facing=east,left=true,open=false,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_10",
+      "y": 90
+    },
+    "facing=east,left=true,open=false,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_11",
+      "y": 90
+    },
+    "facing=east,left=false,open=true,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_00",
+      "y": 90
+    },
+    "facing=east,left=false,open=true,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_01",
+      "y": 90
+    },
+    "facing=east,left=true,open=true,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_10",
+      "y": 90
+    },
+    "facing=east,left=true,open=true,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_11",
+      "y": 90
+    },
+    "facing=south,left=false,open=false,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_00",
+      "y": 180
+    },
+    "facing=south,left=false,open=false,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_01",
+      "y": 180
+    },
+    "facing=south,left=true,open=false,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_10",
+      "y": 180
+    },
+    "facing=south,left=true,open=false,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_11",
+      "y": 180
+    },
+    "facing=south,left=false,open=true,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_00",
+      "y": 180
+    },
+    "facing=south,left=false,open=true,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_01",
+      "y": 180
+    },
+    "facing=south,left=true,open=true,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_10",
+      "y": 180
+    },
+    "facing=south,left=true,open=true,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_11",
+      "y": 180
+    },
+    "facing=west,left=false,open=false,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_00",
+      "y": 270
+    },
+    "facing=west,left=false,open=false,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_01",
+      "y": 270
+    },
+    "facing=west,left=true,open=false,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_10",
+      "y": 270
+    },
+    "facing=west,left=true,open=false,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_closed_11",
+      "y": 270
+    },
+    "facing=west,left=false,open=true,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_00",
+      "y": 270
+    },
+    "facing=west,left=false,open=true,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_01",
+      "y": 270
+    },
+    "facing=west,left=true,open=true,right=false": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_10",
+      "y": 270
+    },
+    "facing=west,left=true,open=true,right=true": {
+      "model": "nerodecor:block/furniture_cabin/overhead_locker_open_11",
+      "y": 270
+    }
+  }
+}

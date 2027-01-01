@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "QQQ",
+    "BRG"
+  ],
+  "key": {
+    "B": "minecraft:blue_dye",
+    "G": "minecraft:green_dye",
+    "I": "minecraft:iron_nugget",
+    "Q": "minecraft:quartz",
+    "R": "minecraft:red_dye"
+  },
+  "result": {
+    "id": "nerodecor:whiteboard",
+    "count": 2
+  }
+}

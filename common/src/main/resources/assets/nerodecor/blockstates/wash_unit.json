@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,half=lower,running=false": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_lower"
+    },
+    "facing=north,half=lower,running=true": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_lower_running"
+    },
+    "facing=north,half=upper,running=false": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_upper"
+    },
+    "facing=north,half=upper,running=true": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_upper_running"
+    },
+    "facing=east,half=lower,running=false": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_lower",
+      "y": 90
+    },
+    "facing=east,half=lower,running=true": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_lower_running",
+      "y": 90
+    },
+    "facing=east,half=upper,running=false": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,running=true": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_upper_running",
+      "y": 90
+    },
+    "facing=south,half=lower,running=false": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_lower",
+      "y": 180
+    },
+    "facing=south,half=lower,running=true": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_lower_running",
+      "y": 180
+    },
+    "facing=south,half=upper,running=false": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,running=true": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_upper_running",
+      "y": 180
+    },
+    "facing=west,half=lower,running=false": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_lower",
+      "y": 270
+    },
+    "facing=west,half=lower,running=true": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_lower_running",
+      "y": 270
+    },
+    "facing=west,half=upper,running=false": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,running=true": {
+      "model": "nerodecor:block/furniture_cabin/wash_unit_upper_running",
+      "y": 270
+    }
+  }
+}

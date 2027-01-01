@@ -45,6 +45,7 @@ public final class CollectionRegistries {
         LightsWorldsAncientsGreeblesBlocks.init();
         BulkheadHoloCommandBlocks.init();
         LabGantryConduitsBlocks.init();
+        FurnitureBlocks.init();
     }
 
     /**

@@ -1,0 +1,413 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "nerodecor:block/furniture_home/fridge_side",
+    "fridge_side": "nerodecor:block/furniture_home/fridge_side",
+    "fridge_back": "nerodecor:block/furniture_home/fridge_back",
+    "home_paint": "nerodecor:block/furniture_home/home_paint",
+    "fridge_liner": "nerodecor:block/furniture_home/fridge_liner",
+    "fridge_doors_upper": "nerodecor:block/furniture_home/fridge_doors_upper",
+    "home_handle": "nerodecor:block/furniture_home/home_handle",
+    "home_fridge_panel": "nerodecor:block/furniture_home/home_fridge_panel",
+    "home_navy": "nerodecor:block/furniture_home/home_navy"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        15,
+        3
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#fridge_side",
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#fridge_side",
+          "uv": [
+            13,
+            0,
+            0,
+            1
+          ],
+          "cullface": "east",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#fridge_back",
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ],
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#fridge_side",
+          "uv": [
+            3,
+            0,
+            16,
+            1
+          ],
+          "cullface": "west",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#home_paint",
+          "uv": [
+            0,
+            3,
+            16,
+            16
+          ],
+          "cullface": "up",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#fridge_liner",
+          "uv": [
+            0,
+            0,
+            16,
+            13
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        3
+      ],
+      "to": [
+        16,
+        15,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#fridge_side",
+          "uv": [
+            13,
+            1,
+            0,
+            16
+          ],
+          "cullface": "east",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#fridge_back",
+          "uv": [
+            0,
+            1,
+            16,
+            16
+          ],
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#fridge_side",
+          "uv": [
+            3,
+            1,
+            16,
+            16
+          ],
+          "cullface": "west",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        1
+      ],
+      "to": [
+        8,
+        16,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#fridge_doors_upper",
+          "uv": [
+            8,
+            0,
+            16,
+            16
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#home_paint",
+          "uv": [
+            1,
+            0,
+            3,
+            16
+          ],
+          "cullface": "west",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#home_paint",
+          "uv": [
+            0,
+            1,
+            8,
+            3
+          ],
+          "cullface": "up",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        0,
+        1
+      ],
+      "to": [
+        16,
+        16,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#fridge_doors_upper",
+          "uv": [
+            0,
+            0,
+            8,
+            16
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#home_paint",
+          "uv": [
+            13,
+            0,
+            15,
+            16
+          ],
+          "cullface": "east",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#home_paint",
+          "uv": [
+            8,
+            1,
+            16,
+            3
+          ],
+          "cullface": "up",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        0,
+        0
+      ],
+      "to": [
+        7,
+        5,
+        1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#home_handle",
+          "uv": [
+            9,
+            11,
+            10,
+            16
+          ],
+          "cullface": "north"
+        },
+        "east": {
+          "texture": "#home_handle",
+          "uv": [
+            15,
+            11,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#home_handle",
+          "uv": [
+            0,
+            11,
+            1,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#home_handle",
+          "uv": [
+            6,
+            0,
+            7,
+            1
+          ]
+        },
+        "down": {
+          "texture": "#home_handle",
+          "uv": [
+            6,
+            15,
+            7,
+            16
+          ],
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        9,
+        0,
+        0
+      ],
+      "to": [
+        10,
+        5,
+        1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#home_handle",
+          "uv": [
+            6,
+            11,
+            7,
+            16
+          ],
+          "cullface": "north"
+        },
+        "east": {
+          "texture": "#home_handle",
+          "uv": [
+            15,
+            11,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#home_handle",
+          "uv": [
+            0,
+            11,
+            1,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#home_handle",
+          "uv": [
+            9,
+            0,
+            10,
+            1
+          ]
+        },
+        "down": {
+          "texture": "#home_handle",
+          "uv": [
+            9,
+            15,
+            10,
+            16
+          ],
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        10,
+        9,
+        0.5
+      ],
+      "to": [
+        14,
+        12,
+        1
+      ],
+      "shade": false,
+      "light_emission": 10,
+      "faces": {
+        "north": {
+          "texture": "#home_fridge_panel",
+          "uv": [
+            0,
+            0,
+            6,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#home_navy",
+          "uv": [
+            15,
+            4,
+            15.5,
+            7
+          ]
+        },
+        "west": {
+          "texture": "#home_navy",
+          "uv": [
+            0.5,
+            4,
+            1,
+            7
+          ]
+        },
+        "up": {
+          "texture": "#home_navy",
+          "uv": [
+            10,
+            0.5,
+            14,
+            1
+          ]
+        },
+        "down": {
+          "texture": "#home_navy",
+          "uv": [
+            10,
+            15,
+            14,
+            15.5
+          ]
+        }
+      }
+    }
+  ]
+}

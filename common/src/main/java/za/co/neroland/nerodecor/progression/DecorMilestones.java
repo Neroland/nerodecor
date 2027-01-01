@@ -31,13 +31,19 @@ public final class DecorMilestones {
     /** A Chroma network the player owns reached {@link #RUNG_LARGE} linked blocks. */
     public static final Identifier HUB_LINKED_64 = gate("hub_linked/64");
 
+    /** The player finished a ready-made room with the Room Planner. */
+    public static final Identifier FIRST_ROOM_FURNISHED = gate("first_room_furnished");
+    /** The player finished a room they saved, or got as a share code, with the Room Planner. */
+    public static final Identifier FIRST_ROOM_REBUILT = gate("first_room_rebuilt");
+
     /** Linked-block count for {@link #HUB_LINKED_16}. */
     public static final int RUNG_SMALL = 16;
     /** Linked-block count for {@link #HUB_LINKED_64}. */
     public static final int RUNG_LARGE = 64;
 
     /** Every milestone gate this jar ships. */
-    public static final List<Identifier> ALL = List.of(SCENE_AUTHORED, HUB_LINKED_16, HUB_LINKED_64);
+    public static final List<Identifier> ALL = List.of(SCENE_AUTHORED, HUB_LINKED_16, HUB_LINKED_64,
+            FIRST_ROOM_FURNISHED, FIRST_ROOM_REBUILT);
 
     private DecorMilestones() {
     }
@@ -64,6 +70,11 @@ public final class DecorMilestones {
         if (actor != null) {
             ProgressionGates.open(actor, SCENE_AUTHORED);
         }
+    }
+
+    /** {@code builder} finished a room with the Room Planner. */
+    public static void roomFinished(ServerPlayer builder, boolean readyMade) {
+        ProgressionGates.open(builder, readyMade ? FIRST_ROOM_FURNISHED : FIRST_ROOM_REBUILT);
     }
 
     /** A network owned by {@code owner} grew from {@code before} to {@code after} linked blocks. */

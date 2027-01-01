@@ -472,6 +472,220 @@ public final class ShowroomScenes {
                     "...........", ".IaaaaaaaI.")
             .build();
 
+    // --- 9 to 11. Furnished rooms ---------------------------------------------------------------------------------
+    public static final ShowroomScene GALLEY = ShowroomScene.scene("galley", "GALLEY + MESS ROOM", "Furniture")
+            .shell("station_plating", "panel_nero_alloy", "hull_nero_alloy")
+            .key('d', "kitchen_counter[facing=north,look=drawers,color=light_blue]")
+            .key('c', "kitchen_counter[facing=north,look=cupboard,color=light_blue]")
+            .key('s', "kitchen_counter[facing=north,look=sink,color=light_blue]")
+            .key('h', "kitchen_counter[facing=north,look=shelf,color=light_blue]")
+            .key('k', "kitchen_counter[facing=east,look=drawers,color=light_blue]")
+            .key('j', "kitchen_counter[facing=east,look=cupboard,color=light_blue]")
+            .key('F', "crew_fridge[facing=north,half=lower,color=light_blue]")
+            .key('f', "crew_fridge[facing=north,half=upper,color=light_blue]")
+            .key('O', "crew_fridge[facing=north,half=lower,open=true,color=light_blue]")
+            .key('o', "crew_fridge[facing=north,half=upper,open=true,color=light_blue]")
+            .key('T', "dining_table[color=white]")
+            .key('v', "dining_chair[facing=south,color=orange]")
+            .key('n', "dining_chair[facing=north,color=orange]")
+            .key('p', "tableware[facing=south,look=place_setting]")
+            .key('q', "tableware[facing=north,look=place_setting]")
+            .key('b', "tableware[facing=north,look=fruit_bowl]")
+            .key('m', "tableware[facing=north,look=mugs]")
+            .key('P', "tableware[facing=east,look=plates]")
+            .key('w', "wall_cupboard[facing=north,color=light_blue]")
+            .key('W', "wall_cupboard[facing=north,open=true,color=light_blue]")
+            .key('i', "picture[facing=west,look=ringed_planet,color=orange]")
+            .key('I', "picture[facing=west,look=launch,color=orange]")
+            .key('L', "light_strip[face=up,axis=x]")
+            .key('g', "planter")
+            .key('r', "rug[color=orange]")
+            .layer(0,
+                    "...........",
+                    "...rrrrr...",
+                    "....vvv....",
+                    "....TTT....",
+                    "....TTT....",
+                    "k...nnn...g",
+                    "j..........",
+                    "k..........",
+                    "dcsdhcd.OFg")
+            .layer(1,
+                    "...........",
+                    "...........",
+                    "...........",
+                    "....ppp....",
+                    "....qbq....",
+                    "...........",
+                    "P..........",
+                    "...........",
+                    ".m..b...of.")
+            .layer(2,
+                    "...........",
+                    "...........",
+                    "...........",
+                    "..........i",
+                    "...........",
+                    "..........I",
+                    "...........",
+                    "...........",
+                    "wWw.wWw....")
+            .layer(5,
+                    "...........",
+                    "...........",
+                    "...LLLLL...",
+                    "...........",
+                    "...........",
+                    "...........",
+                    ".LLLLLLLL..")
+            .build();
+
+    public static final ShowroomScene CREW_QUARTERS = ShowroomScene.scene("crew_quarters", "CREW QUARTERS", "Furniture")
+            .shell("station_plating", "panel_void_crystal", "hull_nero_alloy")
+            .key('a', "bed[facing=south,part=head,color=cyan]")
+            .key('z', "bed[facing=south,part=foot,color=cyan]")
+            .key('b', "bedside_table[facing=north,color=white]")
+            .key('B', "bedside_table[facing=north,open=true,color=white]")
+            .key('W', "wardrobe[facing=north,half=lower,color=white]")
+            .key('w', "wardrobe[facing=north,half=upper,color=white]")
+            .key('X', "wardrobe[facing=north,half=lower,open=true,color=white]")
+            .key('x', "wardrobe[facing=north,half=upper,open=true,color=white]")
+            .key('r', "rug[color=cyan]")
+            .key('m', "tableware[facing=north,look=mugs]")
+            .key('p', "picture[facing=north,look=galaxy,color=cyan]")
+            .key('q', "picture[facing=north,look=comet,color=cyan]")
+            .key('t', "folding_table[facing=east,open=true,color=white]")
+            .key('T', "folding_table[facing=east,color=white]")
+            .key('c', "dining_chair[facing=west,color=cyan]")
+            .key('M', "microscope[facing=east]")
+            .key('o', "overhead_locker[facing=east,color=white]")
+            .key('O', "overhead_locker[facing=east,open=true,color=white]")
+            .key('H', "panel_void_crystal")
+            .key('K', "curtain[axis=x,open=true,color=cyan]")
+            .key('S', "shower[facing=north,half=lower,color=white]")
+            .key('s', "shower[facing=north,half=upper,color=white]")
+            .key('U', "wash_unit[facing=north,half=lower,color=white]")
+            .key('u', "wash_unit[facing=north,half=upper,color=white]")
+            .key('C', "toilet[facing=west,color=white]")
+            .key('F', "floor_lamp[half=lower,lit=true]")
+            .key('f', "floor_lamp[half=upper,lit=true]")
+            .key('L', "light_strip[face=up,axis=x]")
+            .layer(0,
+                    "...........",
+                    "...........",
+                    "t..........",
+                    "tc......KKK",
+                    "T......H...",
+                    "..rrr..H...",
+                    "..rrr..H..C",
+                    "...z...H...",
+                    "F.BabXWHUS.")
+            .layer(1,
+                    "...........",
+                    "...........",
+                    "M..........",
+                    "........KKK",
+                    ".......H...",
+                    ".......H...",
+                    ".......H...",
+                    ".......H...",
+                    "f.m..xwHus.")
+            .layer(2,
+                    "...........",
+                    "...........",
+                    "o..........",
+                    "O.......KKK",
+                    "o......H...",
+                    ".......H...",
+                    ".......H...",
+                    ".......H...",
+                    "..pqp..H...")
+            .layer(3,
+                    "...........",
+                    "...........",
+                    "...........",
+                    "...........",
+                    ".......H...",
+                    ".......H...",
+                    ".......H...",
+                    ".......H...",
+                    ".......H...")
+            .layer(5,
+                    "...........",
+                    "...........",
+                    ".LLLLLLLLL.",
+                    "...........",
+                    "...........",
+                    ".LLLLL..LL.")
+            .build();
+
+    public static final ShowroomScene LOUNGE_AND_LAB = ShowroomScene.scene("lounge_and_lab", "LOUNGE + LAB", "Furniture")
+            .shell("station_plating", "panel_starsteel", "hull_nero_alloy")
+            .key('l', "kitchen_counter[facing=north,look=drawers,color=white]")
+            .key('s', "kitchen_counter[facing=north,look=sink,color=white]")
+            .key('h', "kitchen_counter[facing=north,look=shelf,color=white]")
+            .key('e', "kitchen_counter[facing=east,look=cupboard,color=white]")
+            .key('E', "kitchen_counter[facing=east,look=shelf,color=white]")
+            .key('M', "microscope[facing=north]")
+            .key('1', "glassware[facing=north,look=flasks]")
+            .key('2', "glassware[facing=east,look=burner]")
+            .key('3', "glassware[facing=east,look=test_tubes]")
+            .key('4', "glassware[facing=north,look=samples]")
+            .key('w', "whiteboard[facing=north,look=formulas]")
+            .key('v', "whiteboard[facing=north,look=rocket]")
+            .key('x', "whiteboard[facing=north,look=star_map]")
+            .key('c', "lab_stool")
+            .key('n', "sofa[facing=north,color=purple]")
+            .key('t', "sofa[facing=west,color=purple]")
+            .key('y', "low_table[color=white]")
+            .key('F', "floor_lamp[half=lower,lit=true]")
+            .key('f', "floor_lamp[half=upper,lit=true]")
+            .key('b', "shelf[facing=north,look=books,color=white]")
+            .key('d', "shelf[facing=north,look=models,color=white]")
+            .key('g', "shelf[facing=north,look=plants,color=white]")
+            .key('p', "picture[facing=west,look=nebula,color=white]")
+            .key('q', "picture[facing=west,look=sunrise,color=white]")
+            .key('r', "rug[color=purple]")
+            .key('L', "light_strip[face=up,axis=x]")
+            .layer(0,
+                    "...........",
+                    "...........",
+                    ".....rrrrr.",
+                    ".....rrrrr.",
+                    ".....rrrrr.",
+                    "e.c....yy.t",
+                    "E.........t",
+                    "e.........t",
+                    "lslhF.nnnnn")
+            .layer(1,
+                    "...........",
+                    "...........",
+                    "...........",
+                    "...........",
+                    "...........",
+                    "2..........",
+                    "3..........",
+                    "...........",
+                    "1M4.f......")
+            .layer(2,
+                    "...........",
+                    "...........",
+                    "...........",
+                    "...........",
+                    "..........p",
+                    "...........",
+                    "..........q",
+                    "...........",
+                    "wvx...bdgb.")
+            .layer(5,
+                    "...........",
+                    "...........",
+                    ".LLLLLLLLL.",
+                    "...........",
+                    "...........",
+                    ".LLLLLLLLL.")
+            .build();
+
     // --- Demo exhibit only: paint colours and world globes --------------------------------------------------------
     /** One paintable material per level of the colour wall, bottom to top. */
     private static final List<String> PALETTE_MATERIALS = List.of("hull_nero_alloy", "panel_starsteel", "chroma_cube",
@@ -485,7 +699,8 @@ public final class ShowroomScenes {
 
     /** Bay order along the corridor, west to east. */
     public static final List<ShowroomScene> ALL = List.of(REACTOR_HALL, OBSERVATION_DECK, COMMAND_BRIDGE,
-            SERVER_VAULT, AIRLOCK, CHROMA_CORRIDOR, SEVEN_WORLDS, ANCIENT_VAULT);
+            SERVER_VAULT, AIRLOCK, CHROMA_CORRIDOR, SEVEN_WORLDS, ANCIENT_VAULT, GALLEY, CREW_QUARTERS,
+            LOUNGE_AND_LAB);
 
     // --- hooks ----------------------------------------------------------------------------------------------------
 

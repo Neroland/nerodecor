@@ -40,6 +40,7 @@ public final class ModCreativeTab {
                         accept(output, ChromaContent.LINKER);
                         accept(output, ChromaContent.PAINT_GUN);
                         accept(output, ChromaContent.SCENE_CHIP_ITEM);
+                        accept(output, za.co.neroland.nerodecor.planner.PlannerContent.ROOM_PLANNER);
                     })
                     .build());
 

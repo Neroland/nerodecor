@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "nerodecor:bed",
+      "required": false
+    },
+    {
+      "id": "nerodecor:bedside_table",
+      "required": false
+    },
+    {
+      "id": "nerodecor:crew_fridge",
+      "required": false
+    },
+    {
+      "id": "nerodecor:dining_chair",
+      "required": false
+    },
+    {
+      "id": "nerodecor:dining_table",
+      "required": false
+    },
+    {
+      "id": "nerodecor:kitchen_counter",
+      "required": false
+    },
+    {
+      "id": "nerodecor:rug",
+      "required": false
+    },
+    {
+      "id": "nerodecor:tableware",
+      "required": false
+    },
+    {
+      "id": "nerodecor:wall_cupboard",
+      "required": false
+    },
+    {
+      "id": "nerodecor:wardrobe",
+      "required": false
+    }
+  ]
+}

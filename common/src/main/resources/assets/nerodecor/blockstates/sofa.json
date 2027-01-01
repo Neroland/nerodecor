@@ -1,0 +1,304 @@
+{
+  "variants": {
+    "facing=north,left=false,right=false,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_00"
+    },
+    "facing=north,left=false,right=true,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_01"
+    },
+    "facing=north,left=true,right=false,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_10"
+    },
+    "facing=north,left=true,right=true,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_11"
+    },
+    "facing=north,left=false,right=false,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left"
+    },
+    "facing=north,left=false,right=true,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left"
+    },
+    "facing=north,left=true,right=false,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left"
+    },
+    "facing=north,left=true,right=true,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left"
+    },
+    "facing=north,left=false,right=false,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right"
+    },
+    "facing=north,left=false,right=true,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right"
+    },
+    "facing=north,left=true,right=false,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right"
+    },
+    "facing=north,left=true,right=true,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right"
+    },
+    "facing=north,left=false,right=false,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left"
+    },
+    "facing=north,left=false,right=true,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left"
+    },
+    "facing=north,left=true,right=false,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left"
+    },
+    "facing=north,left=true,right=true,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left"
+    },
+    "facing=north,left=false,right=false,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right"
+    },
+    "facing=north,left=false,right=true,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right"
+    },
+    "facing=north,left=true,right=false,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right"
+    },
+    "facing=north,left=true,right=true,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right"
+    },
+    "facing=east,left=false,right=false,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_00",
+      "y": 90
+    },
+    "facing=east,left=false,right=true,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_01",
+      "y": 90
+    },
+    "facing=east,left=true,right=false,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_10",
+      "y": 90
+    },
+    "facing=east,left=true,right=true,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_11",
+      "y": 90
+    },
+    "facing=east,left=false,right=false,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left",
+      "y": 90
+    },
+    "facing=east,left=false,right=true,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left",
+      "y": 90
+    },
+    "facing=east,left=true,right=false,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left",
+      "y": 90
+    },
+    "facing=east,left=true,right=true,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left",
+      "y": 90
+    },
+    "facing=east,left=false,right=false,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right",
+      "y": 90
+    },
+    "facing=east,left=false,right=true,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right",
+      "y": 90
+    },
+    "facing=east,left=true,right=false,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right",
+      "y": 90
+    },
+    "facing=east,left=true,right=true,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right",
+      "y": 90
+    },
+    "facing=east,left=false,right=false,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left",
+      "y": 90
+    },
+    "facing=east,left=false,right=true,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left",
+      "y": 90
+    },
+    "facing=east,left=true,right=false,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left",
+      "y": 90
+    },
+    "facing=east,left=true,right=true,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left",
+      "y": 90
+    },
+    "facing=east,left=false,right=false,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right",
+      "y": 90
+    },
+    "facing=east,left=false,right=true,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right",
+      "y": 90
+    },
+    "facing=east,left=true,right=false,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right",
+      "y": 90
+    },
+    "facing=east,left=true,right=true,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right",
+      "y": 90
+    },
+    "facing=south,left=false,right=false,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_00",
+      "y": 180
+    },
+    "facing=south,left=false,right=true,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_01",
+      "y": 180
+    },
+    "facing=south,left=true,right=false,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_10",
+      "y": 180
+    },
+    "facing=south,left=true,right=true,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_11",
+      "y": 180
+    },
+    "facing=south,left=false,right=false,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left",
+      "y": 180
+    },
+    "facing=south,left=false,right=true,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left",
+      "y": 180
+    },
+    "facing=south,left=true,right=false,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left",
+      "y": 180
+    },
+    "facing=south,left=true,right=true,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left",
+      "y": 180
+    },
+    "facing=south,left=false,right=false,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right",
+      "y": 180
+    },
+    "facing=south,left=false,right=true,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right",
+      "y": 180
+    },
+    "facing=south,left=true,right=false,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right",
+      "y": 180
+    },
+    "facing=south,left=true,right=true,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right",
+      "y": 180
+    },
+    "facing=south,left=false,right=false,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left",
+      "y": 180
+    },
+    "facing=south,left=false,right=true,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left",
+      "y": 180
+    },
+    "facing=south,left=true,right=false,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left",
+      "y": 180
+    },
+    "facing=south,left=true,right=true,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left",
+      "y": 180
+    },
+    "facing=south,left=false,right=false,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right",
+      "y": 180
+    },
+    "facing=south,left=false,right=true,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right",
+      "y": 180
+    },
+    "facing=south,left=true,right=false,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right",
+      "y": 180
+    },
+    "facing=south,left=true,right=true,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right",
+      "y": 180
+    },
+    "facing=west,left=false,right=false,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_00",
+      "y": 270
+    },
+    "facing=west,left=false,right=true,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_01",
+      "y": 270
+    },
+    "facing=west,left=true,right=false,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_10",
+      "y": 270
+    },
+    "facing=west,left=true,right=true,shape=straight": {
+      "model": "nerodecor:block/furniture_cabin/sofa_11",
+      "y": 270
+    },
+    "facing=west,left=false,right=false,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left",
+      "y": 270
+    },
+    "facing=west,left=false,right=true,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left",
+      "y": 270
+    },
+    "facing=west,left=true,right=false,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left",
+      "y": 270
+    },
+    "facing=west,left=true,right=true,shape=inner_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_left",
+      "y": 270
+    },
+    "facing=west,left=false,right=false,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right",
+      "y": 270
+    },
+    "facing=west,left=false,right=true,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right",
+      "y": 270
+    },
+    "facing=west,left=true,right=false,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right",
+      "y": 270
+    },
+    "facing=west,left=true,right=true,shape=inner_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_inner_right",
+      "y": 270
+    },
+    "facing=west,left=false,right=false,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left",
+      "y": 270
+    },
+    "facing=west,left=false,right=true,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left",
+      "y": 270
+    },
+    "facing=west,left=true,right=false,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left",
+      "y": 270
+    },
+    "facing=west,left=true,right=true,shape=outer_left": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_left",
+      "y": 270
+    },
+    "facing=west,left=false,right=false,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right",
+      "y": 270
+    },
+    "facing=west,left=false,right=true,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right",
+      "y": 270
+    },
+    "facing=west,left=true,right=false,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right",
+      "y": 270
+    },
+    "facing=west,left=true,right=true,shape=outer_right": {
+      "model": "nerodecor:block/furniture_cabin/sofa_outer_right",
+      "y": 270
+    }
+  }
+}

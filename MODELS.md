@@ -149,7 +149,7 @@ sounds from `tools/gen_sounds.py`; JSON from the `LUMINOUS` spec in `tools/gen_r
 ## Collection layer (`tools/nerodecor_collections/`, 0.8.0)
 
 New content ships as **collections**: one Python module per collection under `tools/nerodecor_collections/`
-(`chroma_lights`, `bulkhead`, `holo`, `command`, `lab_habitat`, `gantry`, `conduits`, `seven_worlds`,
+(`chroma_lights`, `bulkhead`, `holo`, `command`, `lab_habitat`, `furniture_home`, `furniture_cabin`, `gantry`, `conduits`, `seven_worlds`,
 `ancients`, `greebles`, `chroma_core`), each owned by one author. `tools/gen_collections.py` turns
 them into committed resources; the painting toolkit is `tools/nerodecor_collections/_kit.py`.
 

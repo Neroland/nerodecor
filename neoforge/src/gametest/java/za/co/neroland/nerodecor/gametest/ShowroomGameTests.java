@@ -102,7 +102,7 @@ final class ShowroomGameTests {
         }
         helper.assertTrue(ChromaNetworks.ownedCount(level.getServer(), owner.getUUID()) == 0,
                 "clear left the hub network behind");
-        helper.assertTrue(ShowroomScenes.ALL.size() == 8, "expected eight bays");
+        helper.assertTrue(ShowroomScenes.ALL.size() == 11, "expected eleven bays");
         helper.succeed();
     }
 

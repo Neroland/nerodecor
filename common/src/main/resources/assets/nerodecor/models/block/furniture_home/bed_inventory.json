@@ -1,0 +1,983 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "nerodecor:block/furniture_home/home_laminate",
+    "home_laminate_v": "nerodecor:block/furniture_home/home_laminate_v",
+    "home_laminate": "nerodecor:block/furniture_home/home_laminate",
+    "bed_headboard": "nerodecor:block/furniture_home/bed_headboard",
+    "home_navy": "nerodecor:block/furniture_home/home_navy",
+    "bed_linen": "nerodecor:block/furniture_home/bed_linen",
+    "bed_blanket_side": "nerodecor:block/furniture_home/bed_blanket_side",
+    "bed_blanket": "nerodecor:block/furniture_home/bed_blanket",
+    "home_bed_props": "nerodecor:block/furniture_home/home_bed_props",
+    "bed_throw": "nerodecor:block/furniture_home/bed_throw"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        -8
+      ],
+      "to": [
+        2,
+        15,
+        -6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            14,
+            1,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            14,
+            1,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            0,
+            1,
+            2,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            0,
+            1,
+            2,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        14,
+        0,
+        -8
+      ],
+      "to": [
+        16,
+        15,
+        -6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            0,
+            1,
+            2,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            14,
+            1,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            14,
+            1,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            0,
+            1,
+            2,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            14,
+            0,
+            16,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        14,
+        -8
+      ],
+      "to": [
+        14,
+        15,
+        -6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            1,
+            14,
+            2
+          ]
+        },
+        "south": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            1,
+            14,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        },
+        "down": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            14,
+            14,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        2,
+        -8
+      ],
+      "to": [
+        14,
+        14,
+        -6.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#bed_headboard",
+          "uv": [
+            2,
+            0,
+            14,
+            12
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            14.5,
+            14,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        2,
+        -6
+      ],
+      "to": [
+        16,
+        5,
+        8
+      ],
+      "faces": {
+        "east": {
+          "texture": "#home_laminate",
+          "uv": [
+            0,
+            11,
+            14,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            11,
+            16,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            0,
+            2,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#home_navy",
+          "uv": [
+            0,
+            0,
+            16,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        5,
+        -6.5
+      ],
+      "to": [
+        15,
+        9,
+        0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bed_linen",
+          "uv": [
+            1,
+            7,
+            15,
+            11
+          ]
+        },
+        "east": {
+          "texture": "#bed_linen",
+          "uv": [
+            8,
+            7,
+            14.5,
+            11
+          ]
+        },
+        "west": {
+          "texture": "#bed_linen",
+          "uv": [
+            1.5,
+            7,
+            8,
+            11
+          ]
+        },
+        "up": {
+          "texture": "#bed_linen",
+          "uv": [
+            1,
+            1.5,
+            15,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0.5,
+        5,
+        2
+      ],
+      "to": [
+        15.5,
+        9,
+        8
+      ],
+      "faces": {
+        "east": {
+          "texture": "#bed_blanket_side",
+          "uv": [
+            0,
+            7,
+            6,
+            11
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#bed_blanket_side",
+          "uv": [
+            10,
+            7,
+            16,
+            11
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#bed_blanket",
+          "uv": [
+            0.5,
+            10,
+            15.5,
+            16
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0.25,
+        5,
+        0
+      ],
+      "to": [
+        15.75,
+        9.5,
+        2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bed_linen",
+          "uv": [
+            0.25,
+            6.5,
+            15.75,
+            11
+          ]
+        },
+        "east": {
+          "texture": "#bed_linen",
+          "uv": [
+            6,
+            6.5,
+            8,
+            11
+          ]
+        },
+        "south": {
+          "texture": "#bed_linen",
+          "uv": [
+            0.25,
+            6.5,
+            15.75,
+            11
+          ]
+        },
+        "west": {
+          "texture": "#bed_linen",
+          "uv": [
+            8,
+            6.5,
+            10,
+            11
+          ]
+        },
+        "up": {
+          "texture": "#bed_linen",
+          "uv": [
+            0.25,
+            8,
+            15.75,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        9,
+        -6
+      ],
+      "to": [
+        13,
+        11,
+        -0.5
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          9,
+          -0.5
+        ],
+        "axis": "x",
+        "angle": 22.5
+      },
+      "faces": {
+        "north": {
+          "texture": "#home_bed_props",
+          "uv": [
+            0,
+            6,
+            10,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#home_bed_props",
+          "uv": [
+            10,
+            0,
+            15,
+            2
+          ]
+        },
+        "south": {
+          "texture": "#home_bed_props",
+          "uv": [
+            0,
+            6,
+            10,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#home_bed_props",
+          "uv": [
+            10,
+            0,
+            15,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#home_bed_props",
+          "uv": [
+            0,
+            0,
+            10,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        2,
+        8
+      ],
+      "to": [
+        16,
+        5,
+        22
+      ],
+      "faces": {
+        "east": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            11,
+            16,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#home_laminate",
+          "uv": [
+            0,
+            11,
+            14,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            0,
+            0,
+            16,
+            14
+          ]
+        },
+        "down": {
+          "texture": "#home_navy",
+          "uv": [
+            0,
+            2,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        22
+      ],
+      "to": [
+        2,
+        10,
+        24
+      ],
+      "faces": {
+        "north": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            14,
+            6,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            0,
+            6,
+            2,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            0,
+            6,
+            2,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            14,
+            6,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            0,
+            14,
+            2,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        14,
+        0,
+        22
+      ],
+      "to": [
+        16,
+        10,
+        24
+      ],
+      "faces": {
+        "north": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            0,
+            6,
+            2,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            0,
+            6,
+            2,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            14,
+            6,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            14,
+            6,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#home_laminate_v",
+          "uv": [
+            14,
+            14,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        9,
+        22
+      ],
+      "to": [
+        14,
+        10,
+        24
+      ],
+      "faces": {
+        "north": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            6,
+            14,
+            7
+          ]
+        },
+        "south": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            6,
+            14,
+            7
+          ]
+        },
+        "up": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            14,
+            14,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        2,
+        22.5
+      ],
+      "to": [
+        14,
+        9,
+        24
+      ],
+      "faces": {
+        "north": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            7,
+            14,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            7,
+            14,
+            14
+          ]
+        },
+        "down": {
+          "texture": "#home_laminate",
+          "uv": [
+            2,
+            0,
+            14,
+            1.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0.5,
+        5,
+        8
+      ],
+      "to": [
+        15.5,
+        9,
+        22
+      ],
+      "faces": {
+        "east": {
+          "texture": "#bed_blanket_side",
+          "uv": [
+            2,
+            7,
+            16,
+            11
+          ],
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#bed_blanket",
+          "uv": [
+            0.5,
+            7,
+            15.5,
+            11
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#bed_blanket_side",
+          "uv": [
+            0,
+            7,
+            14,
+            11
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#bed_blanket",
+          "uv": [
+            0.5,
+            0,
+            15.5,
+            14
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0.25,
+        4.5,
+        14
+      ],
+      "to": [
+        15.75,
+        9.25,
+        19
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bed_throw",
+          "uv": [
+            0.25,
+            6.75,
+            15.75,
+            11.5
+          ]
+        },
+        "east": {
+          "texture": "#bed_throw",
+          "uv": [
+            5,
+            6.75,
+            10,
+            11.5
+          ]
+        },
+        "south": {
+          "texture": "#bed_throw",
+          "uv": [
+            0.25,
+            6.75,
+            15.75,
+            11.5
+          ]
+        },
+        "west": {
+          "texture": "#bed_throw",
+          "uv": [
+            6,
+            6.75,
+            11,
+            11.5
+          ]
+        },
+        "up": {
+          "texture": "#bed_throw",
+          "uv": [
+            0.25,
+            6,
+            15.75,
+            11
+          ]
+        },
+        "down": {
+          "texture": "#bed_throw",
+          "uv": [
+            0.25,
+            5,
+            15.75,
+            10
+          ]
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        45,
+        0
+      ],
+      "translation": [
+        -0.0,
+        0.41,
+        0
+      ],
+      "scale": [
+        0.47,
+        0.47,
+        0.47
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.3,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    }
+  }
+}

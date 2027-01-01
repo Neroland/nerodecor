@@ -1,0 +1,30 @@
+{
+  "title": "quest.nerodecor.architect.room_rebuilt.title",
+  "description": "quest.nerodecor.architect.room_rebuilt.desc",
+  "icon": "nerodecor:picture",
+  "prerequisites": [
+    "nerodecor:architect/clean_lines"
+  ],
+  "objectives": [
+    {
+      "type": "neroquests:gate_open",
+      "gate": "nerodecor:first_room_rebuilt"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "neroquests:xp",
+      "amount": 100
+    },
+    {
+      "type": "neroquests:currency",
+      "amount": 100
+    },
+    {
+      "type": "neroquests:item",
+      "item": "nerodecor:picture",
+      "count": 4
+    }
+  ],
+  "scope": "player"
+}

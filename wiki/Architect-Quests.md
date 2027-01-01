@@ -5,9 +5,10 @@ NeroDecor ships an optional quest pack for **NeroQuests**: the chapter **Archite
 NeroQuests the pack is inert data inside the NeroDecor jar — NeroDecor has **no dependency** on it,
 and nothing changes for players or servers that do not use quests.
 
-Every quest is player-scope (each player completes it for themselves) and every objective is a craft
-or a collection, because NeroDecor is a catalogue of blocks: nothing ticks, nothing is gated. Rewards
-are experience, credits and ordinary vanilla items. The pack reads nothing from a player beyond the
+Every quest is player-scope (each player completes it for themselves) and almost every objective is a
+craft or a collection, because NeroDecor is a catalogue of blocks: nothing is gated. The two Room Planner quests ask for a
+finished room instead. Rewards
+are experience, credits and ordinary items. The pack reads nothing from a player beyond the
 quest progress NeroQuests already keeps.
 
 ## The chapter
@@ -21,6 +22,8 @@ matching items crafted in a crafting grid; machine outputs do not count.
 | Hull Plating | First Light | Craft 16 hull pieces (`neroland:decor/hull`: blocks, slabs, stairs, walls) | 40 XP, 30 credits |
 | Clean Lines | First Light | Craft 16 panels (`neroland:decor/panel`) | 40 XP, 30 credits |
 | Full Spectrum | First Light | Hold 12 Chroma Cubes | 100 XP, 100 credits |
+| Move Right In | First Light | Finish a ready-made room with the [Room Planner](Room-Planner.md) | 80 XP, 80 credits, 4 planters |
+| Same Again, Please | Clean Lines | Finish a room you saved, or one from a share code, with the Room Planner | 100 XP, 100 credits, 4 pictures |
 | Through the Glass | Hull Plating | Craft 8 tinted glass (`neroland:decor/glass`) | 50 XP, 16 glass |
 | Starsteel Frame | Hull Plating | Craft 4 Starsteel Pillars | 50 XP, 40 credits |
 | Circuitry | Clean Lines | Craft 8 Circuit Plating and 8 Holo-Grid Floor | 60 XP, 8 redstone |
@@ -28,6 +31,8 @@ matching items crafted in a crafting grid; machine outputs do not count.
 | Power Aesthetic | Starsteel Frame, Circuitry | Craft 1 Fusion Lamp and 2 Capacitor Banks | 80 XP, 75 credits |
 | Xeno Garden | Circuitry | Craft 4 Xenobloom and 4 Aurora Glass | 80 XP, 16 bone meal |
 | Master Architect | Power Aesthetic, Into the Void, Xeno Garden | Complete those three quests | 150 XP, 200 credits, 8 sea lanterns |
+
+No other quest needs the two Room Planner quests, so a server that turns the planner off can still finish the chapter.
 
 Credits are paid through Neroland Core's currency contract and need an economy mod (NeroEconomy) to
 land; on a server without one the credit line of a reward simply grants nothing, while the XP and

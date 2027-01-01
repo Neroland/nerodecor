@@ -1,0 +1,82 @@
+{
+  "order": 10,
+  "name": "room.nerodecor.galley",
+  "front": "south",
+  "key": {
+    "A": "minecraft:polished_diorite",
+    "B": "minecraft:polished_andesite",
+    "C": "minecraft:light_blue_terracotta",
+    "D": "nerodecor:kitchen_counter[color=white,facing=south,shape=inner_left]",
+    "E": "nerodecor:kitchen_counter[color=white,facing=south,look=cupboard]",
+    "F": "nerodecor:kitchen_counter[color=white,facing=south,look=sink]",
+    "G": "nerodecor:kitchen_counter[color=white,facing=south]",
+    "H": "nerodecor:crew_fridge[color=white,facing=south]",
+    "I": "nerodecor:kitchen_counter[color=white,facing=east,look=cupboard]",
+    "J": "nerodecor:rug[color=cyan,east=true]",
+    "K": "nerodecor:rug[color=cyan,west=true]",
+    "L": "nerodecor:kitchen_counter[color=white,facing=east,look=shelf]",
+    "M": "nerodecor:dining_chair[color=cyan,facing=east]",
+    "N": "nerodecor:dining_table[color=white,south=true]",
+    "O": "nerodecor:kitchen_counter[color=white,facing=east]",
+    "P": "nerodecor:dining_table[color=white,north=true]",
+    "Q": "nerodecor:panel_nero_alloy[color=cyan]",
+    "R": "minecraft:white_concrete",
+    "S": "nerodecor:viewport_frame[east=true]",
+    "T": "nerodecor:viewport_frame[east=true,west=true]",
+    "U": "nerodecor:viewport_frame[west=true]",
+    "V": "nerodecor:tableware[facing=south]",
+    "W": "nerodecor:tableware[facing=south,look=fruit_bowl]",
+    "X": "nerodecor:tableware[facing=east,look=mugs]",
+    "Y": "nerodecor:tableware[facing=west,look=place_setting]",
+    "Z": "nerodecor:viewport_frame[south=true]",
+    "a": "nerodecor:viewport_frame[north=true]",
+    "b": "nerodecor:light_strip[face=up]",
+    "c": "nerodecor:wall_cupboard[color=cyan,facing=south]",
+    "d": "nerodecor:wall_cupboard[color=cyan,facing=east]",
+    "e": "nerodecor:lumen_panel[south=true]",
+    "f": "nerodecor:lumen_panel[north=true,south=true]",
+    "g": "nerodecor:lumen_panel[north=true]"
+  },
+  "layers": [
+    [
+      "ABABABA",
+      "BABABAB",
+      "ABABABA",
+      "BABABAB",
+      "ABABABA",
+      "BABABAB"
+    ],
+    [
+      "CCCCCCC",
+      "CDEFGHC",
+      "CIJK  C",
+      "CL  MNC",
+      "CO  MPC",
+      "Q     Q"
+    ],
+    [
+      "RRSTURR",
+      "R V W R",
+      "RX    R",
+      "R    YZ",
+      "R    Ya",
+      "Q     Q"
+    ],
+    [
+      "RRRRRRR",
+      "R bbbcR",
+      "Rd    R",
+      "Rd    R",
+      "Rd    R",
+      "Q     Q"
+    ],
+    [
+      "RRRRRRR",
+      "RRRRRRR",
+      "RRReRRR",
+      "RRRfRRR",
+      "RRRgRRR",
+      "QQQQQQQ"
+    ]
+  ]
+}

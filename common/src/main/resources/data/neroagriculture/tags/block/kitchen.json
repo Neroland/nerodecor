@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "nerodecor:kitchen_counter",
+      "required": false
+    }
+  ]
+}

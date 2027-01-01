@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "nerodecor:bed",
+            "state": {
+              "part": "head"
+            }
+          },
+          "name": "nerodecor:bed"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

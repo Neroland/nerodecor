@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "nerodecor:item/chroma_core/room_planner"
+  }
+}

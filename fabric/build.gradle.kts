@@ -127,4 +127,24 @@ if (nerolandNode.mc == "26.4.1") {
             }
         }
     }
+
+    // Plays the Room Planner with the mouse and the keyboard and fails on a wrong outcome; same rules as captureGallery.
+    //   ./gradlew :fabric:26.4.1:testPlanner                  (add -Ppictures to write the wiki's pictures too, or
+    //                                                         -Ppictures=only to write them without the test)
+    tasks.register("testPlanner") {
+        group = "gallery"
+        description = "Opens the game (Fabric 26.4.1) and plays the Room Planner as a player would. Local only."
+        dependsOn(prepareGalleryRun, "runClientGameTest")
+    }
+    val testPlannerPath = "${project.path}:testPlanner"
+    val plannerPictures = providers.gradleProperty("pictures").map { it.ifEmpty { "true" } }.getOrElse("")
+    gradle.taskGraph.whenReady {
+        if (hasTask(testPlannerPath)) {
+            tasks.named<JavaExec>("runClientGameTest").configure {
+                systemProperty("neroland.planner.test", "true")
+                systemProperty("neroland.planner.pictures", plannerPictures)
+                systemProperty("neroland.planner.outDir", rootProject.file("wiki/images").absolutePath)
+            }
+        }
+    }
 }

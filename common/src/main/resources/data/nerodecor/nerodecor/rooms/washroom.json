@@ -1,0 +1,69 @@
+{
+  "order": 80,
+  "name": "room.nerodecor.washroom",
+  "front": "south",
+  "key": {
+    "A": "minecraft:polished_diorite",
+    "B": "minecraft:cyan_terracotta",
+    "C": "nerodecor:panel_nero_alloy[color=white]",
+    "D": "nerodecor:shower[color=white,facing=south]",
+    "E": "nerodecor:wash_unit[color=white,facing=south]",
+    "F": "nerodecor:toilet[color=white,facing=south]",
+    "G": "nerodecor:rug[color=cyan,east=true]",
+    "H": "nerodecor:rug[color=cyan,east=true,west=true]",
+    "I": "nerodecor:rug[color=cyan,west=true]",
+    "J": "nerodecor:locker[facing=east]",
+    "K": "nerodecor:planter[plant=2]",
+    "L": "nerodecor:sliding_door",
+    "M": "minecraft:white_concrete",
+    "N": "nerodecor:shelf[color=white,facing=east,look=empty]",
+    "O": "nerodecor:shelf[color=white,facing=west,look=plants]",
+    "P": "nerodecor:viewport_frame[east=true]",
+    "Q": "nerodecor:viewport_frame[east=true,west=true]",
+    "R": "nerodecor:viewport_frame[west=true]",
+    "S": "nerodecor:light_strip[face=up]",
+    "T": "nerodecor:lumen_panel"
+  },
+  "layers": [
+    [
+      "ABABABA",
+      "BABABAB",
+      "ABABABA",
+      "BABABAB",
+      "ABABABA",
+      "BABABAB"
+    ],
+    [
+      "CBBBBBC",
+      "BDEECFB",
+      "BGHIC B",
+      "B     B",
+      "BJ   KB",
+      "CBBLBBC"
+    ],
+    [
+      "CMMMMMC",
+      "M   C M",
+      "M   C M",
+      "MN    M",
+      "MJ   OM",
+      "CMM MMC"
+    ],
+    [
+      "CMPQRMC",
+      "M     M",
+      "M     M",
+      "MSSSSSM",
+      "M     M",
+      "CMMMMMC"
+    ],
+    [
+      "CMMMMMC",
+      "MMMMMTM",
+      "MMMMMMM",
+      "MMMMMMM",
+      "MMMMMMM",
+      "CMMMMMC"
+    ]
+  ]
+}

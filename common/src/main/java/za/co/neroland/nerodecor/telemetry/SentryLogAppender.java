@@ -5,6 +5,8 @@ import org.apache.logging.log4j.core.LogEvent;
 import org.apache.logging.log4j.core.appender.AbstractAppender;
 import org.apache.logging.log4j.core.config.Property;
 
+import za.co.neroland.nerolandcore.telemetry.RegistrationKnockOn;
+
 /**
  * Log4j2 appender that feeds {@link NeroDecorTelemetry}. Minecraft routes essentially every failure
  * through log4j, so listening on the root logger catches NeroDecor failures without mixins. Filtering
@@ -40,6 +42,8 @@ final class SentryLogAppender extends AbstractAppender {
         }
         Throwable thrown = event.getThrown();
         if (thrown != null) {
+            // Seen first: a failed registration of another mod explains the errors that follow it.
+            RegistrationKnockOn.observe(thrown);
             if (NeroDecorTelemetry.touchesNeroDecor(thrown)) {
                 NeroDecorTelemetry.capture(thrown);
             }

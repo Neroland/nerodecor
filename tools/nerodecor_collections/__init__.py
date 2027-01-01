@@ -26,7 +26,7 @@ import re
 HERE = os.path.dirname(os.path.abspath(__file__))
 JAVA = os.path.join(os.path.dirname(os.path.dirname(HERE)), "common", "src", "main", "java")
 COLLECTIONS = ["chroma_lights", "bulkhead", "holo", "command", "lab_habitat", "gantry",
-               "conduits", "seven_worlds", "ancients", "greebles", "chroma_core"]
+               "conduits", "seven_worlds", "ancients", "greebles", "chroma_core", "furniture_home", "furniture_cabin"]
 
 
 def module(name):

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NGN",
+    "PRP"
+  ],
+  "key": {
+    "G": "minecraft:glass_pane",
+    "N": "nerolandcore:nero_alloy_ingot",
+    "P": "minecraft:paper",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "nerodecor:room_planner",
+    "count": 1
+  }
+}

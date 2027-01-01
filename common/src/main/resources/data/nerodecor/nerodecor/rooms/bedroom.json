@@ -1,0 +1,84 @@
+{
+  "order": 30,
+  "name": "room.nerodecor.bedroom",
+  "front": "south",
+  "key": {
+    "A": "minecraft:spruce_planks",
+    "B": "nerodecor:panel_nero_alloy[color=purple]",
+    "C": "minecraft:purple_terracotta",
+    "D": "nerodecor:wardrobe[color=white,facing=south]",
+    "E": "nerodecor:bedside_table[color=white,facing=south]",
+    "F": "nerodecor:bed[color=purple]",
+    "G": "nerodecor:rug[color=purple,east=true]",
+    "H": "nerodecor:rug[color=purple,east=true,west=true]",
+    "I": "nerodecor:rug[color=purple,west=true]",
+    "J": "nerodecor:curtain[axis=z,color=purple,up=true]",
+    "K": "nerodecor:dining_table[color=white]",
+    "L": "nerodecor:dining_chair[color=purple,facing=west]",
+    "M": "nerodecor:planter[plant=2]",
+    "N": "nerodecor:sliding_door",
+    "O": "nerodecor:sliding_door[hinge=right]",
+    "P": "minecraft:white_terracotta",
+    "Q": "nerodecor:sconce_bar[facing=south]",
+    "R": "nerodecor:picture[facing=south,look=galaxy]",
+    "S": "nerodecor:picture[facing=south,look=ringed_planet]",
+    "T": "nerodecor:viewport_frame[south=true,up=true]",
+    "U": "nerodecor:tableware[facing=east,look=mugs]",
+    "V": "nerodecor:viewport_frame[north=true,up=true]",
+    "W": "nerodecor:shelf[color=white,facing=east,look=models]",
+    "X": "nerodecor:curtain[axis=z,color=purple]",
+    "Y": "nerodecor:viewport_frame[down=true,south=true]",
+    "Z": "nerodecor:shelf[color=white,facing=east]",
+    "a": "nerodecor:viewport_frame[down=true,north=true]",
+    "b": "minecraft:white_concrete",
+    "c": "nerodecor:lumen_panel[east=true]",
+    "d": "nerodecor:lumen_panel[west=true]"
+  },
+  "layers": [
+    [
+      "AAAAAAAA",
+      "AAAAAAAA",
+      "AAAAAAAA",
+      "AAAAAAAA",
+      "AAAAAAAA",
+      "AAAAAAAA",
+      "AAAAAAAA"
+    ],
+    [
+      "BCCCCCCB",
+      "CDE  EDC",
+      "C  FF  C",
+      "C GHHIJC",
+      "CKL   JC",
+      "C     MC",
+      "BCCNOCCB"
+    ],
+    [
+      "BPPPPPPB",
+      "P QRSQ P",
+      "P      P",
+      "P     JT",
+      "PU    JV",
+      "P      P",
+      "BPP  PPB"
+    ],
+    [
+      "BPPPPPPB",
+      "P      P",
+      "P      P",
+      "PW    XY",
+      "PZ    Xa",
+      "P      P",
+      "BPPPPPPB"
+    ],
+    [
+      "BbbbbbbB",
+      "bbbbbbbb",
+      "bbbbbbbb",
+      "bbbcdbbb",
+      "bbbbbbbb",
+      "bbbbbbbb",
+      "BbbbbbbB"
+    ]
+  ]
+}

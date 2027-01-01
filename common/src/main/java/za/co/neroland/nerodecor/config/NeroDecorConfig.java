@@ -77,8 +77,9 @@ public final class NeroDecorConfig {
 
     /** Register the schema with Core. Called once from common init. */
     public static void init() {
-        // The chroma.* keys live in their own class; load it so they join the schema before registration.
+        // The chroma.* and planner.* keys live in their own classes; load them so they join the schema before registration.
         za.co.neroland.nerodecor.chroma.server.ChromaConfig.bootstrap();
+        za.co.neroland.nerodecor.planner.PlannerConfig.bootstrap();
         ConfigManager.register(SCHEMA);
     }
 
