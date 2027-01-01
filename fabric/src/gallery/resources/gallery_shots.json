@@ -148,6 +148,25 @@
       "pitch": 6.0
     },
     {
+      "slug": "chroma_hub_screen",
+      "commands": [
+        "time set midnight"
+      ],
+      "camera": [
+        18.5,
+        200.0,
+        5.0
+      ],
+      "yaw": 0.0,
+      "pitch": 24.0,
+      "open": [
+        18,
+        200,
+        7
+      ],
+      "screenTicks": 30
+    },
+    {
       "slug": "galley",
       "commands": [
         "time set noon"
@@ -188,25 +207,6 @@
       "yaw": 0.0,
       "pitch": 10.0,
       "settleTicks": 60
-    },
-    {
-      "slug": "chroma_hub_screen",
-      "commands": [
-        "time set midnight"
-      ],
-      "camera": [
-        18.5,
-        200.0,
-        5.0
-      ],
-      "yaw": 0.0,
-      "pitch": 24.0,
-      "open": [
-        18,
-        200,
-        7
-      ],
-      "screenTicks": 30
     }
   ]
 }

@@ -1,7 +1,7 @@
-# Recipes (0.8.0)
+# Recipes
 
-Every 0.8.0 block and Chroma tool is craftable from vanilla materials, plus Neroland Core's Nero Alloy for the
-Hangar Door. Nothing is gated: no other mod and no progression step is needed. The Seven Worlds blocks use vanilla
+Every block and Chroma tool is craftable from vanilla materials, plus Neroland Core's Nero Alloy for the Hangar Door
+and some furniture, and its Plasma Glass for the Floor Lamp. Nothing is gated: no other mod and no progression step is needed. The Seven Worlds blocks use vanilla
 stand-ins for each world's rock, so they need no Nerospace install.
 
 - Each recipe unlocks in the recipe book the first time you hold one of its ingredients.
@@ -87,6 +87,35 @@ The Chroma Cube (4 glass around 1 glowstone dust makes 4) and the Paint Gun keep
 | Crew Bunk | 1 | Crafting: 1 any bed, 2 Iron Ingot |
 | Locker | 2 | Crafting: 1 Chest, 1 Iron Bars, 7 Iron Ingot (bars at top centre, chest in the middle) |
 | Planter | 2 | Crafting: 1 Dirt, 7 Iron Ingot |
+
+## Furniture
+
+| Block | Makes | Recipe |
+| --- | --- | --- |
+| Kitchen Counter | 2 | Crafting: 5 any planks, 3 Smooth Stone Slab, 1 Iron Ingot |
+| Wall Cupboard | 1 | Crafting: 3 any planks, 2 Iron Ingot, 1 Chest |
+| Crew Fridge | 1 | Crafting: 5 Iron Ingot, 2 Glass Pane, 1 Chest, 1 Redstone |
+| Dining Table | 2 | Crafting: 3 any planks, 2 Iron Ingot, 2 Stick |
+| Dining Chair | 2 | Crafting: 3 Stick, 1 any planks, 1 any wool |
+| Tableware | 2 | Crafting: 3 Brick |
+| Bed | 1 | Crafting: 2 Stick, 2 any planks, 1 any bed |
+| Bedside Table | 1 | Crafting: 3 any planks, 2 Iron Ingot, 2 Stick, 1 Chest |
+| Wardrobe | 1 | Crafting: 5 any planks, 2 Chest, 2 Iron Ingot |
+| Rug | 4 | Crafting: 3 String, 3 any wool |
+| Curtain | 3 | Crafting: 4 any wool, 3 Iron Ingot |
+| Sofa | 2 | Crafting: 4 any wool, 2 Iron Ingot, 1 Nero Alloy Ingot |
+| Low Table | 2 | Crafting: 3 Smooth Stone Slab, 2 Iron Ingot |
+| Shelf | 2 | Crafting: 6 Smooth Stone Slab, 2 Iron Ingot |
+| Floor Lamp | 1 | Crafting: 3 Iron Ingot, 1 Plasma Glass, 1 Redstone |
+| Picture | 2 | Crafting: 8 Iron Nugget, 1 Painting |
+| Microscope | 1 | Crafting: 2 Quartz, 1 Glass Pane, 1 Iron Ingot |
+| Glassware | 2 | Crafting: 4 Glass Pane, 1 Quartz |
+| Whiteboard | 2 | Crafting: 3 Iron Nugget, 3 Quartz, 1 Blue Dye, 1 Green Dye, 1 Red Dye |
+| Folding Table | 1 | Crafting: 3 Smooth Stone Slab, 1 Iron Ingot, 1 Nero Alloy Ingot |
+| Overhead Locker | 1 | Crafting: 3 Iron Ingot, 2 Nero Alloy Ingot, 1 Chest |
+| Wash Unit | 1 | Crafting: 3 Glass Pane, 3 Iron Ingot, 2 Quartz, 1 Bucket |
+| Shower | 1 | Crafting: 4 Glass Pane, 2 Quartz, 1 Bucket, 1 Iron Ingot, 1 Nero Alloy Ingot |
+| Toilet | 1 | Crafting: 3 Quartz, 1 Bucket, 1 Iron Ingot |
 
 ## Gantry
 

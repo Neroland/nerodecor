@@ -1,6 +1,6 @@
 # Showroom
 
-`/nerodecor gallery` builds a walkable showroom: a corridor with eight staged bays that show the 0.8.0
+`/nerodecor gallery` builds a walkable showroom: a corridor with eleven staged bays that show the
 collections the way they are meant to be built. `/nerodecor gallery grid` builds a catalogue of every block, one
 row per collection. `/nerodecor capture` takes screenshots of either from fixed camera angles. All of this is for
 creative worlds, screenshots and modpack previews.
@@ -21,7 +21,7 @@ positioned: `/execute positioned 100 64 200 run nerodecor gallery`.
 
 ## The footprint
 
-- 97 blocks along x, 13 along z, and from one block below your feet to 10 above. The command clears this box
+- 133 blocks along x, 13 along z, and from one block below your feet to 10 above. The command clears this box
   first (terrain included, no drops), so stand where you do not mind losing the ground.
 - The edge of the footprint is a ring of polished blackstone in the floor.
 - Running the command again in the same place rebuilds it identically. A Chroma hub inside the box is removed
@@ -42,6 +42,11 @@ Walk the corridor east. Each bay has a holo sign with its number and name on a p
 | 6 Chroma Corridor | Dark void-crystal hull lit only by linked lights: wall light strips, light pillars, neon tubes, coffers, halo rings, edge trim and a framed Chroma Cube panel, all playing a slow cyan-to-violet wave down the corridor |
 | 7 Seven Worlds Museum | Void-crystal gallery walls with sconces; one plinth per world: its globe on its base block, its other blocks behind, and one holo sign label each (back row on top of its column, front row on the floor in front) |
 | 8 Ancient Vault | Brick walls set with glyph stones between pillars, arch lintels, a glyph cartouche and strip, and three dormant cores (the middle one lit, on a glyph pedestal that hides its power) |
+| 9 Galley and Mess Room | Counters round a corner with a sink and tableware, wall cupboards, a crew fridge, a laid table for six, a runner, pictures and planters |
+| 10 Crew Quarters | A cabin with a bed, bedside tables, a wardrobe, a rug, a folding desk, an overhead locker, a floor lamp and pictures; behind the curtain a wash unit, shower and toilet |
+| 11 Lounge and Lab | A corner sofa with a low table, a wide rug, shelves and a floor lamp; a lab corner with glassware, a microscope and a wide whiteboard |
+
+![The galley and mess room bay](https://raw.githubusercontent.com/Neroland/nerodecor/main/art/gallery/nerodecor_gallery_11_galley.png)
 
 The Chroma corridor's hub belongs to whoever ran the command, and counts toward their hub limit until the
 showroom is cleared.
@@ -51,7 +56,7 @@ showroom is cleared.
 `/nerodecor gallery grid` lays out every NeroDecor block you can obtain (the twelve hidden legacy neon blocks are
 left out; the Chroma Hub and Chroma Cube are in), one row per collection, north to south:
 
-Original hull, panels and glass; Luminous; Chroma Lights; Bulkhead; Holo; Command; Lab and Habitat; Gantry;
+Original hull, panels and glass; Luminous; Chroma Lights; Bulkhead; Holo; Command; Lab and Habitat; Furniture; Gantry;
 Conduits; Seven Worlds; Ancients; Greebles; Chroma core. Then a **paint swatch** row (a Nero-alloy hull block in
 each of the 17 paint colours) and a **Chroma demo** strip: a hub linked to the cubes, a light pillar, a wall light
 strip, neon tubes and a cube panel beside it, playing a slow cyan-to-violet wave.
@@ -79,7 +84,7 @@ camera angles:
 
 | Target | Views |
 | --- | --- |
-| `showroom` | A shot down the corridor, then for each bay a low, wide hero shot from the corridor and a detail shot inside (17) |
+| `showroom` | A shot down the corridor, then for each bay a low, wide hero shot from the corridor and a detail shot inside (23) |
 | `grid` | Three high overviews (from the south and from each side), a low pass along the first row, the paint swatches and the Chroma demo (6) |
 | `all` (default) | Both of the above |
 | `here` | Your current view; `count` frames a second apart |

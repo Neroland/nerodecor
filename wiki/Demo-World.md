@@ -1,6 +1,6 @@
 # Demo World
 
-NeroDecor has an exhibit in the **Nero Mods Demo** world of Neroland Core: four small ready-built rooms, two on each side
+NeroDecor has an exhibit in the **Nero Mods Demo** world of Neroland Core: six small ready-built rooms, three on each side
 of the path. It is the quickest way to see the blocks in use before you build anything.
 
 ![The NeroDecor exhibit from above](https://raw.githubusercontent.com/Neroland/nerodecor/main/art/demo/nerodecor_demo_plot.png)
@@ -22,6 +22,8 @@ make a new one whenever you want a fresh copy.
 | Command bridge | Wall screens, consoles and a hologram | Sit down in an operator chair |
 | Airlock | Sliding doors, warning lights and a blast door | Go in and open the big blast door |
 | Seventeen paint colours, seven worlds | Every paint colour on five materials, and a globe of each world | Right-click a globe to change its world |
+| Galley and mess room | Counters, cupboards, a crew fridge and a laid table | Open the fridge, then take a seat |
+| Crew quarters | A furnished cabin with a washroom behind the curtain | Use a switch: the lamp, the curtain, the shower |
 
 ![Chroma lights linked to one hub](https://raw.githubusercontent.com/Neroland/nerodecor/main/art/demo/nerodecor_demo_chroma_lights.png)
 
@@ -31,7 +33,11 @@ make a new one whenever you want a fresh copy.
 
 ![The colour wall and the world globes](https://raw.githubusercontent.com/Neroland/nerodecor/main/art/demo/nerodecor_demo_colours.png)
 
+![The galley and mess room](https://raw.githubusercontent.com/Neroland/nerodecor/main/art/demo/nerodecor_demo_galley.png)
+
+![The crew quarters](https://raw.githubusercontent.com/Neroland/nerodecor/main/art/demo/nerodecor_demo_quarters.png)
+
 The Chroma Hub here belongs to nobody, so anyone in the world can edit it and no player is stored with it. A hub you
 place yourself is yours, as described in the [Chroma Guide](Chroma-Guide.md).
 
-For all eight staged bays, build the [Showroom](Showroom.md) with `/nerodecor gallery`.
+For all eleven staged bays, build the [Showroom](Showroom.md) with `/nerodecor gallery`.

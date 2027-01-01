@@ -2,7 +2,7 @@
 
 > Part of the Neroland sci-fi Minecraft mod ecosystem, built on **Neroland Core**.
 
-**Status:** beta — version `0.17.0`. Hull/panel and glass families with paint recolouring, the **Luminous collection**, and ten more collections lit by the **Chroma** system: a hub that colours and animates linked lights, with an in-game editor, scenes, triggers and a paint gun. `/nerodecor gallery` builds a walkable showroom. See [`CHANGELOG.md`](CHANGELOG.md) and the [wiki](wiki/Home.md).
+**Status:** beta — version `0.18.0`. Hull/panel and glass families with paint recolouring, the **Luminous collection**, 24 pieces of **furniture**, and ten more collections lit by the **Chroma** system: a hub that colours and animates linked lights, with an in-game editor, scenes, triggers and a paint gun. `/nerodecor gallery` builds a walkable showroom. See [`CHANGELOG.md`](CHANGELOG.md) and the [wiki](wiki/Home.md).
 
 Minecraft 1.20.5 on NeoForge requires loader 20.5.21-beta.
 
@@ -12,7 +12,7 @@ Minecraft 1.20.5 on NeoForge requires loader 20.5.21-beta.
 - **Loaders:** Fabric, Forge and NeoForge for the versions above.
 - **Minecraft 1.20.x.** Fabric supports Minecraft 1.20 through 1.20.6. Forge supports 1.20 through 1.20.4 and 1.20.6. NeoForge supports 1.20.2 through 1.20.6, with the Forge jar for legacy NeoForge 1.20.1.
 - **Java 17** through Minecraft 1.20.4, **Java 21** from Minecraft 1.20.5 through 1.21.x, and **Java 25** for 26.x.
-- **Neroland Core 1.39.2 or newer** (below 2.0).
+- **Neroland Core 1.42.0 or newer** (below 2.0).
 - Mod id: `nerodecor` · package `za.co.neroland.nerodecor`
 
 ## Layout

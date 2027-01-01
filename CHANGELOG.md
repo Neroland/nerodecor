@@ -7,7 +7,32 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0] - 2027-01-01
+
+### Added
+
+- **Furniture**, a new collection of 24 blocks.
+  - Galley: Kitchen Counter, Wall Cupboard, Crew Fridge, Dining Table, Dining Chair and Tableware.
+  - Cabins: Bed, Bedside Table, Wardrobe, Overhead Locker, Folding Table, Floor Lamp, Rug, Curtain and Picture.
+  - Washroom: Wash Unit, Shower and Toilet.
+  - Lounge: Sofa, Low Table and Shelf.
+  - Lab: Microscope, Glassware and Whiteboard.
+- Counters and sofas turn corners. Tables, rugs, curtains, wardrobes, overhead lockers and whiteboards join side by side.
+- The Crew Fridge and Wardrobe store 18 stacks, the Wall Cupboard and Overhead Locker 9. Hoppers and item pipes work on them.
+- Furniture can be painted with the Paint Gun. The Floor Lamp takes its colour from a Chroma Hub instead.
+- With NeroAgriculture, Kitchen Counters are part of its kitchens.
+- The showroom (`/nerodecor gallery`) has three new bays: a galley, crew quarters, and a lounge with a lab.
+- The demo world has two new rooms: a galley and crew quarters.
+
+### Changed
+
+- The Crew Bunk is a real bed: you can sleep in it and it sets your spawn.
+- Requires Neroland Core 1.42.0.
+- Dependencies: NeoForge 26.4.1.9-beta, neroland-gradle 0.6.3.
+
 ### Fixed
+
+- Errors that another mod's failed start causes in NeroDecor are no longer reported as NeroDecor's.
 
 - For contributors: `tools/launch.py`, which the Run, Debug and Server tasks use, also starts on Python 3.8.
 
