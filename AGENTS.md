@@ -26,6 +26,9 @@
   - Texts are in `tools/planner_lang.py` (room names and quests in `tools/gen_resources.py`, which merges all of it). `ROOM_TAGS` there
     writes `#nerodecor:room_shell` and `#nerodecor:room_furniture`, the exceptions of "Furniture only". Put a new block there when
     the rule (full cubes, glass, panes and doors go) gets it wrong.
+  - After a change here run `./gradlew :fabric:26.4.1:testPlanner` (opens the game; local only): `PlannerClientGameTest` plays the
+    planner with real clicks and keys and fails on a wrong outcome. `-Ppictures` also writes `wiki/images/room-*.png`
+    (`-Ppictures=only` skips the play). Look at every picture, and save them as palette PNGs under 500 KB.
   - The gates `first_room_furnished` and `first_room_rebuilt` are records, never read for access. Their quests are never a
     prerequisite, because a server can turn the planner off.
 - **Furniture (0.18.0).** `registry/collections/FurnitureBlocks` and `content/block/furniture/`: 24 blocks. Joining rules

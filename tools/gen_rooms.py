@@ -156,17 +156,17 @@ ROOMS = {
         ["P#######P", "#########", "#########", "#########", "#########", "#########", "PPPPPPPPP"],
     ]),
     "crew_cabin": room(50, "crew_cabin", ("station_tread_plate",), "minecraft:cyan_terracotta",
-                       "minecraft:light_gray_concrete", "minecraft:light_gray_concrete", "panel_nero_alloy[color=gray]", {
-        "K": "crew_bunk[facing=north]", "U": "wash_unit[facing=west,color=white]",
-        "b": "bedside_table[facing=east,color=white]", "T": "folding_table[facing=west,color=white]",
-        "c": "dining_chair[facing=north,color=cyan]", "k": "locker[facing=east]", "o": "porthole[axis=z]",
+                       WHITE, WHITE, "panel_nero_alloy[color=gray]", {
+        "K": "crew_bunk[facing=north]", "U": "wash_unit[facing=east,color=white]",
+        "b": "bedside_table[facing=east,color=white]", "T": "dining_table[color=white]",
+        "c": "dining_chair[facing=north,color=cyan]", "k": "locker[facing=west]", "o": "porthole[axis=z]",
         "g": "picture[facing=west,look=moon_base]", "v": "overhead_locker[facing=east,color=white]",
         "m": "tableware[facing=east,look=mugs]",
     }, [
-        ["P###P", "#..U#", "#K..#", "#b.T#", "#k.c#", "#...#", "P#D#P"],
-        ["P#o#P", "#...#", "#K..#", "#m.g#", "#k..#", "#...#", "P#.#P"],
+        ["P###P", "#..k#", "#K..#", "#b.T#", "#U.c#", "#...#", "P#D#P"],
+        ["P#o#P", "#..k#", "#K..#", "#m.g#", "#...#", "#...#", "P#.#P"],
         ["P###P", "#vZ.#", "#vZ.#", "#.Z.#", "#.Z.#", "#.Z.#", "P###P"],
-        ["P###P", "#####", "#####", "#####", "#####", "#####", "P###P"],
+        ["P###P", "#####", "##G##", "#####", "##G##", "#####", "P###P"],
     ]),
     "captains_cabin": room(60, "captains_cabin", ("minecraft:dark_oak_planks",), "panel_nero_alloy[color=blue]",
                            WHITE, WHITE, "panel_nero_alloy[color=blue]", {
@@ -179,9 +179,9 @@ ROOMS = {
         "2": "picture[facing=west,look=comet]", "x": "whiteboard[facing=west,look=star_map]",
         "h": "shelf[facing=west,look=books,color=white]", "k": "shelf[facing=west,look=models,color=white]",
     }, [
-        ["P#######P", "#W.....R#", "#...o...#", "#b.ttt..#", "#.Cn.n.w#", "#BCrrr.w#", "#q.rrr.q#", "P###D###P"],
-        ["P#VVVVV#P", "#.......#", "#.......#", "#s.g.m.x#", "#.C....1#", "#.C....2#", "#.......#", "P###.###P"],
-        ["P#VVVVV#P", "#.......#", "#.......#", "#..LLL..#", "#.C....h#", "#.C....k#", "#.......#", "P#######P"],
+        ["P#######P", "#W.....R#", "#...o...#", "#b.ttt..#", "#.Cn.n.w#", "#B.rrr.w#", "#..rrr.q#", "P###D###P"],
+        ["P#VVVVV#P", "#.......#", "#.......#", "#s.g.m.x#", "#.C....1#", "#......2#", "#.......#", "P###.###P"],
+        ["P#VVVVV#P", "#.......#", "#.......#", "#..LLL..#", "#.C....h#", "#......k#", "#.......#", "P#######P"],
         ["P#######P", "####G####", "#########", "#########", "#########", "####G####", "#########", "P#######P"],
     ]),
     "lab": room(70, "lab", ("minecraft:smooth_stone",), "minecraft:light_blue_terracotta", WHITE, WHITE,
@@ -206,12 +206,12 @@ ROOMS = {
     "washroom": room(80, "washroom", ("minecraft:polished_diorite", "minecraft:cyan_terracotta"),
                      "minecraft:cyan_terracotta", WHITE, WHITE, "panel_nero_alloy[color=white]", {
         "S": "shower[facing=south,color=white]", "U": "wash_unit[facing=south,color=white]",
-        "T": "toilet[facing=south,color=white]", "I": "panel_nero_alloy[color=white]", "C": "curtain[axis=x,color=cyan]",
+        "T": "toilet[facing=south,color=white]", "I": "panel_nero_alloy[color=white]",
         "r": "rug[color=cyan]", "k": "locker[facing=east]", "q": "planter[axis=x,plant=2]",
         "h": "shelf[facing=east,look=empty,color=white]", "e": "shelf[facing=west,look=plants,color=white]",
     }, [
-        ["P#####P", "#SUUIT#", "#rrrIC#", "#.....#", "#k...q#", "P##D##P"],
-        ["P#####P", "#...I.#", "#...IC#", "#h....#", "#k...e#", "P##.##P"],
+        ["P#####P", "#SUUIT#", "#rrrI.#", "#.....#", "#k...q#", "P##D##P"],
+        ["P#####P", "#...I.#", "#...I.#", "#h....#", "#k...e#", "P##.##P"],
         ["P#VVV#P", "#.....#", "#.....#", "#LLLLL#", "#.....#", "P#####P"],
         ["P#####P", "#####G#", "#######", "#######", "#######", "P#####P"],
     ]),

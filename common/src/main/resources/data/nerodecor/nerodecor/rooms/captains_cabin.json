@@ -19,10 +19,10 @@
     "N": "nerodecor:rug[color=red,east=true,south=true]",
     "O": "nerodecor:rug[color=red,east=true,south=true,west=true]",
     "P": "nerodecor:rug[color=red,south=true,west=true]",
-    "Q": "nerodecor:planter[plant=1]",
-    "R": "nerodecor:rug[color=red,east=true,north=true]",
-    "S": "nerodecor:rug[color=red,east=true,north=true,west=true]",
-    "T": "nerodecor:rug[color=red,north=true,west=true]",
+    "Q": "nerodecor:rug[color=red,east=true,north=true]",
+    "R": "nerodecor:rug[color=red,east=true,north=true,west=true]",
+    "S": "nerodecor:rug[color=red,north=true,west=true]",
+    "T": "nerodecor:planter[plant=1]",
     "U": "nerodecor:sliding_door",
     "V": "minecraft:white_concrete",
     "W": "nerodecor:viewport_frame[east=true,up=true]",
@@ -60,8 +60,8 @@
       "B   E   B",
       "BF GHI  B",
       "B JK K LB",
-      "BMJNOP LB",
-      "BQ RST QB",
+      "BM NOP LB",
+      "B  QRS TB",
       "BBBBUBBBB"
     ],
     [
@@ -70,7 +70,7 @@
       "V       V",
       "VZ a b cV",
       "V J    dV",
-      "V J    eV",
+      "V      eV",
       "V       V",
       "BVVV VVVB"
     ],
@@ -80,7 +80,7 @@
       "V       V",
       "V  iii  V",
       "V j    kV",
-      "V j    lV",
+      "V      lV",
       "V       V",
       "BVVVVVVVB"
     ],

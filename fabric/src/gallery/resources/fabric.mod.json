@@ -9,7 +9,8 @@
   "entrypoints": {
     "fabric-client-gametest": [
       "za.co.neroland.nerodecor.gallery.GalleryCaptureClientGameTest",
-      "za.co.neroland.nerodecor.gallery.DemoWorldClientGameTest"
+      "za.co.neroland.nerodecor.gallery.DemoWorldClientGameTest",
+      "za.co.neroland.nerodecor.gallery.PlannerClientGameTest"
     ]
   },
   "depends": {

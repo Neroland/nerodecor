@@ -123,12 +123,12 @@ front.
 
 ![Crew Cabin](https://raw.githubusercontent.com/Neroland/nerodecor/main/wiki/images/room-crew_cabin.png)
 
-Two bunks, lockers, a wash unit and a folding desk in the smallest room of the eight.
+Two bunks, lockers, a wash unit and a small desk in the smallest room of the eight.
 
 - **Size:** 5 x 7, 146 blocks
-- **Materials:** 61 Light Gray Concrete, 35 Station Tread Plate, 16 Panel Nero Alloy, 15 Cyan Terracotta, 5 Light
-  Strip, 2 Crew Bunk, 2 Locker, 2 Overhead Locker, 1 Bedside Table, 1 Dining Chair, 1 Folding Table, 1 Picture, 1
-  Porthole, 1 Sliding Door, 1 Tableware, 1 Wash Unit
+- **Materials:** 59 White Concrete, 35 Station Tread Plate, 16 Panel Nero Alloy, 15 Cyan Terracotta, 5 Light Strip, 2
+  Crew Bunk, 2 Locker, 2 Lumen Panel, 2 Overhead Locker, 1 Bedside Table, 1 Dining Chair, 1 Dining Table, 1 Picture,
+  1 Porthole, 1 Sliding Door, 1 Tableware, 1 Wash Unit
 
 ### Captain's Cabin
 
@@ -136,11 +136,11 @@ Two bunks, lockers, a wash unit and a folding desk in the smallest room of the e
 
 A desk with a globe and a chair in front of the big window, a bed in a curtained corner and a sofa.
 
-- **Size:** 9 x 8, 270 blocks
-- **Materials:** 107 White Concrete, 72 Dark Oak Planks, 41 Panel Nero Alloy, 10 Viewport Frame, 6 Curtain, 6 Rug, 3
-  Dining Table, 3 Light Strip, 2 Dining Chair, 2 Lumen Panel, 2 Picture, 2 Planter, 2 Shelf, 2 Sofa, 1 Bed, 1 Bedside
-  Table, 1 Crew Fridge, 1 Operator Chair, 1 Sconce Bar, 1 Sliding Door, 1 Tableware, 1 Wardrobe, 1 Whiteboard, 1 World
-  Globe
+- **Size:** 9 x 8, 266 blocks
+- **Materials:** 107 White Concrete, 72 Dark Oak Planks, 41 Panel Nero Alloy, 10 Viewport Frame, 6 Rug, 3 Curtain, 3
+  Dining Table, 3 Light Strip, 2 Dining Chair, 2 Lumen Panel, 2 Picture, 2 Shelf, 2 Sofa, 1 Bed, 1 Bedside Table, 1
+  Crew Fridge, 1 Operator Chair, 1 Planter, 1 Sconce Bar, 1 Sliding Door, 1 Tableware, 1 Wardrobe, 1 Whiteboard, 1
+  World Globe
 
 ### Lab
 
@@ -158,12 +158,11 @@ Benches with a fume hood, microscope and glassware, whiteboards, specimen tanks 
 
 ![Washroom](https://raw.githubusercontent.com/Neroland/nerodecor/main/wiki/images/room-washroom.png)
 
-A shower, two wash units, lockers and a toilet behind a partition and a curtain.
+A shower, two wash units, lockers and a toilet behind a partition.
 
-- **Size:** 7 x 6, 172 blocks
+- **Size:** 7 x 6, 170 blocks
 - **Materials:** 69 White Concrete, 38 Cyan Terracotta, 21 Polished Diorite, 20 Panel Nero Alloy, 5 Light Strip, 3
-  Rug, 3 Viewport Frame, 2 Curtain, 2 Locker, 2 Shelf, 2 Wash Unit, 1 Lumen Panel, 1 Planter, 1 Shower, 1 Sliding
-  Door, 1 Toilet
+  Rug, 3 Viewport Frame, 2 Locker, 2 Shelf, 2 Wash Unit, 1 Lumen Panel, 1 Planter, 1 Shower, 1 Sliding Door, 1 Toilet
 
 ## Share codes
 

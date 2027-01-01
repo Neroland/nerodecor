@@ -12,19 +12,17 @@
     "G": "nerodecor:rug[color=cyan,east=true]",
     "H": "nerodecor:rug[color=cyan,east=true,west=true]",
     "I": "nerodecor:rug[color=cyan,west=true]",
-    "J": "nerodecor:curtain[color=cyan,up=true]",
-    "K": "nerodecor:locker[facing=east]",
-    "L": "nerodecor:planter[plant=2]",
-    "M": "nerodecor:sliding_door",
-    "N": "minecraft:white_concrete",
-    "O": "nerodecor:curtain[color=cyan]",
-    "P": "nerodecor:shelf[color=white,facing=east,look=empty]",
-    "Q": "nerodecor:shelf[color=white,facing=west,look=plants]",
-    "R": "nerodecor:viewport_frame[east=true]",
-    "S": "nerodecor:viewport_frame[east=true,west=true]",
-    "T": "nerodecor:viewport_frame[west=true]",
-    "U": "nerodecor:light_strip[face=up]",
-    "V": "nerodecor:lumen_panel"
+    "J": "nerodecor:locker[facing=east]",
+    "K": "nerodecor:planter[plant=2]",
+    "L": "nerodecor:sliding_door",
+    "M": "minecraft:white_concrete",
+    "N": "nerodecor:shelf[color=white,facing=east,look=empty]",
+    "O": "nerodecor:shelf[color=white,facing=west,look=plants]",
+    "P": "nerodecor:viewport_frame[east=true]",
+    "Q": "nerodecor:viewport_frame[east=true,west=true]",
+    "R": "nerodecor:viewport_frame[west=true]",
+    "S": "nerodecor:light_strip[face=up]",
+    "T": "nerodecor:lumen_panel"
   },
   "layers": [
     [
@@ -38,34 +36,34 @@
     [
       "CBBBBBC",
       "BDEECFB",
-      "BGHICJB",
+      "BGHIC B",
       "B     B",
-      "BK   LB",
-      "CBBMBBC"
+      "BJ   KB",
+      "CBBLBBC"
     ],
     [
-      "CNNNNNC",
-      "N   C N",
-      "N   CON",
-      "NP    N",
-      "NK   QN",
-      "CNN NNC"
+      "CMMMMMC",
+      "M   C M",
+      "M   C M",
+      "MN    M",
+      "MJ   OM",
+      "CMM MMC"
     ],
     [
-      "CNRSTNC",
-      "N     N",
-      "N     N",
-      "NUUUUUN",
-      "N     N",
-      "CNNNNNC"
+      "CMPQRMC",
+      "M     M",
+      "M     M",
+      "MSSSSSM",
+      "M     M",
+      "CMMMMMC"
     ],
     [
-      "CNNNNNC",
-      "NNNNNVN",
-      "NNNNNNN",
-      "NNNNNNN",
-      "NNNNNNN",
-      "CNNNNNC"
+      "CMMMMMC",
+      "MMMMMTM",
+      "MMMMMMM",
+      "MMMMMMM",
+      "MMMMMMM",
+      "CMMMMMC"
     ]
   ]
 }
